@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-27T00:00:00.000Z",
+ "updated": "2026-11-28T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -95,28 +95,28 @@
     {
      "pos": 4,
      "team": "Santa Clara",
-     "p": 11,
-     "w": 6,
+     "p": 12,
+     "w": 7,
      "d": 3,
      "l": 2,
-     "gf": 16,
+     "gf": 18,
      "ga": 8,
-     "pts": 21,
+     "pts": 24,
      "tid": 227,
-     "form": "DWLWL"
+     "form": "WLWLW"
     },
     {
      "pos": 5,
      "team": "Arouca",
-     "p": 11,
+     "p": 12,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 3,
      "gf": 13,
      "ga": 8,
-     "pts": 20,
+     "pts": 21,
      "tid": 240,
-     "form": "DWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 6,
@@ -160,15 +160,15 @@
     {
      "pos": 9,
      "team": "Moreirense",
-     "p": 11,
+     "p": 12,
      "w": 4,
      "d": 2,
-     "l": 5,
+     "l": 6,
      "gf": 13,
-     "ga": 18,
+     "ga": 20,
      "pts": 14,
      "tid": 215,
-     "form": "DLWWL"
+     "form": "LWWLL"
     },
     {
      "pos": 10,
@@ -264,15 +264,15 @@
     {
      "pos": 17,
      "team": "Rio Ave",
-     "p": 11,
+     "p": 12,
      "w": 2,
-     "d": 1,
+     "d": 2,
      "l": 8,
      "gf": 9,
      "ga": 24,
-     "pts": 7,
+     "pts": 8,
      "tid": 226,
-     "form": "LWLLL"
+     "form": "WLLLD"
     },
     {
      "pos": 18,
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -382,15 +382,15 @@
     {
      "pos": 5,
      "team": "Tondela",
-     "p": 11,
+     "p": 12,
      "w": 6,
-     "d": 1,
+     "d": 2,
      "l": 4,
-     "gf": 15,
-     "ga": 11,
-     "pts": 19,
+     "gf": 16,
+     "ga": 12,
+     "pts": 20,
      "tid": 218,
-     "form": "WLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 6,
@@ -460,28 +460,28 @@
     {
      "pos": 11,
      "team": "Leixões",
-     "p": 11,
+     "p": 12,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 15,
-     "ga": 17,
-     "pts": 14,
+     "gf": 18,
+     "ga": 20,
+     "pts": 15,
      "tid": 244,
-     "form": "LLLDW"
+     "form": "LLDWD"
     },
     {
      "pos": 12,
      "team": "AVS",
-     "p": 10,
+     "p": 11,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 3,
-     "gf": 13,
-     "ga": 12,
-     "pts": 13,
+     "gf": 16,
+     "ga": 15,
+     "pts": 14,
      "tid": 21595,
-     "form": "DWWLD"
+     "form": "WWLDD"
     },
     {
      "pos": 13,
@@ -524,6 +524,19 @@
     },
     {
      "pos": 16,
+     "team": "Chaves",
+     "p": 12,
+     "w": 2,
+     "d": 3,
+     "l": 7,
+     "gf": 12,
+     "ga": 24,
+     "pts": 9,
+     "tid": 223,
+     "form": "WLLLD"
+    },
+    {
+     "pos": 17,
      "team": "FC Porto B",
      "p": 10,
      "w": 2,
@@ -534,19 +547,6 @@
      "pts": 8,
      "tid": 243,
      "form": "DWDLL"
-    },
-    {
-     "pos": 17,
-     "team": "Chaves",
-     "p": 11,
-     "w": 2,
-     "d": 2,
-     "l": 7,
-     "gf": 11,
-     "ga": 23,
-     "pts": 8,
-     "tid": 223,
-     "form": "DWLLL"
     },
     {
      "pos": 18,
@@ -562,7 +562,7 @@
      "form": "DLWDL"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   }
  ]
 }

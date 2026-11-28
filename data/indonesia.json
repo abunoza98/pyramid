@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-26T00:00:00.000Z",
+ "updated": "2026-11-28T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -36,18 +36,44 @@
     {
      "pos": 1,
      "team": "Persija",
-     "p": 10,
-     "w": 7,
+     "p": 11,
+     "w": 8,
      "d": 1,
      "l": 2,
-     "gf": 20,
-     "ga": 9,
-     "pts": 22,
+     "gf": 25,
+     "ga": 10,
+     "pts": 25,
      "tid": 10134,
-     "form": "WWLWD"
+     "form": "WLWDW"
     },
     {
      "pos": 2,
+     "team": "Dewa United",
+     "p": 11,
+     "w": 7,
+     "d": 2,
+     "l": 2,
+     "gf": 19,
+     "ga": 13,
+     "pts": 23,
+     "tid": 17902,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 3,
+     "team": "Bali United",
+     "p": 11,
+     "w": 7,
+     "d": 1,
+     "l": 3,
+     "gf": 31,
+     "ga": 11,
+     "pts": 22,
+     "tid": 2448,
+     "form": "DWWLW"
+    },
+    {
+     "pos": 4,
      "team": "Persita",
      "p": 10,
      "w": 6,
@@ -60,33 +86,20 @@
      "form": "DWLWW"
     },
     {
-     "pos": 3,
-     "team": "Dewa United",
-     "p": 10,
+     "pos": 5,
+     "team": "Madura United",
+     "p": 11,
      "w": 6,
      "d": 2,
-     "l": 2,
-     "gf": 16,
+     "l": 3,
+     "gf": 18,
      "ga": 13,
      "pts": 20,
-     "tid": 17902,
-     "form": "WLWWL"
-    },
-    {
-     "pos": 4,
-     "team": "Madura United",
-     "p": 10,
-     "w": 6,
-     "d": 1,
-     "l": 3,
-     "gf": 16,
-     "ga": 11,
-     "pts": 19,
      "tid": 2444,
-     "form": "WLWWL"
+     "form": "LWWLD"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Persib Bandung",
      "p": 10,
      "w": 6,
@@ -99,44 +112,31 @@
      "form": "LWWLW"
     },
     {
-     "pos": 6,
-     "team": "Bali United",
-     "p": 10,
-     "w": 6,
-     "d": 1,
-     "l": 3,
-     "gf": 27,
-     "ga": 11,
-     "pts": 19,
-     "tid": 2448,
-     "form": "WDWWL"
-    },
-    {
      "pos": 7,
-     "team": "Bhayangkara FC",
-     "p": 10,
-     "w": 3,
-     "d": 6,
-     "l": 1,
-     "gf": 13,
-     "ga": 11,
+     "team": "Java United",
+     "p": 11,
+     "w": 4,
+     "d": 5,
+     "l": 2,
+     "gf": 17,
+     "ga": 14,
      "pts": 15,
-     "tid": 2443,
-     "form": "WDLDW"
+     "ded": 2,
+     "tid": 22409,
+     "form": "DWWDD"
     },
     {
      "pos": 8,
-     "team": "Java United",
-     "p": 10,
-     "w": 4,
-     "d": 4,
+     "team": "Bhayangkara FC",
+     "p": 11,
+     "w": 3,
+     "d": 6,
      "l": 2,
-     "gf": 15,
-     "ga": 12,
-     "pts": 14,
-     "ded": 2,
-     "tid": 22409,
-     "form": "DDWWD"
+     "gf": 13,
+     "ga": 15,
+     "pts": 15,
+     "tid": 2443,
+     "form": "DLDWL"
     },
     {
      "pos": 9,
@@ -154,15 +154,15 @@
     {
      "pos": 10,
      "team": "Garudayaksa",
-     "p": 10,
+     "p": 11,
      "w": 4,
      "d": 2,
-     "l": 4,
-     "gf": 13,
-     "ga": 16,
+     "l": 5,
+     "gf": 14,
+     "ga": 21,
      "pts": 14,
      "tid": 26645,
-     "form": "LLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 11,
@@ -193,15 +193,15 @@
     {
      "pos": 13,
      "team": "PSM Makassar",
-     "p": 10,
+     "p": 11,
      "w": 2,
      "d": 5,
-     "l": 3,
+     "l": 4,
      "gf": 11,
-     "ga": 15,
+     "ga": 18,
      "pts": 11,
      "tid": 2441,
-     "form": "WDLDD"
+     "form": "DLDDL"
     },
     {
      "pos": 14,
@@ -219,58 +219,58 @@
     {
      "pos": 15,
      "team": "Isenmulang Kalteng",
-     "p": 10,
-     "w": 2,
+     "p": 11,
+     "w": 3,
      "d": 3,
      "l": 5,
-     "gf": 4,
-     "ga": 16,
-     "pts": 7,
+     "gf": 8,
+     "ga": 18,
+     "pts": 10,
      "ded": 2,
      "tid": 24993,
-     "form": "DDLWD"
+     "form": "DLWDW"
     },
     {
      "pos": 16,
      "team": "PSIM Yogyakarta",
-     "p": 10,
-     "w": 1,
+     "p": 11,
+     "w": 2,
      "d": 3,
      "l": 6,
-     "gf": 8,
-     "ga": 16,
-     "pts": 6,
+     "gf": 10,
+     "ga": 17,
+     "pts": 9,
      "tid": 4235,
-     "form": "LDWLD"
+     "form": "DWLDW"
     },
     {
      "pos": 17,
      "team": "PSS Sleman",
-     "p": 10,
+     "p": 11,
      "w": 1,
      "d": 2,
-     "l": 7,
-     "gf": 12,
-     "ga": 20,
+     "l": 8,
+     "gf": 14,
+     "ga": 24,
      "pts": 5,
      "tid": 3882,
-     "form": "LLLDL"
+     "form": "LLDLL"
     },
     {
      "pos": 18,
      "team": "Persijap",
-     "p": 10,
+     "p": 11,
      "w": 0,
      "d": 2,
-     "l": 8,
-     "gf": 5,
-     "ga": 19,
+     "l": 9,
+     "gf": 6,
+     "ga": 21,
      "pts": 2,
      "tid": 11132,
-     "form": "LDDLL"
+     "form": "DDLLL"
     }
    ],
-   "updated": "2026-11-26T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   }
  ]
 }

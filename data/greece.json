@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-23T00:00:00.000Z",
+ "updated": "2026-11-28T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -131,19 +131,32 @@
     },
     {
      "pos": 8,
-     "team": "Panetolikos",
-     "p": 11,
-     "w": 4,
-     "d": 0,
-     "l": 7,
-     "gf": 9,
+     "team": "Iraklis 1908",
+     "p": 12,
+     "w": 3,
+     "d": 4,
+     "l": 5,
+     "gf": 16,
      "ga": 20,
-     "pts": 12,
-     "tid": 949,
-     "form": "LLLLW"
+     "pts": 13,
+     "tid": 17991,
+     "form": "LDLLW"
     },
     {
      "pos": 9,
+     "team": "Panetolikos",
+     "p": 12,
+     "w": 4,
+     "d": 0,
+     "l": 8,
+     "gf": 9,
+     "ga": 23,
+     "pts": 12,
+     "tid": 949,
+     "form": "LLLWL"
+    },
+    {
+     "pos": 10,
      "team": "Kalamata",
      "p": 11,
      "w": 3,
@@ -156,46 +169,20 @@
      "form": "WLDDL"
     },
     {
-     "pos": 10,
-     "team": "Iraklis 1908",
-     "p": 11,
-     "w": 2,
-     "d": 4,
-     "l": 5,
-     "gf": 13,
-     "ga": 20,
-     "pts": 10,
-     "tid": 17991,
-     "form": "LLDLL"
-    },
-    {
      "pos": 11,
      "team": "Asteras Tripolis",
-     "p": 11,
+     "p": 12,
      "w": 1,
-     "d": 4,
+     "d": 5,
      "l": 6,
      "gf": 9,
      "ga": 19,
-     "pts": 7,
+     "pts": 8,
      "tid": 955,
-     "form": "LDLDL"
+     "form": "DLDLD"
     },
     {
      "pos": 12,
-     "team": "Levadiakos",
-     "p": 11,
-     "w": 1,
-     "d": 4,
-     "l": 6,
-     "gf": 5,
-     "ga": 14,
-     "pts": 7,
-     "tid": 957,
-     "form": "DDWLD"
-    },
-    {
-     "pos": 13,
      "team": "Atromitos",
      "p": 10,
      "w": 1,
@@ -208,21 +195,34 @@
      "form": "LLWDD"
     },
     {
+     "pos": 13,
+     "team": "Levadiakos",
+     "p": 11,
+     "w": 1,
+     "d": 4,
+     "l": 6,
+     "gf": 5,
+     "ga": 14,
+     "pts": 7,
+     "tid": 957,
+     "form": "DDWLD"
+    },
+    {
      "pos": 14,
      "team": "Volos",
-     "p": 11,
+     "p": 12,
      "w": 0,
-     "d": 3,
+     "d": 4,
      "l": 8,
      "gf": 7,
      "ga": 20,
-     "pts": 0,
+     "pts": 1,
      "ded": 3,
      "tid": 2110,
-     "form": "DLLLL"
+     "form": "LLLLD"
     }
    ],
-   "updated": "2026-11-23T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -239,18 +239,31 @@
     {
      "pos": 1,
      "team": "Marko",
-     "p": 12,
+     "p": 13,
      "w": 9,
-     "d": 3,
+     "d": 4,
      "l": 0,
-     "gf": 25,
-     "ga": 6,
-     "pts": 30,
+     "gf": 26,
+     "ga": 7,
+     "pts": 31,
      "tid": 12403,
-     "form": "WWDWD"
+     "form": "WDWDD"
     },
     {
      "pos": 2,
+     "team": "Panserraikos",
+     "p": 13,
+     "w": 8,
+     "d": 2,
+     "l": 3,
+     "gf": 24,
+     "ga": 16,
+     "pts": 26,
+     "tid": 2099,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 3,
      "team": "Larisa",
      "p": 12,
      "w": 6,
@@ -263,30 +276,17 @@
      "form": "DWWDW"
     },
     {
-     "pos": 3,
-     "team": "Panserraikos",
-     "p": 12,
-     "w": 7,
-     "d": 2,
-     "l": 3,
-     "gf": 22,
-     "ga": 15,
-     "pts": 23,
-     "tid": 2099,
-     "form": "WLWWW"
-    },
-    {
      "pos": 4,
      "team": "Niki Volos",
-     "p": 12,
+     "p": 13,
      "w": 7,
      "d": 2,
-     "l": 3,
+     "l": 4,
      "gf": 17,
-     "ga": 10,
+     "ga": 12,
      "pts": 23,
      "tid": 5056,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 5,
@@ -330,15 +330,15 @@
     {
      "pos": 8,
      "team": "Asteras Tripolis II",
-     "p": 12,
-     "w": 4,
+     "p": 13,
+     "w": 5,
      "d": 4,
      "l": 4,
-     "gf": 15,
+     "gf": 17,
      "ga": 13,
-     "pts": 16,
+     "pts": 19,
      "tid": 25017,
-     "form": "DDWWL"
+     "form": "DWWLW"
     },
     {
      "pos": 9,
@@ -368,6 +368,19 @@
     },
     {
      "pos": 11,
+     "team": "PAOK II",
+     "p": 13,
+     "w": 3,
+     "d": 4,
+     "l": 6,
+     "gf": 11,
+     "ga": 19,
+     "pts": 13,
+     "tid": 18018,
+     "form": "DWLLD"
+    },
+    {
+     "pos": 12,
      "team": "Nestos Chrisoupolis",
      "p": 12,
      "w": 3,
@@ -378,19 +391,6 @@
      "pts": 12,
      "tid": 12367,
      "form": "WLLDW"
-    },
-    {
-     "pos": 12,
-     "team": "PAOK II",
-     "p": 12,
-     "w": 3,
-     "d": 3,
-     "l": 6,
-     "gf": 10,
-     "ga": 18,
-     "pts": 12,
-     "tid": 18018,
-     "form": "LDWLL"
     },
     {
      "pos": 13,
@@ -408,15 +408,15 @@
     {
      "pos": 14,
      "team": "Pyrgos 1968",
-     "p": 12,
+     "p": 13,
      "w": 2,
      "d": 4,
-     "l": 6,
-     "gf": 9,
-     "ga": 16,
+     "l": 7,
+     "gf": 10,
+     "ga": 18,
      "pts": 10,
      "tid": 26587,
-     "form": "WDLLD"
+     "form": "DLLDL"
     },
     {
      "pos": 15,
@@ -445,7 +445,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-11-23T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   }
  ]
 }

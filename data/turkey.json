@@ -192,19 +192,6 @@
     },
     {
      "pos": 12,
-     "team": "Gençlerbirliği",
-     "p": 12,
-     "w": 4,
-     "d": 2,
-     "l": 6,
-     "gf": 13,
-     "ga": 21,
-     "pts": 14,
-     "tid": 997,
-     "form": "LLWLW"
-    },
-    {
-     "pos": 13,
      "team": "Erzurumspor FK",
      "p": 12,
      "w": 4,
@@ -215,6 +202,19 @@
      "pts": 14,
      "tid": 1009,
      "form": "WWLLL"
+    },
+    {
+     "pos": 13,
+     "team": "Gençlerbirliği",
+     "p": 13,
+     "w": 4,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 24,
+     "pts": 14,
+     "tid": 997,
+     "form": "LWLWL"
     },
     {
      "pos": 14,
@@ -244,6 +244,19 @@
     },
     {
      "pos": 16,
+     "team": "Samsunspor",
+     "p": 13,
+     "w": 3,
+     "d": 1,
+     "l": 9,
+     "gf": 15,
+     "ga": 29,
+     "pts": 10,
+     "tid": 3603,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 17,
      "team": "Gaziantep FK",
      "p": 12,
      "w": 2,
@@ -254,19 +267,6 @@
      "pts": 8,
      "tid": 3573,
      "form": "LLLLL"
-    },
-    {
-     "pos": 17,
-     "team": "Samsunspor",
-     "p": 12,
-     "w": 2,
-     "d": 1,
-     "l": 9,
-     "gf": 12,
-     "ga": 28,
-     "pts": 7,
-     "tid": 3603,
-     "form": "LLLWL"
     },
     {
      "pos": 18,
@@ -282,7 +282,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -319,15 +319,15 @@
     {
      "pos": 1,
      "team": "Bursaspor",
-     "p": 15,
+     "p": 16,
      "w": 11,
-     "d": 2,
+     "d": 3,
      "l": 2,
-     "gf": 32,
-     "ga": 12,
-     "pts": 35,
+     "gf": 33,
+     "ga": 13,
+     "pts": 36,
      "tid": 1003,
-     "form": "WWWDW"
+     "form": "WWDWD"
     },
     {
      "pos": 2,
@@ -344,6 +344,19 @@
     },
     {
      "pos": 3,
+     "team": "Batman Petrolspor",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 33,
+     "ga": 25,
+     "pts": 30,
+     "tid": 7395,
+     "form": "WLDWW"
+    },
+    {
+     "pos": 4,
      "team": "Iğdır FK",
      "p": 15,
      "w": 8,
@@ -356,20 +369,20 @@
      "form": "WWDDD"
     },
     {
-     "pos": 4,
-     "team": "Batman Petrolspor",
-     "p": 15,
-     "w": 8,
-     "d": 3,
-     "l": 4,
-     "gf": 29,
-     "ga": 24,
+     "pos": 5,
+     "team": "Bodrum FK",
+     "p": 16,
+     "w": 7,
+     "d": 6,
+     "l": 3,
+     "gf": 24,
+     "ga": 14,
      "pts": 27,
-     "tid": 7395,
-     "form": "DWLDW"
+     "tid": 3583,
+     "form": "WDWWW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Keçiörengücü",
      "p": 15,
      "w": 7,
@@ -382,7 +395,7 @@
      "form": "WLLWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Mardin 1969",
      "p": 15,
      "w": 7,
@@ -393,19 +406,6 @@
      "pts": 25,
      "tid": 6533,
      "form": "LWWDL"
-    },
-    {
-     "pos": 7,
-     "team": "Bodrum FK",
-     "p": 15,
-     "w": 6,
-     "d": 6,
-     "l": 3,
-     "gf": 20,
-     "ga": 14,
-     "pts": 24,
-     "tid": 3583,
-     "form": "WWDWW"
     },
     {
      "pos": 8,
@@ -487,19 +487,6 @@
     },
     {
      "pos": 14,
-     "team": "Bandırmaspor",
-     "p": 15,
-     "w": 4,
-     "d": 5,
-     "l": 6,
-     "gf": 19,
-     "ga": 18,
-     "pts": 17,
-     "tid": 3584,
-     "form": "LLLLW"
-    },
-    {
-     "pos": 15,
      "team": "Manisa FK",
      "p": 16,
      "w": 4,
@@ -512,18 +499,31 @@
      "form": "LWLWD"
     },
     {
+     "pos": 15,
+     "team": "Bandırmaspor",
+     "p": 16,
+     "w": 4,
+     "d": 5,
+     "l": 7,
+     "gf": 20,
+     "ga": 22,
+     "pts": 17,
+     "tid": 3584,
+     "form": "LLLWL"
+    },
+    {
      "pos": 16,
      "team": "Vanspor FK",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 18,
-     "ga": 25,
-     "pts": 16,
+     "gf": 19,
+     "ga": 26,
+     "pts": 17,
      "ded": 2,
      "tid": 6342,
-     "form": "LWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 17,
@@ -541,15 +541,15 @@
     {
      "pos": 18,
      "team": "Sivasspor",
-     "p": 15,
+     "p": 16,
      "w": 2,
      "d": 7,
-     "l": 6,
+     "l": 7,
      "gf": 17,
-     "ga": 25,
+     "ga": 29,
      "pts": 13,
      "tid": 1002,
-     "form": "DLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 19,
@@ -578,7 +578,7 @@
      "form": "LLWLD"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-11-25T00:00:00.000Z",
+     "updated": "2026-11-28T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -638,6 +638,19 @@
       },
       {
        "pos": 2,
+       "team": "Aliağa FAŞ",
+       "p": 14,
+       "w": 10,
+       "d": 2,
+       "l": 2,
+       "gf": 28,
+       "ga": 16,
+       "pts": 32,
+       "tid": 21993,
+       "form": "DDWWW"
+      },
+      {
+       "pos": 3,
        "team": "Elazığspor",
        "p": 13,
        "w": 9,
@@ -650,20 +663,33 @@
        "form": "WWDDW"
       },
       {
-       "pos": 3,
-       "team": "Aliağa FAŞ",
-       "p": 13,
-       "w": 9,
-       "d": 2,
+       "pos": 4,
+       "team": "Şanlıurfaspor",
+       "p": 14,
+       "w": 8,
+       "d": 4,
        "l": 2,
-       "gf": 25,
-       "ga": 16,
-       "pts": 29,
-       "tid": 21993,
-       "form": "LDDWW"
+       "gf": 32,
+       "ga": 17,
+       "pts": 28,
+       "tid": 3613,
+       "form": "LWWDW"
       },
       {
-       "pos": 4,
+       "pos": 5,
+       "team": "İnegöl Kafkas Gençlik",
+       "p": 14,
+       "w": 8,
+       "d": 3,
+       "l": 3,
+       "gf": 27,
+       "ga": 16,
+       "pts": 27,
+       "tid": 21996,
+       "form": "LDWWD"
+      },
+      {
+       "pos": 6,
        "team": "Güzide Gebzespor",
        "p": 13,
        "w": 8,
@@ -676,46 +702,33 @@
        "form": "WWLWL"
       },
       {
-       "pos": 5,
-       "team": "İnegöl Kafkas Gençlik",
-       "p": 13,
-       "w": 8,
-       "d": 2,
-       "l": 3,
-       "gf": 26,
-       "ga": 15,
-       "pts": 26,
-       "tid": 21996,
-       "form": "WLDWW"
-      },
-      {
-       "pos": 6,
-       "team": "Şanlıurfaspor",
-       "p": 13,
-       "w": 7,
-       "d": 4,
-       "l": 2,
-       "gf": 29,
-       "ga": 15,
-       "pts": 25,
-       "tid": 3613,
-       "form": "WLWWD"
-      },
-      {
        "pos": 7,
        "team": "Çorluspor 1947",
-       "p": 13,
+       "p": 14,
        "w": 7,
        "d": 3,
-       "l": 3,
-       "gf": 22,
-       "ga": 15,
+       "l": 4,
+       "gf": 23,
+       "ga": 18,
        "pts": 24,
        "tid": 22451,
-       "form": "WWDLW"
+       "form": "WDLWL"
       },
       {
        "pos": 8,
+       "team": "Sebat Gençlikspor",
+       "p": 14,
+       "w": 6,
+       "d": 3,
+       "l": 5,
+       "gf": 31,
+       "ga": 20,
+       "pts": 21,
+       "tid": 22010,
+       "form": "WWLWW"
+      },
+      {
+       "pos": 9,
        "team": "Erbaaspor",
        "p": 13,
        "w": 6,
@@ -726,19 +739,6 @@
        "pts": 20,
        "tid": 7401,
        "form": "WWDLW"
-      },
-      {
-       "pos": 9,
-       "team": "Sebat Gençlikspor",
-       "p": 13,
-       "w": 5,
-       "d": 3,
-       "l": 5,
-       "gf": 28,
-       "ga": 19,
-       "pts": 18,
-       "tid": 22010,
-       "form": "DWWLW"
       },
       {
        "pos": 10,
@@ -755,6 +755,32 @@
       },
       {
        "pos": 11,
+       "team": "Ankaraspor",
+       "p": 14,
+       "w": 5,
+       "d": 1,
+       "l": 8,
+       "gf": 21,
+       "ga": 23,
+       "pts": 16,
+       "tid": 780,
+       "form": "WDLLW"
+      },
+      {
+       "pos": 12,
+       "team": "Isparta 32 Spor",
+       "p": 14,
+       "w": 4,
+       "d": 4,
+       "l": 6,
+       "gf": 21,
+       "ga": 23,
+       "pts": 16,
+       "tid": 6523,
+       "form": "LWDLD"
+      },
+      {
+       "pos": 13,
        "team": "Menemen FK",
        "p": 13,
        "w": 4,
@@ -767,57 +793,31 @@
        "form": "WDLDD"
       },
       {
-       "pos": 12,
-       "team": "Isparta 32 Spor",
-       "p": 13,
-       "w": 4,
-       "d": 3,
-       "l": 6,
-       "gf": 20,
-       "ga": 22,
-       "pts": 15,
-       "tid": 6523,
-       "form": "LLWDL"
-      },
-      {
-       "pos": 13,
-       "team": "Ankaraspor",
-       "p": 13,
-       "w": 4,
-       "d": 1,
-       "l": 8,
-       "gf": 17,
-       "ga": 23,
-       "pts": 13,
-       "tid": 780,
-       "form": "LWDLL"
-      },
-      {
        "pos": 14,
        "team": "Somaspor",
-       "p": 13,
+       "p": 14,
        "w": 3,
        "d": 3,
-       "l": 7,
-       "gf": 13,
-       "ga": 24,
+       "l": 8,
+       "gf": 15,
+       "ga": 27,
        "pts": 12,
        "tid": 6538,
-       "form": "DWLDL"
+       "form": "WLDLL"
       },
       {
        "pos": 15,
        "team": "Kastamonuspor",
-       "p": 13,
+       "p": 14,
        "w": 2,
        "d": 2,
-       "l": 9,
+       "l": 10,
        "gf": 10,
-       "ga": 43,
+       "ga": 46,
        "pts": 5,
        "ded": 3,
        "tid": 3594,
-       "form": "LLLDL"
+       "form": "LLDLL"
       },
       {
        "pos": 16,
@@ -836,12 +836,12 @@
       {
        "pos": 17,
        "team": "Hatayspor",
-       "p": 13,
+       "p": 14,
        "w": 1,
        "d": 1,
-       "l": 11,
+       "l": 12,
        "gf": 6,
-       "ga": 29,
+       "ga": 33,
        "pts": 0,
        "ded": 4,
        "tid": 3575,
@@ -865,46 +865,46 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-11-25T00:00:00.000Z",
+     "updated": "2026-11-28T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
        "team": "Yeni Orduspor",
-       "p": 12,
-       "w": 9,
+       "p": 13,
+       "w": 10,
        "d": 0,
        "l": 3,
-       "gf": 26,
-       "ga": 13,
-       "pts": 27,
+       "gf": 29,
+       "ga": 14,
+       "pts": 30,
        "tid": 7426,
-       "form": "WWWWL"
+       "form": "WWWLW"
       },
       {
        "pos": 2,
-       "team": "Sakaryaspor",
-       "p": 12,
+       "team": "24 Erzincanspor",
+       "p": 13,
        "w": 8,
-       "d": 1,
-       "l": 3,
+       "d": 3,
+       "l": 2,
        "gf": 25,
-       "ga": 14,
-       "pts": 25,
-       "tid": 3602,
-       "form": "LLLWW"
+       "ga": 15,
+       "pts": 27,
+       "tid": 7392,
+       "form": "WWWLW"
       },
       {
        "pos": 3,
-       "team": "24 Erzincanspor",
-       "p": 12,
-       "w": 7,
-       "d": 3,
-       "l": 2,
-       "gf": 22,
-       "ga": 14,
-       "pts": 24,
-       "tid": 7392,
-       "form": "LWWWL"
+       "team": "Sakaryaspor",
+       "p": 13,
+       "w": 8,
+       "d": 2,
+       "l": 3,
+       "gf": 27,
+       "ga": 16,
+       "pts": 26,
+       "tid": 3602,
+       "form": "LLWWD"
       },
       {
        "pos": 4,
@@ -973,6 +973,19 @@
       },
       {
        "pos": 9,
+       "team": "Karacabey Belediyespor",
+       "p": 13,
+       "w": 5,
+       "d": 4,
+       "l": 4,
+       "gf": 17,
+       "ga": 23,
+       "pts": 19,
+       "tid": 7407,
+       "form": "DWLWD"
+      },
+      {
+       "pos": 10,
        "team": "1461 Trabzon FK",
        "p": 12,
        "w": 5,
@@ -983,19 +996,6 @@
        "pts": 18,
        "tid": 6340,
        "form": "DWLWL"
-      },
-      {
-       "pos": 10,
-       "team": "Karacabey Belediyespor",
-       "p": 12,
-       "w": 5,
-       "d": 3,
-       "l": 4,
-       "gf": 15,
-       "ga": 21,
-       "pts": 18,
-       "tid": 7407,
-       "form": "LDWLW"
       },
       {
        "pos": 11,
@@ -1053,30 +1053,30 @@
       {
        "pos": 15,
        "team": "Serik Spor",
-       "p": 13,
+       "p": 14,
        "w": 2,
        "d": 4,
-       "l": 7,
-       "gf": 11,
-       "ga": 22,
+       "l": 8,
+       "gf": 12,
+       "ga": 25,
        "pts": 7,
        "ded": 3,
        "tid": 7421,
-       "form": "WDDLL"
+       "form": "DDLLL"
       },
       {
        "pos": 16,
        "team": "İnegölspor",
-       "p": 12,
+       "p": 13,
        "w": 2,
        "d": 2,
-       "l": 8,
-       "gf": 12,
-       "ga": 22,
+       "l": 9,
+       "gf": 13,
+       "ga": 25,
        "pts": 5,
        "ded": 3,
        "tid": 3612,
-       "form": "LLLWL"
+       "form": "LLWLL"
       },
       {
        "pos": 17,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-11-25T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "3-lig",
@@ -1128,6 +1128,19 @@
       },
       {
        "pos": 2,
+       "team": "Karabük İdman Yurdu",
+       "p": 14,
+       "w": 7,
+       "d": 3,
+       "l": 4,
+       "gf": 19,
+       "ga": 17,
+       "pts": 24,
+       "tid": 20294,
+       "form": "DDWWW"
+      },
+      {
+       "pos": 3,
        "team": "Düzcespor",
        "p": 13,
        "w": 6,
@@ -1140,20 +1153,33 @@
        "form": "WDWWW"
       },
       {
-       "pos": 3,
+       "pos": 4,
        "team": "Küçükçekmece Sinopspor",
-       "p": 13,
+       "p": 14,
        "w": 6,
        "d": 5,
-       "l": 2,
+       "l": 3,
        "gf": 23,
-       "ga": 17,
+       "ga": 18,
        "pts": 23,
        "tid": 21994,
-       "form": "DDWDW"
+       "form": "DWDWL"
       },
       {
-       "pos": 4,
+       "pos": 5,
+       "team": "Amasyaspor 1968",
+       "p": 14,
+       "w": 6,
+       "d": 5,
+       "l": 3,
+       "gf": 16,
+       "ga": 14,
+       "pts": 23,
+       "tid": 19299,
+       "form": "WLDWW"
+      },
+      {
+       "pos": 6,
        "team": "Pazarspor",
        "p": 13,
        "w": 6,
@@ -1166,33 +1192,20 @@
        "form": "DLDWL"
       },
       {
-       "pos": 5,
-       "team": "Karabük İdman Yurdu",
-       "p": 13,
-       "w": 6,
-       "d": 3,
-       "l": 4,
-       "gf": 18,
-       "ga": 17,
-       "pts": 21,
-       "tid": 20294,
-       "form": "LDDWW"
-      },
-      {
-       "pos": 6,
-       "team": "Amasyaspor 1968",
-       "p": 13,
+       "pos": 7,
+       "team": "Orduspor 1967",
+       "p": 14,
        "w": 5,
        "d": 5,
-       "l": 3,
-       "gf": 15,
-       "ga": 14,
+       "l": 4,
+       "gf": 22,
+       "ga": 19,
        "pts": 20,
-       "tid": 19299,
-       "form": "DWLDW"
+       "tid": 17261,
+       "form": "DDWLW"
       },
       {
-       "pos": 7,
+       "pos": 8,
        "team": "Silivrispor",
        "p": 13,
        "w": 5,
@@ -1205,56 +1218,43 @@
        "form": "WDWWD"
       },
       {
-       "pos": 8,
+       "pos": 9,
        "team": "İnkılapspor",
-       "p": 13,
+       "p": 14,
        "w": 5,
        "d": 3,
-       "l": 5,
+       "l": 6,
        "gf": 18,
-       "ga": 22,
+       "ga": 23,
        "pts": 18,
        "tid": 26467,
-       "form": "WDWLW"
-      },
-      {
-       "pos": 9,
-       "team": "Kartal Bulvarspor",
-       "p": 13,
-       "w": 4,
-       "d": 5,
-       "l": 4,
-       "gf": 21,
-       "ga": 16,
-       "pts": 17,
-       "tid": 19301,
-       "form": "LWDDL"
+       "form": "DWLWL"
       },
       {
        "pos": 10,
-       "team": "Orduspor 1967",
-       "p": 13,
+       "team": "Kartal Bulvarspor",
+       "p": 14,
        "w": 4,
        "d": 5,
-       "l": 4,
+       "l": 5,
        "gf": 21,
-       "ga": 19,
+       "ga": 17,
        "pts": 17,
-       "tid": 17261,
-       "form": "LDDWL"
+       "tid": 19301,
+       "form": "WDDLL"
       },
       {
        "pos": 11,
        "team": "Galata",
-       "p": 13,
+       "p": 14,
        "w": 4,
        "d": 5,
-       "l": 4,
+       "l": 5,
        "gf": 14,
-       "ga": 13,
+       "ga": 15,
        "pts": 17,
        "tid": 26465,
-       "form": "DLLLW"
+       "form": "LLLWL"
       },
       {
        "pos": 12,
@@ -1271,6 +1271,19 @@
       },
       {
        "pos": 13,
+       "team": "Tokat Bld Plevnespor",
+       "p": 14,
+       "w": 4,
+       "d": 4,
+       "l": 6,
+       "gf": 14,
+       "ga": 18,
+       "pts": 16,
+       "tid": 21035,
+       "form": "DWLDW"
+      },
+      {
+       "pos": 14,
        "team": "Zonguldak Kömürspor",
        "p": 13,
        "w": 3,
@@ -1283,20 +1296,20 @@
        "form": "DLWDD"
       },
       {
-       "pos": 14,
+       "pos": 15,
        "team": "Gölcükspor",
-       "p": 13,
+       "p": 14,
        "w": 3,
        "d": 6,
-       "l": 4,
+       "l": 5,
        "gf": 19,
-       "ga": 22,
+       "ga": 23,
        "pts": 15,
        "tid": 7405,
-       "form": "DDLWW"
+       "form": "DLWWL"
       },
       {
-       "pos": 15,
+       "pos": 16,
        "team": "Karadeniz Ereğli BSK",
        "p": 13,
        "w": 3,
@@ -1309,30 +1322,17 @@
        "form": "DDLLL"
       },
       {
-       "pos": 16,
-       "team": "Tokat Bld Plevnespor",
-       "p": 13,
-       "w": 3,
-       "d": 4,
-       "l": 6,
-       "gf": 13,
-       "ga": 18,
-       "pts": 13,
-       "tid": 21035,
-       "form": "LDWLD"
-      },
-      {
        "pos": 17,
        "team": "Beykoz Anadolu",
-       "p": 13,
-       "w": 2,
+       "p": 14,
+       "w": 3,
        "d": 5,
        "l": 6,
-       "gf": 13,
+       "gf": 15,
        "ga": 20,
-       "pts": 11,
+       "pts": 14,
        "tid": 3609,
-       "form": "DDLLL"
+       "form": "DLLLW"
       },
       {
        "pos": 18,
@@ -1355,6 +1355,19 @@
      "rows": [
       {
        "pos": 1,
+       "team": "Balıkesirspor",
+       "p": 14,
+       "w": 9,
+       "d": 3,
+       "l": 2,
+       "gf": 40,
+       "ga": 20,
+       "pts": 30,
+       "tid": 3568,
+       "form": "WWDWW"
+      },
+      {
+       "pos": 2,
        "team": "Etimesgut SK",
        "p": 13,
        "w": 9,
@@ -1365,19 +1378,6 @@
        "pts": 29,
        "tid": 3587,
        "form": "LWWWW"
-      },
-      {
-       "pos": 2,
-       "team": "Nilüfer Belediye",
-       "p": 13,
-       "w": 8,
-       "d": 4,
-       "l": 1,
-       "gf": 30,
-       "ga": 6,
-       "pts": 28,
-       "tid": 24602,
-       "form": "WDLWW"
       },
       {
        "pos": 3,
@@ -1394,16 +1394,16 @@
       },
       {
        "pos": 4,
-       "team": "Balıkesirspor",
-       "p": 13,
+       "team": "Nilüfer Belediye",
+       "p": 14,
        "w": 8,
-       "d": 3,
+       "d": 4,
        "l": 2,
-       "gf": 36,
-       "ga": 20,
-       "pts": 27,
-       "tid": 3568,
-       "form": "DWWDW"
+       "gf": 31,
+       "ga": 8,
+       "pts": 28,
+       "tid": 24602,
+       "form": "DLWWL"
       },
       {
        "pos": 5,
@@ -1420,6 +1420,19 @@
       },
       {
        "pos": 6,
+       "team": "Bigaspor",
+       "p": 14,
+       "w": 8,
+       "d": 2,
+       "l": 4,
+       "gf": 23,
+       "ga": 16,
+       "pts": 26,
+       "tid": 6512,
+       "form": "LWLWW"
+      },
+      {
+       "pos": 7,
        "team": "Bursa Yıldırımspor",
        "p": 13,
        "w": 6,
@@ -1430,19 +1443,6 @@
        "pts": 23,
        "tid": 6517,
        "form": "DWLWL"
-      },
-      {
-       "pos": 7,
-       "team": "Bigaspor",
-       "p": 13,
-       "w": 7,
-       "d": 2,
-       "l": 4,
-       "gf": 20,
-       "ga": 16,
-       "pts": 23,
-       "tid": 6512,
-       "form": "WLWLW"
       },
       {
        "pos": 8,
@@ -1485,6 +1485,19 @@
       },
       {
        "pos": 11,
+       "team": "Alanya 1221 FK",
+       "p": 14,
+       "w": 4,
+       "d": 2,
+       "l": 8,
+       "gf": 17,
+       "ga": 32,
+       "pts": 14,
+       "tid": 15361,
+       "form": "WDWLW"
+      },
+      {
+       "pos": 12,
        "team": "Uşak Spor",
        "p": 13,
        "w": 3,
@@ -1497,7 +1510,7 @@
        "form": "LLLWW"
       },
       {
-       "pos": 12,
+       "pos": 13,
        "team": "Kepezspor",
        "p": 13,
        "w": 3,
@@ -1508,19 +1521,6 @@
        "pts": 11,
        "tid": 6529,
        "form": "WLLWL"
-      },
-      {
-       "pos": 13,
-       "team": "Alanya 1221 FK",
-       "p": 13,
-       "w": 3,
-       "d": 2,
-       "l": 8,
-       "gf": 15,
-       "ga": 31,
-       "pts": 11,
-       "tid": 15361,
-       "form": "LWDWL"
       },
       {
        "pos": 14,
@@ -1538,31 +1538,18 @@
       {
        "pos": 15,
        "team": "Söke 1970",
-       "p": 13,
+       "p": 14,
        "w": 1,
        "d": 6,
-       "l": 6,
+       "l": 7,
        "gf": 16,
-       "ga": 26,
+       "ga": 30,
        "pts": 9,
        "tid": 19303,
-       "form": "LDDLL"
+       "form": "DDLLL"
       },
       {
        "pos": 16,
-       "team": "Bucaspor 1928",
-       "p": 13,
-       "w": 2,
-       "d": 2,
-       "l": 9,
-       "gf": 10,
-       "ga": 26,
-       "pts": 8,
-       "tid": 7396,
-       "form": "LDDLL"
-      },
-      {
-       "pos": 17,
        "team": "Denizli İYG",
        "p": 13,
        "w": 1,
@@ -1573,6 +1560,19 @@
        "pts": 8,
        "tid": 26470,
        "form": "LDDLL"
+      },
+      {
+       "pos": 17,
+       "team": "Bucaspor 1928",
+       "p": 14,
+       "w": 2,
+       "d": 2,
+       "l": 10,
+       "gf": 10,
+       "ga": 29,
+       "pts": 8,
+       "tid": 7396,
+       "form": "DDLLL"
       },
       {
        "pos": 18,
@@ -1608,6 +1608,19 @@
       },
       {
        "pos": 2,
+       "team": "Bitlis Özgüzelderespor",
+       "p": 14,
+       "w": 9,
+       "d": 2,
+       "l": 3,
+       "gf": 33,
+       "ga": 11,
+       "pts": 29,
+       "tid": 6513,
+       "form": "LWLWW"
+      },
+      {
+       "pos": 3,
        "team": "Talasgücü Belediyespor",
        "p": 13,
        "w": 9,
@@ -1620,7 +1633,20 @@
        "form": "LWWWL"
       },
       {
-       "pos": 3,
+       "pos": 4,
+       "team": "Niğde Belediyesispor",
+       "p": 14,
+       "w": 9,
+       "d": 2,
+       "l": 3,
+       "gf": 27,
+       "ga": 15,
+       "pts": 29,
+       "tid": 22445,
+       "form": "WDLWD"
+      },
+      {
+       "pos": 5,
        "team": "Mazıdağı Fosfatspor",
        "p": 13,
        "w": 8,
@@ -1633,33 +1659,20 @@
        "form": "DWLWW"
       },
       {
-       "pos": 4,
-       "team": "Niğde Belediyesispor",
-       "p": 13,
-       "w": 9,
-       "d": 1,
-       "l": 3,
-       "gf": 27,
-       "ga": 15,
-       "pts": 28,
-       "tid": 22445,
-       "form": "WWDLW"
-      },
-      {
-       "pos": 5,
-       "team": "Bitlis Özgüzelderespor",
-       "p": 13,
-       "w": 8,
-       "d": 2,
-       "l": 3,
-       "gf": 27,
-       "ga": 10,
-       "pts": 26,
-       "tid": 6513,
-       "form": "WLWLW"
-      },
-      {
        "pos": 6,
+       "team": "Kırıkkale Büyük Anadolu",
+       "p": 14,
+       "w": 8,
+       "d": 3,
+       "l": 3,
+       "gf": 26,
+       "ga": 15,
+       "pts": 27,
+       "tid": 6531,
+       "form": "WWWDW"
+      },
+      {
+       "pos": 7,
        "team": "Karaköprü Belediyespor",
        "p": 13,
        "w": 8,
@@ -1672,7 +1685,20 @@
        "form": "DLDWL"
       },
       {
-       "pos": 7,
+       "pos": 8,
+       "team": "Yeni Mersin Idmanyurdu",
+       "p": 13,
+       "w": 8,
+       "d": 1,
+       "l": 4,
+       "gf": 19,
+       "ga": 12,
+       "pts": 25,
+       "tid": 6546,
+       "form": "WWWWD"
+      },
+      {
+       "pos": 9,
        "team": "Kırşehir Belediyespor",
        "p": 13,
        "w": 7,
@@ -1683,32 +1709,6 @@
        "pts": 24,
        "tid": 6341,
        "form": "DDWLL"
-      },
-      {
-       "pos": 8,
-       "team": "Kırıkkale Büyük Anadolu",
-       "p": 13,
-       "w": 7,
-       "d": 3,
-       "l": 3,
-       "gf": 24,
-       "ga": 14,
-       "pts": 24,
-       "tid": 6531,
-       "form": "DWWWD"
-      },
-      {
-       "pos": 9,
-       "team": "Yeni Mersin Idmanyurdu",
-       "p": 12,
-       "w": 8,
-       "d": 0,
-       "l": 4,
-       "gf": 19,
-       "ga": 12,
-       "pts": 24,
-       "tid": 6546,
-       "form": "WWWWW"
       },
       {
        "pos": 10,
@@ -1791,25 +1791,25 @@
       {
        "pos": 16,
        "team": "Adanaspor",
-       "p": 13,
+       "p": 14,
        "w": 2,
        "d": 1,
-       "l": 10,
-       "gf": 13,
-       "ga": 39,
+       "l": 11,
+       "gf": 14,
+       "ga": 45,
        "pts": 7,
        "tid": 3564,
-       "form": "DLLWW"
+       "form": "LLWWL"
       },
       {
        "pos": 17,
        "team": "Karaman FK",
-       "p": 12,
+       "p": 13,
        "w": 2,
        "d": 0,
-       "l": 10,
-       "gf": 9,
-       "ga": 37,
+       "l": 11,
+       "gf": 10,
+       "ga": 39,
        "pts": 6,
        "tid": 6526,
        "form": "LLLLL"

@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-27T00:00:00.000Z",
+ "updated": "2026-11-28T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -172,6 +172,19 @@
     },
     {
      "pos": 10,
+     "team": "Excelsior",
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 20,
+     "ga": 31,
+     "pts": 17,
+     "tid": 196,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 11,
      "team": "Groningen",
      "p": 14,
      "w": 4,
@@ -184,7 +197,7 @@
      "form": "DLLLD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "PEC Zwolle",
      "p": 13,
      "w": 4,
@@ -197,7 +210,7 @@
      "form": "WDWDW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "NEC Nijmegen",
      "p": 13,
      "w": 3,
@@ -208,19 +221,6 @@
      "pts": 14,
      "tid": 413,
      "form": "DDLWL"
-    },
-    {
-     "pos": 13,
-     "team": "Excelsior",
-     "p": 13,
-     "w": 4,
-     "d": 2,
-     "l": 7,
-     "gf": 19,
-     "ga": 31,
-     "pts": 14,
-     "tid": 196,
-     "form": "LLLLW"
     },
     {
      "pos": 14,
@@ -251,15 +251,15 @@
     {
      "pos": 16,
      "team": "Telstar",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 4,
-     "l": 7,
+     "l": 8,
      "gf": 19,
-     "ga": 28,
+     "ga": 29,
      "pts": 10,
      "tid": 427,
-     "form": "LLWDL"
+     "form": "LWDLL"
     },
     {
      "pos": 17,
@@ -288,7 +288,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -577,7 +577,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",
@@ -604,18 +604,31 @@
     {
      "pos": 1,
      "team": "Quick Boys",
-     "p": 14,
-     "w": 12,
+     "p": 15,
+     "w": 13,
      "d": 1,
      "l": 1,
-     "gf": 37,
+     "gf": 39,
      "ga": 10,
-     "pts": 37,
+     "pts": 40,
      "tid": 1272,
-     "form": "DWWWW"
+     "form": "WWWWW"
     },
     {
      "pos": 2,
+     "team": "IJsselmeervogels",
+     "p": 15,
+     "w": 10,
+     "d": 1,
+     "l": 4,
+     "gf": 24,
+     "ga": 15,
+     "pts": 31,
+     "tid": 1280,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 3,
      "team": "HHC",
      "p": 14,
      "w": 9,
@@ -628,7 +641,7 @@
      "form": "WWWWW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Kozakken Boys",
      "p": 14,
      "w": 8,
@@ -641,30 +654,17 @@
      "form": "DLWWD"
     },
     {
-     "pos": 4,
-     "team": "IJsselmeervogels",
-     "p": 14,
-     "w": 9,
-     "d": 1,
-     "l": 4,
-     "gf": 22,
-     "ga": 14,
-     "pts": 28,
-     "tid": 1280,
-     "form": "WWWWL"
-    },
-    {
      "pos": 5,
      "team": "GVVV Veenendaal",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 1,
      "l": 5,
-     "gf": 31,
-     "ga": 24,
-     "pts": 25,
+     "gf": 33,
+     "ga": 25,
+     "pts": 28,
      "tid": 1261,
-     "form": "LWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 6,
@@ -682,15 +682,15 @@
     {
      "pos": 7,
      "team": "De Treffers",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 5,
-     "l": 3,
+     "l": 4,
      "gf": 33,
-     "ga": 21,
+     "ga": 23,
      "pts": 23,
      "tid": 1277,
-     "form": "WDLLD"
+     "form": "DLLDL"
     },
     {
      "pos": 8,
@@ -708,18 +708,31 @@
     {
      "pos": 9,
      "team": "Barendrecht",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 2,
-     "l": 6,
-     "gf": 24,
-     "ga": 24,
+     "l": 7,
+     "gf": 25,
+     "ga": 26,
      "pts": 20,
      "tid": 1271,
-     "form": "WWLLL"
+     "form": "WLLLL"
     },
     {
      "pos": 10,
+     "team": "Almere City II",
+     "p": 15,
+     "w": 6,
+     "d": 1,
+     "l": 8,
+     "gf": 33,
+     "ga": 31,
+     "pts": 19,
+     "tid": 9130,
+     "form": "WLLWW"
+    },
+    {
+     "pos": 11,
      "team": "AFC Amsterdam",
      "p": 14,
      "w": 5,
@@ -730,19 +743,6 @@
      "pts": 17,
      "tid": 1252,
      "form": "LLDWL"
-    },
-    {
-     "pos": 11,
-     "team": "Almere City II",
-     "p": 14,
-     "w": 5,
-     "d": 1,
-     "l": 8,
-     "gf": 27,
-     "ga": 29,
-     "pts": 16,
-     "tid": 9130,
-     "form": "LWLLW"
     },
     {
      "pos": 12,
@@ -785,58 +785,58 @@
     },
     {
      "pos": 15,
-     "team": "Sparta Rotterdam II",
-     "p": 14,
+     "team": "Hoek",
+     "p": 15,
      "w": 3,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 34,
-     "ga": 33,
-     "pts": 14,
-     "tid": 10320,
-     "form": "LDDLL"
+     "gf": 18,
+     "ga": 26,
+     "pts": 15,
+     "tid": 1276,
+     "form": "LLWDD"
     },
     {
      "pos": 16,
-     "team": "Hoek",
-     "p": 14,
+     "team": "Sparta Rotterdam II",
+     "p": 15,
      "w": 3,
      "d": 5,
-     "l": 6,
-     "gf": 16,
-     "ga": 24,
+     "l": 7,
+     "gf": 35,
+     "ga": 35,
      "pts": 14,
-     "tid": 1276,
-     "form": "DLLWD"
+     "tid": 10320,
+     "form": "DDLLL"
     },
     {
      "pos": 17,
      "team": "Kloetinge",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 4,
-     "l": 8,
-     "gf": 22,
-     "ga": 38,
+     "l": 9,
+     "gf": 24,
+     "ga": 44,
      "pts": 10,
      "tid": 3930,
-     "form": "LLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 18,
      "team": "ROHDA Raalte",
-     "p": 14,
+     "p": 15,
      "w": 0,
-     "d": 2,
+     "d": 3,
      "l": 12,
-     "gf": 11,
-     "ga": 41,
-     "pts": 2,
+     "gf": 13,
+     "ga": 43,
+     "pts": 3,
      "tid": 6269,
-     "form": "LLLDL"
+     "form": "LLDLD"
     }
    ],
-   "updated": "2026-11-24T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   }
  ]
 }
