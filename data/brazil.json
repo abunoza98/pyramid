@@ -4,7 +4,7 @@
  "adjective": "Brazilian",
  "season": "2026",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Clubs qualify for Série D through their state championships",
  "leagues": [
   {
@@ -115,15 +115,15 @@
     {
      "pos": 6,
      "team": "Bahia",
-     "p": 36,
-     "w": 14,
+     "p": 37,
+     "w": 15,
      "d": 12,
      "l": 10,
-     "gf": 50,
-     "ga": 46,
-     "pts": 54,
+     "gf": 52,
+     "ga": 47,
+     "pts": 57,
      "tid": 118,
-     "form": "DWLDL"
+     "form": "WLDLW"
     },
     {
      "pos": 7,
@@ -219,15 +219,15 @@
     {
      "pos": 14,
      "team": "Botafogo",
-     "p": 36,
+     "p": 37,
      "w": 11,
      "d": 10,
-     "l": 15,
-     "gf": 47,
-     "ga": 58,
+     "l": 16,
+     "gf": 48,
+     "ga": 60,
      "pts": 43,
      "tid": 120,
-     "form": "LLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 15,
@@ -308,7 +308,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -389,7 +389,7 @@
      "ga": 33,
      "pts": 65,
      "tid": 154,
-     "form": "DDLWL"
+     "form": "DLWLW"
     },
     {
      "pos": 5,
@@ -402,7 +402,7 @@
      "ga": 32,
      "pts": 62,
      "tid": 140,
-     "form": "LWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 6,
@@ -600,7 +600,7 @@
      "form": "DDLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "serie-c",

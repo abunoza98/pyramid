@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-28T00:00:00.000Z",
+     "updated": "2026-11-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1752,15 +1752,15 @@
       {
        "pos": 13,
        "team": "Yozgat Bld Bozokspor",
-       "p": 13,
+       "p": 14,
        "w": 3,
-       "d": 3,
+       "d": 4,
        "l": 7,
        "gf": 8,
        "ga": 27,
-       "pts": 12,
+       "pts": 13,
        "tid": 22448,
-       "form": "WLDLW"
+       "form": "LDLWD"
       },
       {
        "pos": 14,
@@ -1817,15 +1817,15 @@
       {
        "pos": 18,
        "team": "Yeni Malatyaspor",
-       "p": 13,
+       "p": 14,
        "w": 0,
-       "d": 0,
+       "d": 1,
        "l": 13,
        "gf": 0,
        "ga": 39,
-       "pts": 0,
+       "pts": 1,
        "tid": 999,
-       "form": "LLLLL"
+       "form": "LLLLD"
       }
      ]
     }
