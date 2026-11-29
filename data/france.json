@@ -81,6 +81,19 @@
     },
     {
      "pos": 3,
+     "team": "Marseille",
+     "p": 12,
+     "w": 7,
+     "d": 0,
+     "l": 5,
+     "gf": 26,
+     "ga": 17,
+     "pts": 21,
+     "tid": 81,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 4,
      "team": "Brest",
      "p": 12,
      "w": 6,
@@ -93,7 +106,7 @@
      "form": "LWWWW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Lille",
      "p": 12,
      "w": 6,
@@ -106,7 +119,7 @@
      "form": "DWWLL"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Lyon",
      "p": 11,
      "w": 6,
@@ -119,7 +132,7 @@
      "form": "WLWLW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Nice",
      "p": 12,
      "w": 6,
@@ -130,19 +143,6 @@
      "pts": 20,
      "tid": 84,
      "form": "WWWLW"
-    },
-    {
-     "pos": 7,
-     "team": "Marseille",
-     "p": 11,
-     "w": 6,
-     "d": 0,
-     "l": 5,
-     "gf": 24,
-     "ga": 17,
-     "pts": 18,
-     "tid": 81,
-     "form": "WWWWL"
     },
     {
      "pos": 8,
@@ -237,19 +237,6 @@
     },
     {
      "pos": 15,
-     "team": "Auxerre",
-     "p": 11,
-     "w": 3,
-     "d": 2,
-     "l": 6,
-     "gf": 14,
-     "ga": 25,
-     "pts": 11,
-     "tid": 108,
-     "form": "WDLLD"
-    },
-    {
-     "pos": 16,
      "team": "Troyes",
      "p": 12,
      "w": 3,
@@ -260,6 +247,19 @@
      "pts": 11,
      "tid": 110,
      "form": "DWLWL"
+    },
+    {
+     "pos": 16,
+     "team": "Auxerre",
+     "p": 12,
+     "w": 3,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 27,
+     "pts": 11,
+     "tid": 108,
+     "form": "DLLDL"
     },
     {
      "pos": 17,

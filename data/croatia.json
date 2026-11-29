@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -66,15 +66,15 @@
     {
      "pos": 2,
      "team": "Dinamo Zagreb",
-     "p": 13,
-     "w": 9,
+     "p": 14,
+     "w": 10,
      "d": 1,
      "l": 3,
-     "gf": 31,
+     "gf": 34,
      "ga": 17,
-     "pts": 28,
+     "pts": 31,
      "tid": 620,
-     "form": "WWLWW"
+     "form": "WLWWW"
     },
     {
      "pos": 3,
@@ -170,18 +170,18 @@
     {
      "pos": 10,
      "team": "Gorica",
-     "p": 14,
+     "p": 15,
      "w": 1,
      "d": 4,
-     "l": 9,
+     "l": 10,
      "gf": 10,
-     "ga": 27,
+     "ga": 30,
      "pts": 7,
      "tid": 1068,
-     "form": "DDLLL"
+     "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "prva-nl",
@@ -230,29 +230,29 @@
     },
     {
      "pos": 2,
-     "team": "Jadran LP",
-     "p": 13,
-     "w": 6,
-     "d": 5,
-     "l": 2,
+     "team": "Croatia Zmijavci",
+     "p": 14,
+     "w": 8,
+     "d": 2,
+     "l": 4,
      "gf": 21,
-     "ga": 15,
-     "pts": 23,
-     "tid": 5708,
-     "form": "DLDWW"
+     "ga": 14,
+     "pts": 26,
+     "tid": 6254,
+     "form": "LLWDW"
     },
     {
      "pos": 3,
-     "team": "Croatia Zmijavci",
-     "p": 13,
-     "w": 7,
-     "d": 2,
-     "l": 4,
-     "gf": 19,
-     "ga": 13,
+     "team": "Jadran LP",
+     "p": 14,
+     "w": 6,
+     "d": 5,
+     "l": 3,
+     "gf": 22,
+     "ga": 17,
      "pts": 23,
-     "tid": 6254,
-     "form": "WLLWD"
+     "tid": 5708,
+     "form": "LDWWL"
     },
     {
      "pos": 4,
@@ -269,6 +269,19 @@
     },
     {
      "pos": 5,
+     "team": "Cibalia",
+     "p": 14,
+     "w": 5,
+     "d": 5,
+     "l": 4,
+     "gf": 14,
+     "ga": 14,
+     "pts": 20,
+     "tid": 1021,
+     "form": "WWLLD"
+    },
+    {
+     "pos": 6,
      "team": "Kustošija",
      "p": 13,
      "w": 5,
@@ -279,19 +292,6 @@
      "pts": 19,
      "tid": 1481,
      "form": "WWWWL"
-    },
-    {
-     "pos": 6,
-     "team": "Cibalia",
-     "p": 13,
-     "w": 5,
-     "d": 4,
-     "l": 4,
-     "gf": 13,
-     "ga": 13,
-     "pts": 19,
-     "tid": 1021,
-     "form": "LWWLL"
     },
     {
      "pos": 7,
@@ -334,6 +334,19 @@
     },
     {
      "pos": 10,
+     "team": "Opatija",
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 15,
+     "ga": 18,
+     "pts": 18,
+     "tid": 6246,
+     "form": "WLWLD"
+    },
+    {
+     "pos": 11,
      "team": "Orijent 1919",
      "p": 14,
      "w": 5,
@@ -346,7 +359,7 @@
      "form": "WWLLL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "BSK Bijelo Brdo",
      "p": 14,
      "w": 5,
@@ -359,7 +372,7 @@
      "form": "WLLDL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Hrvace",
      "p": 14,
      "w": 5,
@@ -370,19 +383,6 @@
      "pts": 17,
      "tid": 6241,
      "form": "DWLWW"
-    },
-    {
-     "pos": 13,
-     "team": "Opatija",
-     "p": 13,
-     "w": 5,
-     "d": 2,
-     "l": 6,
-     "gf": 14,
-     "ga": 17,
-     "pts": 17,
-     "tid": 6246,
-     "form": "WWLWL"
     },
     {
      "pos": 14,
@@ -424,7 +424,7 @@
      "form": "WLLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "druga-nl",

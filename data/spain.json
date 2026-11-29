@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -160,6 +160,19 @@
     },
     {
      "pos": 10,
+     "team": "Osasuna",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 14,
+     "ga": 24,
+     "pts": 16,
+     "tid": 727,
+     "form": "LLDWD"
+    },
+    {
+     "pos": 11,
      "team": "Villarreal",
      "p": 13,
      "w": 4,
@@ -172,7 +185,7 @@
      "form": "DWLWL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Espanyol",
      "p": 13,
      "w": 4,
@@ -185,7 +198,7 @@
      "form": "LLWDW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Deportivo La Coruña",
      "p": 13,
      "w": 3,
@@ -198,7 +211,7 @@
      "form": "DLWDL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Rayo Vallecano",
      "p": 13,
      "w": 4,
@@ -209,19 +222,6 @@
      "pts": 15,
      "tid": 728,
      "form": "LWLLW"
-    },
-    {
-     "pos": 14,
-     "team": "Osasuna",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 13,
-     "ga": 23,
-     "pts": 15,
-     "tid": 727,
-     "form": "WLLDW"
     },
     {
      "pos": 15,
@@ -238,6 +238,19 @@
     },
     {
      "pos": 16,
+     "team": "Valencia",
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 10,
+     "ga": 21,
+     "pts": 13,
+     "tid": 532,
+     "form": "LWLWD"
+    },
+    {
+     "pos": 17,
      "team": "Levante",
      "p": 14,
      "w": 2,
@@ -248,19 +261,6 @@
      "pts": 12,
      "tid": 539,
      "form": "LLDDL"
-    },
-    {
-     "pos": 17,
-     "team": "Valencia",
-     "p": 13,
-     "w": 3,
-     "d": 3,
-     "l": 7,
-     "gf": 9,
-     "ga": 20,
-     "pts": 12,
-     "tid": 532,
-     "form": "DLWLW"
     },
     {
      "pos": 18,
@@ -302,7 +302,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -363,6 +363,19 @@
     },
     {
      "pos": 3,
+     "team": "Granada",
+     "p": 15,
+     "w": 9,
+     "d": 3,
+     "l": 3,
+     "gf": 25,
+     "ga": 16,
+     "pts": 30,
+     "tid": 715,
+     "form": "WWWDW"
+    },
+    {
+     "pos": 4,
      "team": "Girona",
      "p": 16,
      "w": 8,
@@ -375,7 +388,7 @@
      "form": "LLWWL"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Eibar",
      "p": 15,
      "w": 8,
@@ -386,19 +399,6 @@
      "pts": 27,
      "tid": 545,
      "form": "LDDLW"
-    },
-    {
-     "pos": 5,
-     "team": "Granada",
-     "p": 14,
-     "w": 8,
-     "d": 3,
-     "l": 3,
-     "gf": 22,
-     "ga": 15,
-     "pts": 27,
-     "tid": 715,
-     "form": "WWWWD"
     },
     {
      "pos": 6,
@@ -611,18 +611,18 @@
     {
      "pos": 22,
      "team": "Ceuta",
-     "p": 15,
+     "p": 16,
      "w": 1,
      "d": 2,
-     "l": 12,
-     "gf": 12,
-     "ga": 35,
+     "l": 13,
+     "gf": 13,
+     "ga": 38,
      "pts": 5,
      "tid": 10139,
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-11-28T00:00:00.000Z",
+     "updated": "2026-11-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -699,6 +699,19 @@
       },
       {
        "pos": 4,
+       "team": "Racing Ferrol",
+       "p": 14,
+       "w": 6,
+       "d": 4,
+       "l": 4,
+       "gf": 14,
+       "ga": 12,
+       "pts": 22,
+       "tid": 9409,
+       "form": "DLDWD"
+      },
+      {
+       "pos": 5,
        "team": "Avilés",
        "p": 13,
        "w": 6,
@@ -711,7 +724,20 @@
        "form": "LWWDW"
       },
       {
-       "pos": 5,
+       "pos": 6,
+       "team": "Mérida",
+       "p": 14,
+       "w": 6,
+       "d": 3,
+       "l": 5,
+       "gf": 23,
+       "ga": 17,
+       "pts": 21,
+       "tid": 10140,
+       "form": "LWWDD"
+      },
+      {
+       "pos": 7,
        "team": "Barakaldo",
        "p": 14,
        "w": 5,
@@ -724,20 +750,7 @@
        "form": "DWDWW"
       },
       {
-       "pos": 6,
-       "team": "Racing Ferrol",
-       "p": 13,
-       "w": 6,
-       "d": 3,
-       "l": 4,
-       "gf": 13,
-       "ga": 11,
-       "pts": 21,
-       "tid": 9409,
-       "form": "LDLDW"
-      },
-      {
-       "pos": 7,
+       "pos": 8,
        "team": "Ponferradina",
        "p": 14,
        "w": 5,
@@ -750,7 +763,7 @@
        "form": "DDLWW"
       },
       {
-       "pos": 8,
+       "pos": 9,
        "team": "Pontevedra",
        "p": 14,
        "w": 6,
@@ -761,19 +774,6 @@
        "pts": 21,
        "tid": 9407,
        "form": "DWWLL"
-      },
-      {
-       "pos": 9,
-       "team": "Mérida",
-       "p": 13,
-       "w": 6,
-       "d": 2,
-       "l": 5,
-       "gf": 22,
-       "ga": 16,
-       "pts": 20,
-       "tid": 10140,
-       "form": "DLWWD"
       },
       {
        "pos": 10,
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-28T00:00:00.000Z",
+     "updated": "2026-11-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   }
  ]
 }

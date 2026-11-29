@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -69,15 +69,15 @@
     {
      "pos": 2,
      "team": "Ajax",
-     "p": 13,
+     "p": 14,
      "w": 8,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 35,
-     "ga": 15,
-     "pts": 28,
+     "gf": 36,
+     "ga": 16,
+     "pts": 29,
      "tid": 194,
-     "form": "WWWDW"
+     "form": "WWDWD"
     },
     {
      "pos": 3,
@@ -94,6 +94,19 @@
     },
     {
      "pos": 4,
+     "team": "Heerenveen",
+     "p": 14,
+     "w": 8,
+     "d": 3,
+     "l": 3,
+     "gf": 29,
+     "ga": 18,
+     "pts": 27,
+     "tid": 210,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 5,
      "team": "AZ Alkmaar",
      "p": 13,
      "w": 8,
@@ -106,43 +119,30 @@
      "form": "DLLWW"
     },
     {
-     "pos": 5,
-     "team": "Feyenoord",
-     "p": 13,
-     "w": 7,
-     "d": 4,
-     "l": 2,
-     "gf": 38,
-     "ga": 20,
-     "pts": 25,
-     "tid": 209,
-     "form": "WDDLL"
-    },
-    {
      "pos": 6,
-     "team": "Heerenveen",
-     "p": 13,
+     "team": "Feyenoord",
+     "p": 14,
      "w": 7,
-     "d": 3,
-     "l": 3,
-     "gf": 27,
-     "ga": 17,
-     "pts": 24,
-     "tid": 210,
-     "form": "WWWWW"
+     "d": 5,
+     "l": 2,
+     "gf": 39,
+     "ga": 21,
+     "pts": 26,
+     "tid": 209,
+     "form": "DDLLD"
     },
     {
      "pos": 7,
      "team": "Fortuna Sittard",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 5,
-     "l": 2,
-     "gf": 21,
-     "ga": 20,
+     "l": 3,
+     "gf": 22,
+     "ga": 22,
      "pts": 23,
      "tid": 205,
-     "form": "DWDDW"
+     "form": "WDDWL"
     },
     {
      "pos": 8,
@@ -211,6 +211,19 @@
     },
     {
      "pos": 13,
+     "team": "Utrecht",
+     "p": 14,
+     "w": 4,
+     "d": 3,
+     "l": 7,
+     "gf": 27,
+     "ga": 40,
+     "pts": 15,
+     "tid": 207,
+     "form": "DLLLW"
+    },
+    {
+     "pos": 14,
      "team": "NEC Nijmegen",
      "p": 13,
      "w": 3,
@@ -223,7 +236,7 @@
      "form": "DDLWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Sparta Rotterdam",
      "p": 14,
      "w": 3,
@@ -234,19 +247,6 @@
      "pts": 13,
      "tid": 426,
      "form": "LWLLD"
-    },
-    {
-     "pos": 15,
-     "team": "Utrecht",
-     "p": 13,
-     "w": 3,
-     "d": 3,
-     "l": 7,
-     "gf": 23,
-     "ga": 37,
-     "pts": 12,
-     "tid": 207,
-     "form": "WDLLL"
     },
     {
      "pos": 16,
@@ -264,15 +264,15 @@
     {
      "pos": 17,
      "team": "ADO Den Haag",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 3,
-     "l": 8,
-     "gf": 16,
-     "ga": 28,
+     "l": 9,
+     "gf": 19,
+     "ga": 32,
      "pts": 9,
      "tid": 198,
-     "form": "WLLWL"
+     "form": "LLWLL"
     },
     {
      "pos": 18,
@@ -288,7 +288,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -577,7 +577,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",

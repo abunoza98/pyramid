@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -68,44 +68,57 @@
     {
      "pos": 4,
      "team": "TSV Hartberg",
-     "p": 13,
+     "p": 14,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 5,
      "gf": 24,
      "ga": 21,
-     "pts": 20,
+     "pts": 21,
      "tid": 1072,
-     "form": "LWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 5,
-     "team": "Sturm Graz",
-     "p": 13,
-     "w": 5,
-     "d": 4,
-     "l": 4,
-     "gf": 22,
-     "ga": 18,
-     "pts": 19,
-     "tid": 637,
-     "form": "WDDLL"
-    },
-    {
-     "pos": 6,
      "team": "SV Ried",
-     "p": 13,
+     "p": 14,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 4,
      "gf": 23,
      "ga": 23,
-     "pts": 19,
+     "pts": 20,
      "tid": 1028,
-     "form": "WDDLW"
+     "form": "DDLWD"
+    },
+    {
+     "pos": 6,
+     "team": "Sturm Graz",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 23,
+     "ga": 20,
+     "pts": 19,
+     "tid": 637,
+     "form": "DDLLL"
     },
     {
      "pos": 7,
+     "team": "WSG Tirol",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 17,
+     "ga": 20,
+     "pts": 16,
+     "tid": 1398,
+     "form": "DLDLW"
+    },
+    {
+     "pos": 8,
      "team": "Rheindorf Altach",
      "p": 14,
      "w": 5,
@@ -118,7 +131,7 @@
      "form": "WDLWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Austria Wien",
      "p": 14,
      "w": 4,
@@ -131,7 +144,7 @@
      "form": "LLDWW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Austria Lustenau",
      "p": 14,
      "w": 4,
@@ -142,19 +155,6 @@
      "pts": 14,
      "tid": 1399,
      "form": "LLWWL"
-    },
-    {
-     "pos": 10,
-     "team": "WSG Tirol",
-     "p": 13,
-     "w": 3,
-     "d": 4,
-     "l": 6,
-     "gf": 15,
-     "ga": 19,
-     "pts": 13,
-     "tid": 1398,
-     "form": "WDLDL"
     },
     {
      "pos": 11,
@@ -183,7 +183,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -284,6 +284,19 @@
     },
     {
      "pos": 6,
+     "team": "Floridsdorfer AC",
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 21,
+     "ga": 22,
+     "pts": 20,
+     "tid": 1395,
+     "form": "LDLWW"
+    },
+    {
+     "pos": 7,
      "team": "Wacker Innsbruck",
      "p": 14,
      "w": 6,
@@ -296,7 +309,7 @@
      "form": "LLWWL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "FC Liefering",
      "p": 14,
      "w": 6,
@@ -309,7 +322,7 @@
      "form": "DWWLL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Schwarz-Weiß Bregenz",
      "p": 14,
      "w": 5,
@@ -322,7 +335,7 @@
      "form": "DWDLW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Austria Salzburg",
      "p": 14,
      "w": 6,
@@ -335,7 +348,7 @@
      "form": "LWLLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "SKN St. Pölten",
      "p": 14,
      "w": 5,
@@ -348,7 +361,7 @@
      "form": "DWDLW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "SKU Amstetten",
      "p": 14,
      "w": 4,
@@ -359,19 +372,6 @@
      "pts": 18,
      "tid": 1404,
      "form": "WLLDL"
-    },
-    {
-     "pos": 12,
-     "team": "Floridsdorfer AC",
-     "p": 13,
-     "w": 5,
-     "d": 2,
-     "l": 6,
-     "gf": 19,
-     "ga": 22,
-     "pts": 17,
-     "tid": 1395,
-     "form": "LLDLW"
     },
     {
      "pos": 13,
@@ -415,18 +415,18 @@
     {
      "pos": 16,
      "team": "WSPG Wels",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 2,
-     "l": 9,
+     "l": 10,
      "gf": 15,
-     "ga": 31,
+     "ga": 33,
      "pts": 8,
      "tid": 22213,
-     "form": "DLLLL"
+     "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "regionalliga",

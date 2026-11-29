@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -109,28 +109,28 @@
     {
      "pos": 5,
      "team": "Anderlecht",
-     "p": 12,
-     "w": 7,
+     "p": 13,
+     "w": 8,
      "d": 2,
      "l": 3,
-     "gf": 15,
+     "gf": 16,
      "ga": 12,
-     "pts": 23,
+     "pts": 26,
      "tid": 554,
-     "form": "WLWDW"
+     "form": "LWDWW"
     },
     {
      "pos": 6,
      "team": "Genk",
-     "p": 12,
+     "p": 13,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 4,
-     "gf": 21,
-     "ga": 15,
-     "pts": 18,
+     "gf": 24,
+     "ga": 18,
+     "pts": 19,
      "tid": 742,
-     "form": "WWLLW"
+     "form": "WLLWD"
     },
     {
      "pos": 7,
@@ -212,6 +212,19 @@
     },
     {
      "pos": 13,
+     "team": "Sint-Truiden",
+     "p": 13,
+     "w": 3,
+     "d": 4,
+     "l": 6,
+     "gf": 27,
+     "ga": 27,
+     "pts": 13,
+     "tid": 735,
+     "form": "LLWDD"
+    },
+    {
+     "pos": 14,
      "team": "OH Leuven",
      "p": 13,
      "w": 3,
@@ -224,30 +237,17 @@
      "form": "DWWLD"
     },
     {
-     "pos": 14,
-     "team": "Sint-Truiden",
-     "p": 12,
-     "w": 3,
-     "d": 3,
-     "l": 6,
-     "gf": 24,
-     "ga": 24,
-     "pts": 12,
-     "tid": 735,
-     "form": "LLLWD"
-    },
-    {
      "pos": 15,
      "team": "Antwerp",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 20,
-     "ga": 26,
+     "ga": 27,
      "pts": 12,
      "tid": 740,
-     "form": "LWLDD"
+     "form": "WLDDL"
     },
     {
      "pos": 16,
@@ -289,7 +289,7 @@
      "form": "DLLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -525,7 +525,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   }
  ]
 }

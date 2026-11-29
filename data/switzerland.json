@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -36,15 +36,15 @@
     {
      "pos": 1,
      "team": "Lugano",
-     "p": 14,
+     "p": 15,
      "w": 12,
-     "d": 1,
+     "d": 2,
      "l": 1,
-     "gf": 38,
-     "ga": 16,
-     "pts": 37,
+     "gf": 40,
+     "ga": 18,
+     "pts": 38,
      "tid": 606,
-     "form": "WWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 2,
@@ -114,15 +114,15 @@
     {
      "pos": 7,
      "team": "FC Luzern",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 6,
-     "gf": 23,
-     "ga": 28,
-     "pts": 16,
+     "gf": 25,
+     "ga": 30,
+     "pts": 17,
      "tid": 644,
-     "form": "LLDLW"
+     "form": "LDLWD"
     },
     {
      "pos": 8,
@@ -190,7 +190,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -352,7 +352,7 @@
      "form": "LWLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "promotion-league",

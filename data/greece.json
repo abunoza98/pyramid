@@ -222,7 +222,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -264,19 +264,32 @@
     },
     {
      "pos": 3,
-     "team": "Larisa",
-     "p": 12,
-     "w": 6,
-     "d": 5,
-     "l": 1,
+     "team": "Panionios",
+     "p": 13,
+     "w": 7,
+     "d": 3,
+     "l": 3,
      "gf": 17,
-     "ga": 7,
-     "pts": 23,
-     "tid": 953,
-     "form": "DWWDW"
+     "ga": 10,
+     "pts": 24,
+     "tid": 622,
+     "form": "WLWDW"
     },
     {
      "pos": 4,
+     "team": "Larisa",
+     "p": 13,
+     "w": 6,
+     "d": 5,
+     "l": 2,
+     "gf": 17,
+     "ga": 10,
+     "pts": 23,
+     "tid": 953,
+     "form": "WWDWL"
+    },
+    {
+     "pos": 5,
      "team": "Niki Volos",
      "p": 13,
      "w": 7,
@@ -289,7 +302,20 @@
      "form": "WWWWL"
     },
     {
-     "pos": 5,
+     "pos": 6,
+     "team": "Ellas Syros",
+     "p": 13,
+     "w": 6,
+     "d": 4,
+     "l": 3,
+     "gf": 21,
+     "ga": 11,
+     "pts": 22,
+     "tid": 22244,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 7,
      "team": "Kallithea",
      "p": 12,
      "w": 6,
@@ -300,32 +326,6 @@
      "pts": 22,
      "tid": 2095,
      "form": "DLWDD"
-    },
-    {
-     "pos": 6,
-     "team": "Panionios",
-     "p": 12,
-     "w": 6,
-     "d": 3,
-     "l": 3,
-     "gf": 15,
-     "ga": 9,
-     "pts": 21,
-     "tid": 622,
-     "form": "LWLWD"
-    },
-    {
-     "pos": 7,
-     "team": "Ellas Syros",
-     "p": 12,
-     "w": 5,
-     "d": 4,
-     "l": 3,
-     "gf": 18,
-     "ga": 11,
-     "pts": 19,
-     "tid": 22244,
-     "form": "LWWWL"
     },
     {
      "pos": 8,
@@ -343,28 +343,28 @@
     {
      "pos": 9,
      "team": "Panthrakikos",
-     "p": 12,
-     "w": 3,
+     "p": 13,
+     "w": 4,
      "d": 5,
      "l": 4,
-     "gf": 12,
-     "ga": 14,
-     "pts": 14,
+     "gf": 15,
+     "ga": 16,
+     "pts": 17,
      "tid": 2090,
-     "form": "DWLLD"
+     "form": "WLLDW"
     },
     {
      "pos": 10,
      "team": "Anagennisi Karditsas",
-     "p": 12,
+     "p": 13,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 5,
      "gf": 8,
      "ga": 12,
-     "pts": 13,
+     "pts": 14,
      "tid": 2094,
-     "form": "WLDLD"
+     "form": "LDLDD"
     },
     {
      "pos": 11,
@@ -382,28 +382,28 @@
     {
      "pos": 12,
      "team": "Nestos Chrisoupolis",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
-     "gf": 11,
-     "ga": 15,
+     "l": 7,
+     "gf": 12,
+     "ga": 17,
      "pts": 12,
      "tid": 12367,
-     "form": "WLLDW"
+     "form": "LLDWL"
     },
     {
      "pos": 13,
      "team": "Apollon Pontou",
-     "p": 12,
+     "p": 13,
      "w": 2,
      "d": 4,
-     "l": 6,
-     "gf": 9,
-     "ga": 15,
+     "l": 7,
+     "gf": 11,
+     "ga": 18,
      "pts": 10,
      "tid": 2102,
-     "form": "LLLDD"
+     "form": "LLDDL"
     },
     {
      "pos": 14,
@@ -421,15 +421,15 @@
     {
      "pos": 15,
      "team": "Olympiacos B",
-     "p": 12,
+     "p": 13,
      "w": 1,
-     "d": 4,
+     "d": 5,
      "l": 7,
      "gf": 14,
      "ga": 25,
-     "pts": 7,
+     "pts": 8,
      "tid": 18017,
-     "form": "LLLLD"
+     "form": "LLLDD"
     },
     {
      "pos": 16,

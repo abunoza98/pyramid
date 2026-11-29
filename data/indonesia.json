@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -48,6 +48,19 @@
     },
     {
      "pos": 2,
+     "team": "Persita",
+     "p": 11,
+     "w": 7,
+     "d": 3,
+     "l": 1,
+     "gf": 23,
+     "ga": 14,
+     "pts": 24,
+     "tid": 4244,
+     "form": "WLWWW"
+    },
+    {
+     "pos": 3,
      "team": "Dewa United",
      "p": 11,
      "w": 7,
@@ -60,7 +73,7 @@
      "form": "LWWLW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Bali United",
      "p": 11,
      "w": 7,
@@ -71,19 +84,6 @@
      "pts": 22,
      "tid": 2448,
      "form": "DWWLW"
-    },
-    {
-     "pos": 4,
-     "team": "Persita",
-     "p": 10,
-     "w": 6,
-     "d": 3,
-     "l": 1,
-     "gf": 21,
-     "ga": 13,
-     "pts": 21,
-     "tid": 4244,
-     "form": "DWLWW"
     },
     {
      "pos": 5,
@@ -101,15 +101,15 @@
     {
      "pos": 6,
      "team": "Persib Bandung",
-     "p": 10,
+     "p": 11,
      "w": 6,
      "d": 1,
-     "l": 3,
-     "gf": 18,
-     "ga": 11,
+     "l": 4,
+     "gf": 19,
+     "ga": 13,
      "pts": 19,
      "tid": 2445,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 7,
@@ -127,6 +127,19 @@
     },
     {
      "pos": 8,
+     "team": "Arema FC",
+     "p": 11,
+     "w": 4,
+     "d": 3,
+     "l": 4,
+     "gf": 21,
+     "ga": 20,
+     "pts": 15,
+     "tid": 2438,
+     "form": "WLLWW"
+    },
+    {
+     "pos": 9,
      "team": "Bhayangkara FC",
      "p": 11,
      "w": 3,
@@ -139,20 +152,20 @@
      "form": "DLDWL"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Persebaya Surabaya",
-     "p": 10,
+     "p": 11,
      "w": 3,
      "d": 5,
-     "l": 2,
+     "l": 3,
      "gf": 11,
-     "ga": 9,
+     "ga": 10,
      "pts": 14,
      "tid": 2446,
-     "form": "LWDLD"
+     "form": "WDLDL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Garudayaksa",
      "p": 11,
      "w": 4,
@@ -165,33 +178,33 @@
      "form": "LWWWL"
     },
     {
-     "pos": 11,
-     "team": "Arema FC",
-     "p": 10,
-     "w": 3,
-     "d": 3,
-     "l": 4,
-     "gf": 20,
-     "ga": 20,
-     "pts": 12,
-     "tid": 2438,
-     "form": "LWLLW"
-    },
-    {
      "pos": 12,
      "team": "Borneo FC",
-     "p": 10,
-     "w": 3,
+     "p": 11,
+     "w": 4,
      "d": 2,
      "l": 5,
-     "gf": 10,
-     "ga": 13,
-     "pts": 11,
+     "gf": 13,
+     "ga": 15,
+     "pts": 14,
      "tid": 2442,
-     "form": "WLDDL"
+     "form": "LDDLW"
     },
     {
      "pos": 13,
+     "team": "Persik Kediri",
+     "p": 11,
+     "w": 3,
+     "d": 2,
+     "l": 6,
+     "gf": 13,
+     "ga": 19,
+     "pts": 11,
+     "tid": 4241,
+     "form": "LLLDL"
+    },
+    {
+     "pos": 14,
      "team": "PSM Makassar",
      "p": 11,
      "w": 2,
@@ -202,19 +215,6 @@
      "pts": 11,
      "tid": 2441,
      "form": "DLDDL"
-    },
-    {
-     "pos": 14,
-     "team": "Persik Kediri",
-     "p": 10,
-     "w": 3,
-     "d": 2,
-     "l": 5,
-     "gf": 11,
-     "ga": 16,
-     "pts": 11,
-     "tid": 4241,
-     "form": "WLLLD"
     },
     {
      "pos": 15,
@@ -270,7 +270,7 @@
      "form": "DDLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   }
  ]
 }

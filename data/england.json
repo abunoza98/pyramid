@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -77,15 +77,15 @@
     {
      "pos": 4,
      "team": "Liverpool",
-     "p": 11,
+     "p": 12,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 2,
-     "gf": 18,
-     "ga": 10,
-     "pts": 21,
+     "gf": 19,
+     "ga": 11,
+     "pts": 22,
      "tid": 40,
-     "form": "WWLWW"
+     "form": "WLWWD"
     },
     {
      "pos": 5,
@@ -128,6 +128,19 @@
     },
     {
      "pos": 8,
+     "team": "Everton",
+     "p": 12,
+     "w": 4,
+     "d": 5,
+     "l": 3,
+     "gf": 13,
+     "ga": 15,
+     "pts": 17,
+     "tid": 45,
+     "form": "LWWLD"
+    },
+    {
+     "pos": 9,
      "team": "Chelsea",
      "p": 12,
      "w": 5,
@@ -138,19 +151,6 @@
      "pts": 16,
      "tid": 49,
      "form": "LWLLL"
-    },
-    {
-     "pos": 9,
-     "team": "Everton",
-     "p": 11,
-     "w": 4,
-     "d": 4,
-     "l": 3,
-     "gf": 12,
-     "ga": 14,
-     "pts": 16,
-     "tid": 45,
-     "form": "LLWWL"
     },
     {
      "pos": 10,
@@ -296,7 +296,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -411,6 +411,19 @@
     },
     {
      "pos": 7,
+     "team": "Swansea City",
+     "p": 18,
+     "w": 9,
+     "d": 3,
+     "l": 6,
+     "gf": 28,
+     "ga": 22,
+     "pts": 30,
+     "tid": 76,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 8,
      "team": "Queens Park Rangers",
      "p": 18,
      "w": 7,
@@ -423,7 +436,7 @@
      "form": "DWWDD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Blackburn Rovers",
      "p": 18,
      "w": 8,
@@ -436,7 +449,7 @@
      "form": "LWDWW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "West Ham United",
      "p": 18,
      "w": 7,
@@ -449,7 +462,7 @@
      "form": "DLDLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Sheffield United",
      "p": 18,
      "w": 7,
@@ -460,19 +473,6 @@
      "pts": 27,
      "tid": 62,
      "form": "WLWDD"
-    },
-    {
-     "pos": 11,
-     "team": "Swansea City",
-     "p": 17,
-     "w": 8,
-     "d": 3,
-     "l": 6,
-     "gf": 25,
-     "ga": 22,
-     "pts": 27,
-     "tid": 76,
-     "form": "WLLDL"
     },
     {
      "pos": 12,
@@ -554,19 +554,6 @@
     },
     {
      "pos": 18,
-     "team": "Cardiff City",
-     "p": 17,
-     "w": 4,
-     "d": 6,
-     "l": 7,
-     "gf": 28,
-     "ga": 33,
-     "pts": 18,
-     "tid": 43,
-     "form": "LDWLL"
-    },
-    {
-     "pos": 19,
      "team": "Millwall",
      "p": 18,
      "w": 5,
@@ -577,6 +564,19 @@
      "pts": 18,
      "tid": 58,
      "form": "LLLLL"
+    },
+    {
+     "pos": 19,
+     "team": "Cardiff City",
+     "p": 18,
+     "w": 4,
+     "d": 6,
+     "l": 8,
+     "gf": 28,
+     "ga": 36,
+     "pts": 18,
+     "tid": 43,
+     "form": "DWLLL"
     },
     {
      "pos": 20,
@@ -644,7 +644,7 @@
      "form": "LWLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "league-one",
