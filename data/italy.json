@@ -4,7 +4,7 @@
  "adjective": "Italian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Serie D group winners come up",
  "leagues": [
   {
@@ -44,18 +44,31 @@
     {
      "pos": 1,
      "team": "Lazio",
-     "p": 12,
-     "w": 10,
+     "p": 13,
+     "w": 11,
      "d": 2,
      "l": 0,
-     "gf": 28,
-     "ga": 9,
-     "pts": 32,
+     "gf": 30,
+     "ga": 10,
+     "pts": 35,
      "tid": 487,
-     "form": "WWWDW"
+     "form": "WWDWW"
     },
     {
      "pos": 2,
+     "team": "Inter Milan",
+     "p": 13,
+     "w": 10,
+     "d": 2,
+     "l": 1,
+     "gf": 36,
+     "ga": 17,
+     "pts": 32,
+     "tid": 505,
+     "form": "WLWDW"
+    },
+    {
+     "pos": 3,
      "team": "Roma",
      "p": 12,
      "w": 9,
@@ -66,19 +79,6 @@
      "pts": 30,
      "tid": 497,
      "form": "DWWWW"
-    },
-    {
-     "pos": 3,
-     "team": "Inter Milan",
-     "p": 12,
-     "w": 9,
-     "d": 2,
-     "l": 1,
-     "gf": 32,
-     "ga": 17,
-     "pts": 29,
-     "tid": 505,
-     "form": "WWLWD"
     },
     {
      "pos": 4,
@@ -161,15 +161,15 @@
     {
      "pos": 10,
      "team": "Genoa",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 1,
-     "l": 6,
+     "l": 7,
      "gf": 13,
-     "ga": 16,
+     "ga": 20,
      "pts": 16,
      "tid": 495,
-     "form": "WWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 11,
@@ -200,15 +200,15 @@
     {
      "pos": 13,
      "team": "Torino",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 2,
-     "l": 6,
-     "gf": 15,
-     "ga": 18,
+     "l": 7,
+     "gf": 16,
+     "ga": 20,
      "pts": 14,
      "tid": 503,
-     "form": "WLLDL"
+     "form": "LLDLL"
     },
     {
      "pos": 14,
@@ -302,7 +302,7 @@
      "form": "LDLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -345,15 +345,15 @@
     {
      "pos": 1,
      "team": "Palermo",
-     "p": 13,
-     "w": 9,
+     "p": 14,
+     "w": 10,
      "d": 3,
      "l": 1,
-     "gf": 30,
+     "gf": 33,
      "ga": 17,
-     "pts": 30,
+     "pts": 33,
      "tid": 522,
-     "form": "DWDLW"
+     "form": "WDLWW"
     },
     {
      "pos": 2,
@@ -396,6 +396,19 @@
     },
     {
      "pos": 5,
+     "team": "Cesena",
+     "p": 14,
+     "w": 5,
+     "d": 7,
+     "l": 2,
+     "gf": 20,
+     "ga": 16,
+     "pts": 22,
+     "tid": 509,
+     "form": "DWWWD"
+    },
+    {
+     "pos": 6,
      "team": "Mantova",
      "p": 13,
      "w": 6,
@@ -406,19 +419,6 @@
      "pts": 22,
      "tid": 1693,
      "form": "LDDLW"
-    },
-    {
-     "pos": 6,
-     "team": "Cesena",
-     "p": 13,
-     "w": 5,
-     "d": 6,
-     "l": 2,
-     "gf": 19,
-     "ga": 15,
-     "pts": 21,
-     "tid": 509,
-     "form": "WDWWW"
     },
     {
      "pos": 7,
@@ -436,15 +436,15 @@
     {
      "pos": 8,
      "team": "Benevento",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 21,
-     "ga": 14,
+     "ga": 17,
      "pts": 19,
      "tid": 506,
-     "form": "DLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 9,
@@ -580,15 +580,15 @@
     {
      "pos": 19,
      "team": "Vicenza",
-     "p": 13,
+     "p": 14,
      "w": 2,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 16,
-     "ga": 27,
-     "pts": 10,
+     "gf": 17,
+     "ga": 28,
+     "pts": 11,
      "tid": 1584,
-     "form": "LLLDL"
+     "form": "LLDLD"
     },
     {
      "pos": 20,
@@ -657,15 +657,15 @@
       {
        "pos": 1,
        "team": "Union Brescia",
-       "p": 15,
+       "p": 16,
        "w": 10,
-       "d": 4,
+       "d": 5,
        "l": 1,
        "gf": 30,
        "ga": 13,
-       "pts": 34,
+       "pts": 35,
        "tid": 26356,
-       "form": "WWWWW"
+       "form": "WWWWD"
       },
       {
        "pos": 2,
@@ -695,6 +695,19 @@
       },
       {
        "pos": 4,
+       "team": "Ospitaletto",
+       "p": 16,
+       "w": 7,
+       "d": 5,
+       "l": 4,
+       "gf": 21,
+       "ga": 14,
+       "pts": 26,
+       "tid": 24696,
+       "form": "DWWLD"
+      },
+      {
+       "pos": 5,
        "team": "Lecco",
        "p": 16,
        "w": 6,
@@ -705,19 +718,6 @@
        "pts": 25,
        "tid": 6379,
        "form": "WWDWD"
-      },
-      {
-       "pos": 5,
-       "team": "Ospitaletto",
-       "p": 15,
-       "w": 7,
-       "d": 4,
-       "l": 4,
-       "gf": 21,
-       "ga": 14,
-       "pts": 25,
-       "tid": 24696,
-       "form": "LDWWL"
       },
       {
        "pos": 6,
@@ -760,6 +760,19 @@
       },
       {
        "pos": 9,
+       "team": "Pergolettese",
+       "p": 16,
+       "w": 5,
+       "d": 6,
+       "l": 5,
+       "gf": 16,
+       "ga": 17,
+       "pts": 21,
+       "tid": 6380,
+       "form": "LLDLW"
+      },
+      {
+       "pos": 10,
        "team": "AlbinoLeffe",
        "p": 15,
        "w": 5,
@@ -770,19 +783,6 @@
        "pts": 20,
        "tid": 879,
        "form": "DWLLW"
-      },
-      {
-       "pos": 10,
-       "team": "Pergolettese",
-       "p": 15,
-       "w": 4,
-       "d": 6,
-       "l": 5,
-       "gf": 14,
-       "ga": 16,
-       "pts": 18,
-       "tid": 6380,
-       "form": "WLLDL"
       },
       {
        "pos": 11,
@@ -799,6 +799,19 @@
       },
       {
        "pos": 12,
+       "team": "Lumezzane",
+       "p": 16,
+       "w": 4,
+       "d": 5,
+       "l": 7,
+       "gf": 17,
+       "ga": 22,
+       "pts": 17,
+       "tid": 1689,
+       "form": "DWLLD"
+      },
+      {
+       "pos": 13,
        "team": "Juventus Next Gen",
        "p": 15,
        "w": 4,
@@ -809,19 +822,6 @@
        "pts": 17,
        "tid": 1715,
        "form": "LDLWW"
-      },
-      {
-       "pos": 13,
-       "team": "Lumezzane",
-       "p": 15,
-       "w": 4,
-       "d": 4,
-       "l": 7,
-       "gf": 15,
-       "ga": 20,
-       "pts": 16,
-       "tid": 1689,
-       "form": "LDWLL"
       },
       {
        "pos": 14,
@@ -852,28 +852,28 @@
       {
        "pos": 16,
        "team": "Desenzano",
-       "p": 15,
+       "p": 16,
        "w": 3,
-       "d": 5,
+       "d": 6,
        "l": 7,
-       "gf": 14,
-       "ga": 24,
-       "pts": 14,
+       "gf": 16,
+       "ga": 26,
+       "pts": 15,
        "tid": 17816,
-       "form": "LLLDL"
+       "form": "LLDLD"
       },
       {
        "pos": 17,
        "team": "Giana Erminio",
-       "p": 15,
+       "p": 16,
        "w": 2,
        "d": 7,
-       "l": 6,
-       "gf": 15,
-       "ga": 21,
+       "l": 7,
+       "gf": 16,
+       "ga": 23,
        "pts": 13,
        "tid": 865,
-       "form": "WLDDL"
+       "form": "LDDLL"
       },
       {
        "pos": 18,
@@ -1214,6 +1214,19 @@
       },
       {
        "pos": 3,
+       "team": "Monopoli",
+       "p": 16,
+       "w": 7,
+       "d": 5,
+       "l": 4,
+       "gf": 17,
+       "ga": 12,
+       "pts": 26,
+       "tid": 10138,
+       "form": "DDLWW"
+      },
+      {
+       "pos": 4,
        "team": "Scafatese",
        "p": 16,
        "w": 6,
@@ -1226,7 +1239,7 @@
        "form": "DWLWD"
       },
       {
-       "pos": 4,
+       "pos": 5,
        "team": "Audace Cerignola",
        "p": 15,
        "w": 7,
@@ -1239,7 +1252,7 @@
        "form": "LWLDW"
       },
       {
-       "pos": 5,
+       "pos": 6,
        "team": "Casertana",
        "p": 16,
        "w": 6,
@@ -1252,7 +1265,20 @@
        "form": "LWLDW"
       },
       {
-       "pos": 6,
+       "pos": 7,
+       "team": "Sorrento",
+       "p": 16,
+       "w": 7,
+       "d": 3,
+       "l": 6,
+       "gf": 21,
+       "ga": 20,
+       "pts": 24,
+       "tid": 9537,
+       "form": "LLWLD"
+      },
+      {
+       "pos": 8,
        "team": "Catania",
        "p": 15,
        "w": 7,
@@ -1263,32 +1289,6 @@
        "pts": 23,
        "tid": 1580,
        "form": "WLWLD"
-      },
-      {
-       "pos": 7,
-       "team": "Monopoli",
-       "p": 15,
-       "w": 6,
-       "d": 5,
-       "l": 4,
-       "gf": 15,
-       "ga": 11,
-       "pts": 23,
-       "tid": 10138,
-       "form": "WDDLW"
-      },
-      {
-       "pos": 8,
-       "team": "Sorrento",
-       "p": 15,
-       "w": 7,
-       "d": 2,
-       "l": 6,
-       "gf": 19,
-       "ga": 18,
-       "pts": 23,
-       "tid": 9537,
-       "form": "DLLWL"
       },
       {
        "pos": 9,
@@ -1358,15 +1358,15 @@
       {
        "pos": 14,
        "team": "Salernitana",
-       "p": 15,
+       "p": 16,
        "w": 4,
        "d": 7,
-       "l": 4,
-       "gf": 18,
-       "ga": 19,
+       "l": 5,
+       "gf": 19,
+       "ga": 21,
        "pts": 19,
        "tid": 514,
-       "form": "LDLWD"
+       "form": "DLWDL"
       },
       {
        "pos": 15,
@@ -1397,15 +1397,15 @@
       {
        "pos": 17,
        "team": "Cosenza",
-       "p": 15,
+       "p": 16,
        "w": 4,
-       "d": 4,
+       "d": 5,
        "l": 7,
-       "gf": 13,
-       "ga": 24,
-       "pts": 16,
+       "gf": 15,
+       "ga": 26,
+       "pts": 17,
        "tid": 10137,
-       "form": "DWDWW"
+       "form": "WDWWD"
       },
       {
        "pos": 18,

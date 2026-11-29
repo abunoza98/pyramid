@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -119,15 +119,15 @@
     {
      "pos": 7,
      "team": "Kifisia",
-     "p": 11,
+     "p": 12,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 15,
-     "ga": 19,
-     "pts": 14,
+     "gf": 17,
+     "ga": 21,
+     "pts": 15,
      "tid": 5050,
-     "form": "LWLWL"
+     "form": "WLWLD"
     },
     {
      "pos": 8,
@@ -144,6 +144,19 @@
     },
     {
      "pos": 9,
+     "team": "Kalamata",
+     "p": 12,
+     "w": 3,
+     "d": 4,
+     "l": 5,
+     "gf": 17,
+     "ga": 22,
+     "pts": 13,
+     "tid": 5046,
+     "form": "LDDLD"
+    },
+    {
+     "pos": 10,
      "team": "Panetolikos",
      "p": 12,
      "w": 4,
@@ -154,19 +167,6 @@
      "pts": 12,
      "tid": 949,
      "form": "LLLWL"
-    },
-    {
-     "pos": 10,
-     "team": "Kalamata",
-     "p": 11,
-     "w": 3,
-     "d": 3,
-     "l": 5,
-     "gf": 15,
-     "ga": 20,
-     "pts": 12,
-     "tid": 5046,
-     "form": "WLDDL"
     },
     {
      "pos": 11,
@@ -445,7 +445,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   }
  ]
 }

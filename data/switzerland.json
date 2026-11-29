@@ -88,28 +88,28 @@
     {
      "pos": 5,
      "team": "FC Zürich",
-     "p": 14,
+     "p": 15,
      "w": 6,
-     "d": 4,
+     "d": 5,
      "l": 4,
-     "gf": 27,
-     "ga": 28,
-     "pts": 22,
+     "gf": 29,
+     "ga": 30,
+     "pts": 23,
      "tid": 783,
-     "form": "WWWDD"
+     "form": "WWDDD"
     },
     {
      "pos": 6,
      "team": "Servette FC",
-     "p": 14,
+     "p": 15,
      "w": 5,
-     "d": 2,
+     "d": 3,
      "l": 7,
      "gf": 17,
      "ga": 18,
-     "pts": 17,
+     "pts": 18,
      "tid": 2184,
-     "form": "WWLDL"
+     "form": "WLDLD"
     },
     {
      "pos": 7,
@@ -127,15 +127,15 @@
     {
      "pos": 8,
      "team": "FC Basel",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 3,
-     "l": 7,
-     "gf": 21,
-     "ga": 27,
+     "l": 8,
+     "gf": 22,
+     "ga": 29,
      "pts": 15,
      "tid": 551,
-     "form": "LDLDL"
+     "form": "DLDLL"
     },
     {
      "pos": 9,
@@ -152,42 +152,42 @@
     },
     {
      "pos": 10,
-     "team": "FC Vaduz",
-     "p": 14,
+     "team": "Grasshopper Club",
+     "p": 15,
      "w": 3,
-     "d": 2,
-     "l": 9,
-     "gf": 26,
-     "ga": 31,
-     "pts": 11,
-     "tid": 660,
-     "form": "WLDLD"
+     "d": 5,
+     "l": 7,
+     "gf": 19,
+     "ga": 32,
+     "pts": 14,
+     "tid": 1013,
+     "form": "DDDLW"
     },
     {
      "pos": 11,
-     "team": "Grasshopper Club",
-     "p": 14,
-     "w": 2,
-     "d": 5,
-     "l": 7,
-     "gf": 17,
-     "ga": 31,
-     "pts": 11,
-     "tid": 1013,
-     "form": "LDDDL"
+     "team": "FC Vaduz",
+     "p": 15,
+     "w": 3,
+     "d": 3,
+     "l": 9,
+     "gf": 28,
+     "ga": 33,
+     "pts": 12,
+     "tid": 660,
+     "form": "LDLDD"
     },
     {
      "pos": 12,
      "team": "Lausanne-Sport",
-     "p": 14,
+     "p": 15,
      "w": 1,
-     "d": 5,
+     "d": 6,
      "l": 8,
      "gf": 14,
      "ga": 25,
-     "pts": 8,
+     "pts": 9,
      "tid": 1014,
-     "form": "LLLDD"
+     "form": "LLDDD"
     }
    ],
    "updated": "2026-11-28T00:00:00.000Z"
@@ -250,31 +250,44 @@
     {
      "pos": 3,
      "team": "Yverdon Sport",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 5,
-     "l": 2,
-     "gf": 25,
-     "ga": 14,
+     "l": 3,
+     "gf": 27,
+     "ga": 18,
      "pts": 26,
      "tid": 6653,
-     "form": "WWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 4,
      "team": "Neuchâtel Xamax",
-     "p": 14,
-     "w": 6,
+     "p": 15,
+     "w": 7,
      "d": 2,
      "l": 6,
-     "gf": 17,
+     "gf": 18,
      "ga": 20,
-     "pts": 20,
+     "pts": 23,
      "tid": 1015,
-     "form": "WDLDW"
+     "form": "DLDWW"
     },
     {
      "pos": 5,
+     "team": "FC Wil",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 26,
+     "ga": 29,
+     "pts": 20,
+     "tid": 2179,
+     "form": "DLWWW"
+    },
+    {
+     "pos": 6,
      "team": "SC Kriens",
      "p": 15,
      "w": 5,
@@ -287,7 +300,7 @@
      "form": "LDWLL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "FC Aarau",
      "p": 15,
      "w": 5,
@@ -298,19 +311,6 @@
      "pts": 18,
      "tid": 2177,
      "form": "LWLLW"
-    },
-    {
-     "pos": 7,
-     "team": "FC Wil",
-     "p": 14,
-     "w": 4,
-     "d": 5,
-     "l": 5,
-     "gf": 22,
-     "ga": 27,
-     "pts": 17,
-     "tid": 2179,
-     "form": "DDLWW"
     },
     {
      "pos": 8,
@@ -341,15 +341,15 @@
     {
      "pos": 10,
      "team": "Stade Nyonnais",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 2,
-     "l": 10,
+     "l": 11,
      "gf": 13,
-     "ga": 35,
+     "ga": 36,
      "pts": 8,
      "tid": 6646,
-     "form": "WLWLL"
+     "form": "LWLLL"
     }
    ],
    "updated": "2026-11-28T00:00:00.000Z"

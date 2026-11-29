@@ -121,15 +121,15 @@
     {
      "pos": 6,
      "team": "Académico de Viseu",
-     "p": 11,
+     "p": 12,
      "w": 6,
      "d": 2,
-     "l": 3,
-     "gf": 15,
-     "ga": 13,
+     "l": 4,
+     "gf": 16,
+     "ga": 15,
      "pts": 20,
      "tid": 238,
-     "form": "WWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 7,
@@ -159,6 +159,19 @@
     },
     {
      "pos": 9,
+     "team": "Alverca",
+     "p": 12,
+     "w": 4,
+     "d": 3,
+     "l": 5,
+     "gf": 16,
+     "ga": 16,
+     "pts": 15,
+     "tid": 4724,
+     "form": "WLLDW"
+    },
+    {
+     "pos": 10,
      "team": "Moreirense",
      "p": 12,
      "w": 4,
@@ -171,7 +184,7 @@
      "form": "LWWLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Famalicão",
      "p": 11,
      "w": 3,
@@ -184,7 +197,7 @@
      "form": "WLWLW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Nacional",
      "p": 12,
      "w": 4,
@@ -197,43 +210,30 @@
      "form": "LWLWW"
     },
     {
-     "pos": 12,
-     "team": "Alverca",
-     "p": 11,
-     "w": 3,
-     "d": 3,
-     "l": 5,
-     "gf": 14,
-     "ga": 15,
-     "pts": 12,
-     "tid": 4724,
-     "form": "WWLLD"
-    },
-    {
      "pos": 13,
      "team": "Estrela da Amadora",
-     "p": 11,
+     "p": 12,
      "w": 2,
-     "d": 4,
+     "d": 5,
      "l": 5,
-     "gf": 17,
-     "ga": 22,
-     "pts": 10,
+     "gf": 18,
+     "ga": 23,
+     "pts": 11,
      "tid": 15130,
-     "form": "LLLLL"
+     "form": "LLLLD"
     },
     {
      "pos": 14,
      "team": "Vitória de Guimarães",
-     "p": 11,
+     "p": 12,
      "w": 2,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 11,
-     "ga": 12,
-     "pts": 9,
+     "gf": 12,
+     "ga": 13,
+     "pts": 10,
      "tid": 224,
-     "form": "DLWDL"
+     "form": "LWDLD"
     },
     {
      "pos": 15,
@@ -330,18 +330,31 @@
     {
      "pos": 1,
      "team": "Lusitânia Lourosa",
-     "p": 11,
-     "w": 6,
+     "p": 12,
+     "w": 7,
      "d": 4,
      "l": 1,
-     "gf": 17,
-     "ga": 10,
-     "pts": 22,
+     "gf": 19,
+     "ga": 11,
+     "pts": 25,
      "tid": 6358,
-     "form": "DDDLW"
+     "form": "DDLWW"
     },
     {
      "pos": 2,
+     "team": "Sporting CP B",
+     "p": 11,
+     "w": 8,
+     "d": 1,
+     "l": 2,
+     "gf": 18,
+     "ga": 9,
+     "pts": 25,
+     "tid": 761,
+     "form": "WWWDW"
+    },
+    {
+     "pos": 3,
      "team": "Penafiel",
      "p": 11,
      "w": 7,
@@ -352,19 +365,6 @@
      "pts": 22,
      "tid": 235,
      "form": "LWWWL"
-    },
-    {
-     "pos": 3,
-     "team": "Sporting CP B",
-     "p": 10,
-     "w": 7,
-     "d": 1,
-     "l": 2,
-     "gf": 16,
-     "ga": 8,
-     "pts": 22,
-     "tid": 761,
-     "form": "LWWWD"
     },
     {
      "pos": 4,
@@ -394,6 +394,19 @@
     },
     {
      "pos": 6,
+     "team": "Farense",
+     "p": 12,
+     "w": 5,
+     "d": 3,
+     "l": 4,
+     "gf": 18,
+     "ga": 16,
+     "pts": 18,
+     "tid": 231,
+     "form": "LDLLW"
+    },
+    {
+     "pos": 7,
      "team": "Portimonense",
      "p": 12,
      "w": 5,
@@ -406,7 +419,7 @@
      "form": "LDWDW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Académica",
      "p": 11,
      "w": 5,
@@ -419,43 +432,30 @@
      "form": "WWLDD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "União de Leiria",
-     "p": 10,
+     "p": 11,
      "w": 5,
      "d": 2,
-     "l": 3,
+     "l": 4,
      "gf": 16,
-     "ga": 13,
+     "ga": 14,
      "pts": 17,
      "tid": 4662,
-     "form": "DLDWW"
-    },
-    {
-     "pos": 9,
-     "team": "Vizela",
-     "p": 11,
-     "w": 4,
-     "d": 4,
-     "l": 3,
-     "gf": 14,
-     "ga": 13,
-     "pts": 16,
-     "tid": 810,
-     "form": "LLWDD"
+     "form": "LDWWL"
     },
     {
      "pos": 10,
-     "team": "Farense",
-     "p": 11,
+     "team": "Vizela",
+     "p": 12,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 4,
-     "gf": 17,
-     "ga": 16,
-     "pts": 15,
-     "tid": 231,
-     "form": "WLDLL"
+     "gf": 15,
+     "ga": 15,
+     "pts": 16,
+     "tid": 810,
+     "form": "LWDDL"
     },
     {
      "pos": 11,
@@ -499,15 +499,15 @@
     {
      "pos": 14,
      "team": "Amarante",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 4,
-     "l": 5,
-     "gf": 10,
-     "ga": 14,
+     "l": 6,
+     "gf": 11,
+     "ga": 16,
      "pts": 10,
      "tid": 4725,
-     "form": "LLWDD"
+     "form": "LWDDL"
     },
     {
      "pos": 15,

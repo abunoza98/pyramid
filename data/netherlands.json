@@ -56,15 +56,15 @@
     {
      "pos": 1,
      "team": "PSV Eindhoven",
-     "p": 13,
-     "w": 9,
+     "p": 14,
+     "w": 10,
      "d": 2,
      "l": 2,
-     "gf": 44,
+     "gf": 48,
      "ga": 16,
-     "pts": 29,
+     "pts": 32,
      "tid": 197,
-     "form": "LDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 2,
@@ -147,28 +147,28 @@
     {
      "pos": 8,
      "team": "Cambuur",
-     "p": 13,
+     "p": 14,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 5,
-     "gf": 28,
-     "ga": 29,
-     "pts": 18,
+     "gf": 30,
+     "ga": 31,
+     "pts": 19,
      "tid": 420,
-     "form": "DWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 9,
      "team": "Go Ahead Eagles",
-     "p": 13,
+     "p": 14,
      "w": 4,
      "d": 5,
-     "l": 4,
+     "l": 5,
      "gf": 24,
-     "ga": 28,
+     "ga": 32,
      "pts": 17,
      "tid": 410,
-     "form": "LWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 10,
@@ -225,15 +225,15 @@
     {
      "pos": 14,
      "team": "Sparta Rotterdam",
-     "p": 13,
+     "p": 14,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 22,
-     "ga": 34,
-     "pts": 12,
+     "gf": 24,
+     "ga": 36,
+     "pts": 13,
      "tid": 426,
-     "form": "WLWLL"
+     "form": "LWLLD"
     },
     {
      "pos": 15,

@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -56,13 +56,13 @@
     {
      "pos": 1,
      "team": "Paris Saint-Germain",
-     "p": 11,
-     "w": 8,
+     "p": 12,
+     "w": 9,
      "d": 2,
      "l": 1,
-     "gf": 25,
+     "gf": 27,
      "ga": 12,
-     "pts": 26,
+     "pts": 29,
      "tid": 85,
      "form": "WWWWW"
     },
@@ -95,15 +95,15 @@
     {
      "pos": 4,
      "team": "Lille",
-     "p": 11,
+     "p": 12,
      "w": 6,
      "d": 3,
-     "l": 2,
-     "gf": 14,
-     "ga": 8,
+     "l": 3,
+     "gf": 15,
+     "ga": 10,
      "pts": 21,
      "tid": 79,
-     "form": "DDWWL"
+     "form": "DWWLL"
     },
     {
      "pos": 5,
@@ -120,6 +120,19 @@
     },
     {
      "pos": 6,
+     "team": "Nice",
+     "p": 12,
+     "w": 6,
+     "d": 2,
+     "l": 4,
+     "gf": 21,
+     "ga": 16,
+     "pts": 20,
+     "tid": 84,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 7,
      "team": "Marseille",
      "p": 11,
      "w": 6,
@@ -132,20 +145,20 @@
      "form": "WWWWL"
     },
     {
-     "pos": 7,
-     "team": "Nice",
-     "p": 11,
+     "pos": 8,
+     "team": "Lens",
+     "p": 12,
      "w": 5,
      "d": 2,
-     "l": 4,
-     "gf": 17,
-     "ga": 15,
+     "l": 5,
+     "gf": 23,
+     "ga": 18,
      "pts": 17,
-     "tid": 84,
-     "form": "LWWWL"
+     "tid": 116,
+     "form": "WLLDW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Monaco",
      "p": 11,
      "w": 4,
@@ -158,7 +171,7 @@
      "form": "LDLDD"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Rennes",
      "p": 11,
      "w": 5,
@@ -171,30 +184,17 @@
      "form": "LWLLD"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Lorient",
-     "p": 11,
+     "p": 12,
      "w": 4,
      "d": 4,
-     "l": 3,
+     "l": 4,
      "gf": 10,
-     "ga": 9,
+     "ga": 11,
      "pts": 16,
      "tid": 97,
-     "form": "WDLWD"
-    },
-    {
-     "pos": 11,
-     "team": "Lens",
-     "p": 11,
-     "w": 4,
-     "d": 2,
-     "l": 5,
-     "gf": 18,
-     "ga": 16,
-     "pts": 14,
-     "tid": 116,
-     "form": "WWLLD"
+     "form": "DLWDL"
     },
     {
      "pos": 12,
@@ -212,28 +212,28 @@
     {
      "pos": 13,
      "team": "Le Mans",
-     "p": 11,
-     "w": 2,
+     "p": 12,
+     "w": 3,
      "d": 5,
      "l": 4,
-     "gf": 15,
-     "ga": 21,
-     "pts": 11,
+     "gf": 17,
+     "ga": 22,
+     "pts": 14,
      "tid": 1298,
-     "form": "LDLDW"
+     "form": "DLDWW"
     },
     {
      "pos": 14,
-     "team": "Troyes",
-     "p": 11,
-     "w": 3,
-     "d": 2,
-     "l": 6,
-     "gf": 10,
-     "ga": 18,
-     "pts": 11,
-     "tid": 110,
-     "form": "LDWLW"
+     "team": "Strasbourg",
+     "p": 12,
+     "w": 4,
+     "d": 1,
+     "l": 7,
+     "gf": 21,
+     "ga": 24,
+     "pts": 13,
+     "tid": 95,
+     "form": "LWLLW"
     },
     {
      "pos": 15,
@@ -250,45 +250,45 @@
     },
     {
      "pos": 16,
-     "team": "Strasbourg",
-     "p": 11,
+     "team": "Troyes",
+     "p": 12,
      "w": 3,
-     "d": 1,
+     "d": 2,
      "l": 7,
-     "gf": 18,
-     "ga": 23,
-     "pts": 10,
-     "tid": 95,
-     "form": "LLWLL"
+     "gf": 11,
+     "ga": 22,
+     "pts": 11,
+     "tid": 110,
+     "form": "DWLWL"
     },
     {
      "pos": 17,
      "team": "Angers",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 2,
-     "l": 7,
-     "gf": 9,
-     "ga": 23,
+     "l": 8,
+     "gf": 11,
+     "ga": 28,
      "pts": 8,
      "tid": 77,
-     "form": "LDLLL"
+     "form": "DLLLL"
     },
     {
      "pos": 18,
      "team": "Le Havre",
-     "p": 11,
+     "p": 12,
      "w": 0,
      "d": 2,
-     "l": 9,
-     "gf": 10,
-     "ga": 25,
+     "l": 10,
+     "gf": 11,
+     "ga": 28,
      "pts": 2,
      "tid": 111,
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "ligue-2",

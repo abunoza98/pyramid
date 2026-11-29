@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-27T00:00:00.000Z",
+ "updated": "2026-11-28T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -83,15 +83,15 @@
     {
      "pos": 3,
      "team": "Charleroi",
-     "p": 12,
+     "p": 13,
      "w": 9,
-     "d": 1,
+     "d": 2,
      "l": 2,
      "gf": 28,
      "ga": 15,
-     "pts": 28,
+     "pts": 29,
      "tid": 736,
-     "form": "WLWWD"
+     "form": "LWWDD"
     },
     {
      "pos": 4,
@@ -148,44 +148,70 @@
     {
      "pos": 8,
      "team": "Lommel United",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 16,
-     "ga": 15,
+     "ga": 16,
      "pts": 16,
      "tid": 259,
-     "form": "WDWDL"
+     "form": "DWDLL"
     },
     {
      "pos": 9,
-     "team": "Westerlo",
-     "p": 12,
+     "team": "Cercle Brugge",
+     "p": 13,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 6,
-     "gf": 26,
-     "ga": 31,
-     "pts": 14,
-     "tid": 261,
-     "form": "WDLLL"
+     "gf": 18,
+     "ga": 23,
+     "pts": 15,
+     "tid": 741,
+     "form": "LWWWW"
     },
     {
      "pos": 10,
-     "team": "SK Beveren",
-     "p": 12,
+     "team": "Zulte Waregem",
+     "p": 13,
      "w": 4,
-     "d": 1,
-     "l": 7,
-     "gf": 14,
-     "ga": 23,
-     "pts": 13,
-     "tid": 738,
-     "form": "LDLLW"
+     "d": 3,
+     "l": 6,
+     "gf": 16,
+     "ga": 22,
+     "pts": 15,
+     "tid": 600,
+     "form": "LLLDW"
     },
     {
      "pos": 11,
+     "team": "Westerlo",
+     "p": 13,
+     "w": 4,
+     "d": 2,
+     "l": 7,
+     "gf": 26,
+     "ga": 33,
+     "pts": 14,
+     "tid": 261,
+     "form": "DLLLL"
+    },
+    {
+     "pos": 12,
+     "team": "SK Beveren",
+     "p": 13,
+     "w": 4,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 23,
+     "pts": 14,
+     "tid": 738,
+     "form": "DLLWD"
+    },
+    {
+     "pos": 13,
      "team": "OH Leuven",
      "p": 13,
      "w": 3,
@@ -198,7 +224,7 @@
      "form": "DWWLD"
     },
     {
-     "pos": 12,
+     "pos": 14,
      "team": "Sint-Truiden",
      "p": 12,
      "w": 3,
@@ -211,7 +237,7 @@
      "form": "LLLWD"
     },
     {
-     "pos": 13,
+     "pos": 15,
      "team": "Antwerp",
      "p": 12,
      "w": 3,
@@ -224,56 +250,30 @@
      "form": "LWLDD"
     },
     {
-     "pos": 14,
-     "team": "Cercle Brugge",
-     "p": 12,
-     "w": 3,
-     "d": 3,
-     "l": 6,
-     "gf": 15,
-     "ga": 22,
-     "pts": 12,
-     "tid": 741,
-     "form": "LLWWW"
-    },
-    {
-     "pos": 15,
-     "team": "Zulte Waregem",
-     "p": 12,
-     "w": 3,
-     "d": 3,
-     "l": 6,
-     "gf": 15,
-     "ga": 22,
-     "pts": 12,
-     "tid": 600,
-     "form": "LLLLD"
-    },
-    {
      "pos": 16,
      "team": "KV Mechelen",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
-     "gf": 14,
-     "ga": 25,
+     "l": 7,
+     "gf": 15,
+     "ga": 28,
      "pts": 12,
      "tid": 266,
-     "form": "WWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 17,
      "team": "La Louvière",
-     "p": 12,
-     "w": 2,
+     "p": 13,
+     "w": 3,
      "d": 1,
      "l": 9,
-     "gf": 13,
+     "gf": 15,
      "ga": 27,
-     "pts": 7,
+     "pts": 10,
      "tid": 5902,
-     "form": "LWLLL"
+     "form": "WLLLW"
     },
     {
      "pos": 18,
@@ -289,7 +289,7 @@
      "form": "DLLLD"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -332,13 +332,13 @@
     {
      "pos": 1,
      "team": "Beerschot VA",
-     "p": 11,
-     "w": 10,
+     "p": 12,
+     "w": 11,
      "d": 0,
      "l": 1,
-     "gf": 30,
-     "ga": 9,
-     "pts": 30,
+     "gf": 34,
+     "ga": 11,
+     "pts": 33,
      "tid": 263,
      "form": "WWWWW"
     },
@@ -370,6 +370,19 @@
     },
     {
      "pos": 4,
+     "team": "Patro Eisden",
+     "p": 12,
+     "w": 6,
+     "d": 1,
+     "l": 5,
+     "gf": 24,
+     "ga": 17,
+     "pts": 19,
+     "tid": 6222,
+     "form": "WWWDW"
+    },
+    {
+     "pos": 5,
      "team": "Francs Borains",
      "p": 11,
      "w": 6,
@@ -380,19 +393,6 @@
      "pts": 19,
      "tid": 5805,
      "form": "LWWLD"
-    },
-    {
-     "pos": 5,
-     "team": "Patro Eisden",
-     "p": 11,
-     "w": 5,
-     "d": 1,
-     "l": 5,
-     "gf": 17,
-     "ga": 17,
-     "pts": 16,
-     "tid": 6222,
-     "form": "WWWWD"
     },
     {
      "pos": 6,
@@ -410,15 +410,15 @@
     {
      "pos": 7,
      "team": "Gent II",
-     "p": 10,
+     "p": 11,
      "w": 4,
      "d": 3,
-     "l": 3,
+     "l": 4,
      "gf": 14,
-     "ga": 14,
+     "ga": 21,
      "pts": 15,
      "tid": 19685,
-     "form": "WLWDW"
+     "form": "LWDWL"
     },
     {
      "pos": 8,
@@ -436,31 +436,44 @@
     {
      "pos": 9,
      "team": "Lokeren-Temse",
-     "p": 10,
+     "p": 11,
      "w": 4,
      "d": 2,
-     "l": 4,
-     "gf": 18,
-     "ga": 17,
+     "l": 5,
+     "gf": 20,
+     "ga": 21,
      "pts": 14,
      "tid": 14128,
-     "form": "DWLDL"
+     "form": "WLDLL"
     },
     {
      "pos": 10,
-     "team": "Lierse",
-     "p": 10,
+     "team": "Club Brugge II",
+     "p": 11,
      "w": 3,
-     "d": 2,
-     "l": 5,
-     "gf": 10,
-     "ga": 14,
-     "pts": 11,
-     "tid": 6219,
-     "form": "WLLLW"
+     "d": 4,
+     "l": 4,
+     "gf": 18,
+     "ga": 24,
+     "pts": 13,
+     "tid": 14130,
+     "form": "DLLDW"
     },
     {
      "pos": 11,
+     "team": "Lierse",
+     "p": 11,
+     "w": 3,
+     "d": 2,
+     "l": 6,
+     "gf": 11,
+     "ga": 16,
+     "pts": 11,
+     "tid": 6219,
+     "form": "LLLWL"
+    },
+    {
+     "pos": 12,
      "team": "Anderlecht II",
      "p": 11,
      "w": 3,
@@ -471,19 +484,6 @@
      "pts": 10,
      "tid": 19046,
      "form": "LWWLW"
-    },
-    {
-     "pos": 12,
-     "team": "Club Brugge II",
-     "p": 10,
-     "w": 2,
-     "d": 4,
-     "l": 4,
-     "gf": 16,
-     "ga": 23,
-     "pts": 10,
-     "tid": 14130,
-     "form": "LDLLD"
     },
     {
      "pos": 13,
@@ -525,7 +525,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-11-27T00:00:00.000Z"
+   "updated": "2026-11-28T00:00:00.000Z"
   }
  ]
 }

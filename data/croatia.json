@@ -78,6 +78,19 @@
     },
     {
      "pos": 3,
+     "team": "Osijek",
+     "p": 15,
+     "w": 7,
+     "d": 2,
+     "l": 6,
+     "gf": 23,
+     "ga": 19,
+     "pts": 23,
+     "tid": 616,
+     "form": "LWLLW"
+    },
+    {
+     "pos": 4,
      "team": "Istra 1961",
      "p": 15,
      "w": 6,
@@ -90,7 +103,7 @@
      "form": "DWWLW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Varaždin",
      "p": 15,
      "w": 6,
@@ -103,30 +116,17 @@
      "form": "LDLWL"
     },
     {
-     "pos": 5,
-     "team": "Rijeka",
-     "p": 13,
-     "w": 6,
-     "d": 3,
-     "l": 4,
-     "gf": 21,
-     "ga": 18,
-     "pts": 21,
-     "tid": 561,
-     "form": "WLDLW"
-    },
-    {
      "pos": 6,
-     "team": "Osijek",
+     "team": "Rijeka",
      "p": 14,
      "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 22,
+     "d": 3,
+     "l": 5,
+     "gf": 21,
      "ga": 19,
-     "pts": 20,
-     "tid": 616,
-     "form": "DLWLL"
+     "pts": 21,
+     "tid": 561,
+     "form": "LDLWL"
     },
     {
      "pos": 7,

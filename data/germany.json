@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -128,18 +128,31 @@
     {
      "pos": 7,
      "team": "Eintracht Frankfurt",
-     "p": 10,
+     "p": 11,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 3,
-     "gf": 16,
-     "ga": 20,
-     "pts": 15,
+     "gf": 18,
+     "ga": 22,
+     "pts": 16,
      "tid": 169,
-     "form": "WLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 8,
+     "team": "VfB Stuttgart",
+     "p": 11,
+     "w": 4,
+     "d": 2,
+     "l": 5,
+     "gf": 17,
+     "ga": 17,
+     "pts": 14,
+     "tid": 172,
+     "form": "LWWDD"
+    },
+    {
+     "pos": 9,
      "team": "1. FC Köln",
      "p": 11,
      "w": 3,
@@ -152,7 +165,7 @@
      "form": "DDLDW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "SC Paderborn",
      "p": 11,
      "w": 3,
@@ -163,19 +176,6 @@
      "pts": 13,
      "tid": 185,
      "form": "WDDLW"
-    },
-    {
-     "pos": 10,
-     "team": "VfB Stuttgart",
-     "p": 10,
-     "w": 4,
-     "d": 1,
-     "l": 5,
-     "gf": 15,
-     "ga": 15,
-     "pts": 13,
-     "tid": 172,
-     "form": "LLWWD"
     },
     {
      "pos": 11,
@@ -282,7 +282,7 @@
      "form": "WDLLD"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -399,6 +399,19 @@
     },
     {
      "pos": 7,
+     "team": "Hannover 96",
+     "p": 13,
+     "w": 5,
+     "d": 3,
+     "l": 5,
+     "gf": 15,
+     "ga": 19,
+     "pts": 18,
+     "tid": 166,
+     "form": "LWDWW"
+    },
+    {
+     "pos": 8,
      "team": "Arminia Bielefeld",
      "p": 12,
      "w": 5,
@@ -411,7 +424,7 @@
      "form": "WLWWL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "VfL Bochum",
      "p": 13,
      "w": 5,
@@ -424,7 +437,7 @@
      "form": "DWWLW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "FC St. Pauli",
      "p": 13,
      "w": 3,
@@ -437,7 +450,7 @@
      "form": "DLLWL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Dynamo Dresden",
      "p": 13,
      "w": 4,
@@ -448,19 +461,6 @@
      "pts": 15,
      "tid": 183,
      "form": "LLWDW"
-    },
-    {
-     "pos": 11,
-     "team": "Hannover 96",
-     "p": 12,
-     "w": 4,
-     "d": 3,
-     "l": 5,
-     "gf": 14,
-     "ga": 19,
-     "pts": 15,
-     "tid": 166,
-     "form": "DLWDW"
     },
     {
      "pos": 12,
@@ -478,15 +478,15 @@
     {
      "pos": 13,
      "team": "VfL Osnabrück",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 14,
-     "ga": 18,
+     "ga": 19,
      "pts": 12,
      "tid": 1324,
-     "form": "LWLLD"
+     "form": "WLLDL"
     },
     {
      "pos": 14,
@@ -554,7 +554,7 @@
      "form": "DDLDL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -589,6 +589,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "MSV Duisburg",
+     "p": 15,
+     "w": 11,
+     "d": 2,
+     "l": 2,
+     "gf": 37,
+     "ga": 19,
+     "pts": 35,
+     "tid": 187,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 2,
      "team": "Rot-Weiss Essen",
      "p": 15,
      "w": 10,
@@ -601,7 +614,7 @@
      "form": "WWWWW"
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "Viktoria Köln",
      "p": 14,
      "w": 10,
@@ -612,19 +625,6 @@
      "pts": 32,
      "tid": 1620,
      "form": "DWWWW"
-    },
-    {
-     "pos": 3,
-     "team": "MSV Duisburg",
-     "p": 14,
-     "w": 10,
-     "d": 2,
-     "l": 2,
-     "gf": 35,
-     "ga": 18,
-     "pts": 32,
-     "tid": 187,
-     "form": "DLDWW"
     },
     {
      "pos": 4,
@@ -824,15 +824,15 @@
     {
      "pos": 19,
      "team": "Sonnenhof Großaspach",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 3,
-     "l": 8,
-     "gf": 14,
-     "ga": 32,
+     "l": 9,
+     "gf": 15,
+     "ga": 34,
      "pts": 12,
      "tid": 1317,
-     "form": "WLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 20,
