@@ -4,7 +4,7 @@
  "adjective": "Argentine",
  "season": "2026",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Promoted clubs from Primera D come up",
  "leagues": [
   {
@@ -29,7 +29,7 @@
    "groups": [
     {
      "name": "Tabla Anual",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -94,7 +94,7 @@
        "ga": 39,
        "pts": 57,
        "tid": 434,
-       "form": "WWWWW"
+       "form": "WWWWL"
       },
       {
        "pos": 6,
@@ -424,7 +424,7 @@
      ]
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "primera-nacional",
@@ -458,7 +458,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-11-28T00:00:00.000Z",
+     "updated": "2026-11-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -698,7 +698,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-28T00:00:00.000Z",
+     "updated": "2026-11-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -937,7 +937,7 @@
      ]
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "primera-b-metropolitana",

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://footballpyramids.com/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/england/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
@@ -16,7 +16,7 @@
   <url><loc>https://footballpyramids.com/austria/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/greece/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/brazil/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/argentina/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/argentina/</loc><lastmod>2026-11-30</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/china/</loc><lastmod>2026-11-22</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/australia/</loc><lastmod>2026-11-28</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/indonesia/</loc><lastmod>2026-11-29</lastmod><changefreq>hourly</changefreq></url>
@@ -1634,6 +1634,7 @@
   <url><loc>https://footballpyramids.com/mexico/club/atlas/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/club/toluca/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/club/monterrey/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/mexico/club/leon/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/club/pachuca/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/club/tijuana/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/club/santos-laguna/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
@@ -1723,7 +1724,7 @@
   <url><loc>https://footballpyramids.com/austria/races/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/greece/races/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/brazil/races/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/argentina/races/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/argentina/races/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/china/races/</loc><lastmod>2026-11-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/australia/races/</loc><lastmod>2026-11-28</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/indonesia/races/</loc><lastmod>2026-11-29</lastmod><changefreq>daily</changefreq></url>
