@@ -56,13 +56,13 @@
     {
      "pos": 1,
      "team": "FC Porto",
-     "p": 11,
-     "w": 11,
+     "p": 12,
+     "w": 12,
      "d": 0,
      "l": 0,
-     "gf": 27,
+     "gf": 29,
      "ga": 5,
-     "pts": 33,
+     "pts": 36,
      "tid": 212,
      "form": "WWWWW"
     },
@@ -82,15 +82,15 @@
     {
      "pos": 3,
      "team": "Sporting CP",
-     "p": 11,
+     "p": 12,
      "w": 7,
      "d": 3,
-     "l": 1,
+     "l": 2,
      "gf": 24,
-     "ga": 11,
+     "ga": 13,
      "pts": 24,
      "tid": 228,
-     "form": "DWLWW"
+     "form": "WLWWL"
     },
     {
      "pos": 4,
@@ -107,6 +107,19 @@
     },
     {
      "pos": 5,
+     "team": "Gil Vicente",
+     "p": 12,
+     "w": 6,
+     "d": 3,
+     "l": 3,
+     "gf": 14,
+     "ga": 9,
+     "pts": 21,
+     "tid": 762,
+     "form": "WLDWW"
+    },
+    {
+     "pos": 6,
      "team": "Arouca",
      "p": 12,
      "w": 6,
@@ -119,7 +132,7 @@
      "form": "WWWLD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Académico de Viseu",
      "p": 12,
      "w": 6,
@@ -130,19 +143,6 @@
      "pts": 20,
      "tid": 238,
      "form": "WWWLL"
-    },
-    {
-     "pos": 7,
-     "team": "Gil Vicente",
-     "p": 11,
-     "w": 5,
-     "d": 3,
-     "l": 3,
-     "gf": 10,
-     "ga": 8,
-     "pts": 18,
-     "tid": 762,
-     "form": "WWLDW"
     },
     {
      "pos": 8,
@@ -277,18 +277,18 @@
     {
      "pos": 18,
      "team": "Estoril",
-     "p": 10,
+     "p": 11,
      "w": 0,
      "d": 2,
-     "l": 8,
-     "gf": 5,
-     "ga": 19,
+     "l": 9,
+     "gf": 6,
+     "ga": 23,
      "pts": 2,
      "tid": 230,
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",

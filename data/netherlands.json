@@ -68,6 +68,19 @@
     },
     {
      "pos": 2,
+     "team": "Twente",
+     "p": 14,
+     "w": 9,
+     "d": 3,
+     "l": 2,
+     "gf": 33,
+     "ga": 13,
+     "pts": 30,
+     "tid": 415,
+     "form": "WWDWW"
+    },
+    {
+     "pos": 3,
      "team": "Ajax",
      "p": 14,
      "w": 8,
@@ -80,20 +93,20 @@
      "form": "WWDWD"
     },
     {
-     "pos": 3,
-     "team": "Twente",
-     "p": 13,
+     "pos": 4,
+     "team": "AZ Alkmaar",
+     "p": 14,
      "w": 8,
      "d": 3,
-     "l": 2,
-     "gf": 32,
-     "ga": 13,
+     "l": 3,
+     "gf": 30,
+     "ga": 18,
      "pts": 27,
-     "tid": 415,
-     "form": "LWWDW"
+     "tid": 201,
+     "form": "LLWWD"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Heerenveen",
      "p": 14,
      "w": 8,
@@ -104,19 +117,6 @@
      "pts": 27,
      "tid": 210,
      "form": "WWWWW"
-    },
-    {
-     "pos": 5,
-     "team": "AZ Alkmaar",
-     "p": 13,
-     "w": 8,
-     "d": 2,
-     "l": 3,
-     "gf": 29,
-     "ga": 17,
-     "pts": 26,
-     "tid": 201,
-     "form": "DLLWW"
     },
     {
      "pos": 6,
@@ -199,15 +199,15 @@
     {
      "pos": 12,
      "team": "PEC Zwolle",
-     "p": 13,
+     "p": 14,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 16,
-     "ga": 25,
-     "pts": 15,
+     "gf": 17,
+     "ga": 26,
+     "pts": 16,
      "tid": 193,
-     "form": "WDWDW"
+     "form": "DWDWD"
     },
     {
      "pos": 13,
@@ -225,15 +225,15 @@
     {
      "pos": 14,
      "team": "NEC Nijmegen",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 5,
-     "l": 5,
+     "l": 6,
      "gf": 21,
-     "ga": 25,
+     "ga": 26,
      "pts": 14,
      "tid": 413,
-     "form": "DDLWL"
+     "form": "DLWLL"
     },
     {
      "pos": 15,
@@ -371,15 +371,15 @@
     {
      "pos": 5,
      "team": "Roda JC",
-     "p": 16,
+     "p": 17,
      "w": 8,
      "d": 4,
-     "l": 4,
-     "gf": 21,
-     "ga": 19,
+     "l": 5,
+     "gf": 22,
+     "ga": 21,
      "pts": 28,
      "tid": 414,
-     "form": "WWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 6,
@@ -409,6 +409,19 @@
     },
     {
      "pos": 8,
+     "team": "De Graafschap",
+     "p": 17,
+     "w": 7,
+     "d": 3,
+     "l": 7,
+     "gf": 24,
+     "ga": 30,
+     "pts": 24,
+     "tid": 199,
+     "form": "WLWWW"
+    },
+    {
+     "pos": 9,
      "team": "Jong Ajax",
      "p": 17,
      "w": 6,
@@ -421,7 +434,7 @@
      "form": "DWWWD"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "FC Volendam",
      "p": 16,
      "w": 7,
@@ -434,7 +447,7 @@
      "form": "WLWLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "FC Den Bosch",
      "p": 17,
      "w": 6,
@@ -445,19 +458,6 @@
      "pts": 22,
      "tid": 421,
      "form": "WDLWL"
-    },
-    {
-     "pos": 11,
-     "team": "De Graafschap",
-     "p": 16,
-     "w": 6,
-     "d": 3,
-     "l": 7,
-     "gf": 22,
-     "ga": 29,
-     "pts": 21,
-     "tid": 199,
-     "form": "DWLWW"
     },
     {
      "pos": 12,

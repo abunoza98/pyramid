@@ -15,19 +15,19 @@
    "zones": [
     {
      "from": 1,
-     "to": 4,
+     "to": 5,
      "kind": "top",
      "label": "Copa Libertadores"
     },
     {
-     "from": 5,
-     "to": 6,
+     "from": 6,
+     "to": 7,
      "kind": "top",
      "label": "Copa Libertadores qualifiers"
     },
     {
-     "from": 7,
-     "to": 12,
+     "from": 8,
+     "to": 13,
      "kind": "mid",
      "label": "Copa Sudamericana"
     },
@@ -50,15 +50,15 @@
     {
      "pos": 1,
      "team": "Flamengo",
-     "p": 36,
+     "p": 37,
      "w": 24,
-     "d": 8,
+     "d": 9,
      "l": 4,
-     "gf": 74,
-     "ga": 31,
-     "pts": 80,
+     "gf": 76,
+     "ga": 33,
+     "pts": 81,
      "tid": 127,
-     "form": "WWWWD"
+     "form": "WWWDD"
     },
     {
      "pos": 2,
@@ -127,6 +127,19 @@
     },
     {
      "pos": 7,
+     "team": "Santos",
+     "p": 37,
+     "w": 14,
+     "d": 11,
+     "l": 12,
+     "gf": 54,
+     "ga": 53,
+     "pts": 53,
+     "tid": 128,
+     "form": "DLWLW"
+    },
+    {
+     "pos": 8,
      "team": "Atlético Mineiro",
      "p": 36,
      "w": 14,
@@ -139,7 +152,7 @@
      "form": "LLLDD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Red Bull Bragantino",
      "p": 36,
      "w": 14,
@@ -150,19 +163,6 @@
      "pts": 50,
      "tid": 794,
      "form": "LWWLW"
-    },
-    {
-     "pos": 9,
-     "team": "Santos",
-     "p": 36,
-     "w": 13,
-     "d": 11,
-     "l": 12,
-     "gf": 51,
-     "ga": 51,
-     "pts": 50,
-     "tid": 128,
-     "form": "DDLWL"
     },
     {
      "pos": 10,
@@ -193,28 +193,28 @@
     {
      "pos": 12,
      "team": "Coritiba",
-     "p": 36,
+     "p": 37,
      "w": 12,
-     "d": 9,
+     "d": 10,
      "l": 15,
-     "gf": 41,
-     "ga": 52,
-     "pts": 45,
+     "gf": 43,
+     "ga": 54,
+     "pts": 46,
      "tid": 147,
-     "form": "LWLLW"
+     "form": "WLLWD"
     },
     {
      "pos": 13,
      "team": "Vitória",
-     "p": 36,
+     "p": 37,
      "w": 12,
      "d": 8,
-     "l": 16,
-     "gf": 42,
-     "ga": 54,
+     "l": 17,
+     "gf": 44,
+     "ga": 57,
      "pts": 44,
      "tid": 136,
-     "form": "DLLWW"
+     "form": "LLWWL"
     },
     {
      "pos": 14,
@@ -308,7 +308,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "serie-b",

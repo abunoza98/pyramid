@@ -42,28 +42,28 @@
     {
      "pos": 2,
      "team": "Red Bull Salzburg",
-     "p": 13,
+     "p": 14,
      "w": 9,
-     "d": 3,
+     "d": 4,
      "l": 1,
-     "gf": 33,
-     "ga": 10,
-     "pts": 30,
+     "gf": 34,
+     "ga": 11,
+     "pts": 31,
      "tid": 571,
-     "form": "WWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 3,
      "team": "LASK",
-     "p": 13,
+     "p": 14,
      "w": 9,
-     "d": 1,
+     "d": 2,
      "l": 3,
-     "gf": 32,
-     "ga": 16,
-     "pts": 28,
+     "gf": 33,
+     "ga": 17,
+     "pts": 29,
      "tid": 1026,
-     "form": "WLWWW"
+     "form": "LWWWD"
     },
     {
      "pos": 4,

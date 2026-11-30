@@ -53,15 +53,15 @@
     {
      "pos": 1,
      "team": "Hajduk Split",
-     "p": 14,
-     "w": 10,
+     "p": 15,
+     "w": 11,
      "d": 2,
      "l": 2,
-     "gf": 29,
-     "ga": 12,
-     "pts": 32,
+     "gf": 33,
+     "ga": 13,
+     "pts": 35,
      "tid": 608,
-     "form": "WDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 2,
@@ -144,15 +144,15 @@
     {
      "pos": 8,
      "team": "Rudeš",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
-     "gf": 16,
-     "ga": 29,
+     "l": 9,
+     "gf": 17,
+     "ga": 33,
      "pts": 16,
      "tid": 1019,
-     "form": "LWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 9,
@@ -283,15 +283,15 @@
     {
      "pos": 6,
      "team": "Kustošija",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 14,
-     "ga": 13,
+     "ga": 14,
      "pts": 19,
      "tid": 1481,
-     "form": "WWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 7,
@@ -373,6 +373,19 @@
     },
     {
      "pos": 13,
+     "team": "Karlovac 1919",
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 15,
+     "ga": 21,
+     "pts": 18,
+     "tid": 15295,
+     "form": "LLLDW"
+    },
+    {
+     "pos": 14,
      "team": "Hrvace",
      "p": 14,
      "w": 5,
@@ -385,7 +398,7 @@
      "form": "DWLWW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Dubrava Zagreb",
      "p": 14,
      "w": 4,
@@ -398,7 +411,7 @@
      "form": "LDDLW"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Dugopolje",
      "p": 14,
      "w": 3,
@@ -409,19 +422,6 @@
      "pts": 15,
      "tid": 1471,
      "form": "LLDDW"
-    },
-    {
-     "pos": 16,
-     "team": "Karlovac 1919",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 14,
-     "ga": 21,
-     "pts": 15,
-     "tid": 15295,
-     "form": "WLLLD"
     }
    ],
    "updated": "2026-11-29T00:00:00.000Z"

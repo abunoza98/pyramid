@@ -120,19 +120,6 @@
     },
     {
      "pos": 6,
-     "team": "Lyon",
-     "p": 11,
-     "w": 6,
-     "d": 2,
-     "l": 3,
-     "gf": 16,
-     "ga": 9,
-     "pts": 20,
-     "tid": 80,
-     "form": "WLWLW"
-    },
-    {
-     "pos": 7,
      "team": "Nice",
      "p": 12,
      "w": 6,
@@ -145,7 +132,33 @@
      "form": "WWWLW"
     },
     {
+     "pos": 7,
+     "team": "Lyon",
+     "p": 12,
+     "w": 6,
+     "d": 2,
+     "l": 4,
+     "gf": 17,
+     "ga": 12,
+     "pts": 20,
+     "tid": 80,
+     "form": "LWLWL"
+    },
+    {
      "pos": 8,
+     "team": "Monaco",
+     "p": 12,
+     "w": 5,
+     "d": 5,
+     "l": 2,
+     "gf": 17,
+     "ga": 13,
+     "pts": 20,
+     "tid": 91,
+     "form": "DLDDW"
+    },
+    {
+     "pos": 9,
      "team": "Lens",
      "p": 12,
      "w": 5,
@@ -158,33 +171,33 @@
      "form": "WLLDW"
     },
     {
-     "pos": 9,
-     "team": "Monaco",
-     "p": 11,
+     "pos": 10,
+     "team": "Toulouse",
+     "p": 12,
      "w": 4,
      "d": 5,
-     "l": 2,
-     "gf": 14,
-     "ga": 12,
+     "l": 3,
+     "gf": 19,
+     "ga": 17,
      "pts": 17,
-     "tid": 91,
-     "form": "LDLDD"
-    },
-    {
-     "pos": 10,
-     "team": "Rennes",
-     "p": 11,
-     "w": 5,
-     "d": 2,
-     "l": 4,
-     "gf": 22,
-     "ga": 22,
-     "pts": 17,
-     "tid": 94,
-     "form": "LWLLD"
+     "tid": 96,
+     "form": "DLWDW"
     },
     {
      "pos": 11,
+     "team": "Rennes",
+     "p": 12,
+     "w": 5,
+     "d": 2,
+     "l": 5,
+     "gf": 24,
+     "ga": 25,
+     "pts": 17,
+     "tid": 94,
+     "form": "WLLDL"
+    },
+    {
+     "pos": 12,
      "team": "Lorient",
      "p": 12,
      "w": 4,
@@ -195,19 +208,6 @@
      "pts": 16,
      "tid": 97,
      "form": "DLWDL"
-    },
-    {
-     "pos": 12,
-     "team": "Toulouse",
-     "p": 11,
-     "w": 3,
-     "d": 5,
-     "l": 3,
-     "gf": 16,
-     "ga": 15,
-     "pts": 14,
-     "tid": 96,
-     "form": "WDLWD"
     },
     {
      "pos": 13,

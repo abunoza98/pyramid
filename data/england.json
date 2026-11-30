@@ -38,41 +38,41 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "p": 11,
+     "p": 12,
      "w": 9,
-     "d": 1,
+     "d": 2,
      "l": 1,
-     "gf": 17,
-     "ga": 7,
-     "pts": 28,
+     "gf": 19,
+     "ga": 9,
+     "pts": 29,
      "tid": 42,
-     "form": "WWWWD"
+     "form": "WWWDD"
     },
     {
      "pos": 2,
-     "team": "Brighton & Hove Albion",
-     "p": 11,
+     "team": "Manchester City",
+     "p": 12,
      "w": 7,
-     "d": 1,
+     "d": 2,
      "l": 3,
-     "gf": 26,
-     "ga": 9,
-     "pts": 22,
-     "tid": 51,
-     "form": "WLWWL"
+     "gf": 24,
+     "ga": 16,
+     "pts": 23,
+     "tid": 50,
+     "form": "LLLDD"
     },
     {
      "pos": 3,
-     "team": "Manchester City",
-     "p": 11,
+     "team": "Brighton & Hove Albion",
+     "p": 12,
      "w": 7,
      "d": 1,
-     "l": 3,
-     "gf": 22,
-     "ga": 14,
+     "l": 4,
+     "gf": 26,
+     "ga": 10,
      "pts": 22,
-     "tid": 50,
-     "form": "WLLLD"
+     "tid": 51,
+     "form": "LWWLL"
     },
     {
      "pos": 4,
@@ -89,6 +89,19 @@
     },
     {
      "pos": 5,
+     "team": "AFC Bournemouth",
+     "p": 12,
+     "w": 6,
+     "d": 3,
+     "l": 3,
+     "gf": 20,
+     "ga": 15,
+     "pts": 21,
+     "tid": 35,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 6,
      "team": "Brentford",
      "p": 12,
      "w": 5,
@@ -101,7 +114,7 @@
      "form": "DWLWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Leeds United",
      "p": 12,
      "w": 5,
@@ -114,20 +127,33 @@
      "form": "DLWWW"
     },
     {
-     "pos": 7,
-     "team": "AFC Bournemouth",
-     "p": 11,
+     "pos": 8,
+     "team": "Tottenham Hotspur",
+     "p": 12,
      "w": 5,
      "d": 3,
-     "l": 3,
-     "gf": 18,
-     "ga": 14,
+     "l": 4,
+     "gf": 14,
+     "ga": 11,
      "pts": 18,
-     "tid": 35,
-     "form": "WWWWW"
+     "tid": 47,
+     "form": "WWLWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
+     "team": "Hull City",
+     "p": 12,
+     "w": 4,
+     "d": 5,
+     "l": 3,
+     "gf": 16,
+     "ga": 13,
+     "pts": 17,
+     "tid": 64,
+     "form": "DDLWW"
+    },
+    {
+     "pos": 10,
      "team": "Everton",
      "p": 12,
      "w": 4,
@@ -140,7 +166,7 @@
      "form": "LWWLD"
     },
     {
-     "pos": 9,
+     "pos": 11,
      "team": "Chelsea",
      "p": 12,
      "w": 5,
@@ -153,20 +179,20 @@
      "form": "LWLLL"
     },
     {
-     "pos": 10,
-     "team": "Tottenham Hotspur",
-     "p": 11,
+     "pos": 12,
+     "team": "Newcastle United",
+     "p": 12,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 4,
-     "gf": 12,
-     "ga": 11,
-     "pts": 15,
-     "tid": 47,
-     "form": "WWWLW"
+     "gf": 16,
+     "ga": 18,
+     "pts": 16,
+     "tid": 34,
+     "form": "WLDDW"
     },
     {
-     "pos": 11,
+     "pos": 13,
      "team": "Aston Villa",
      "p": 12,
      "w": 3,
@@ -177,32 +203,6 @@
      "pts": 15,
      "tid": 66,
      "form": "WDDDD"
-    },
-    {
-     "pos": 12,
-     "team": "Hull City",
-     "p": 11,
-     "w": 3,
-     "d": 5,
-     "l": 3,
-     "gf": 13,
-     "ga": 11,
-     "pts": 14,
-     "tid": 64,
-     "form": "LDDLW"
-    },
-    {
-     "pos": 13,
-     "team": "Newcastle United",
-     "p": 11,
-     "w": 3,
-     "d": 4,
-     "l": 4,
-     "gf": 15,
-     "ga": 18,
-     "pts": 13,
-     "tid": 34,
-     "form": "LWLDD"
     },
     {
      "pos": 14,
@@ -246,28 +246,28 @@
     {
      "pos": 17,
      "team": "Fulham",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 5,
-     "l": 4,
-     "gf": 11,
-     "ga": 13,
+     "l": 5,
+     "gf": 12,
+     "ga": 15,
      "pts": 11,
      "tid": 36,
-     "form": "WWDDD"
+     "form": "WDDDL"
     },
     {
      "pos": 18,
      "team": "Sunderland",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 8,
-     "ga": 17,
+     "ga": 19,
      "pts": 9,
      "tid": 746,
-     "form": "LDLWD"
+     "form": "DLWDL"
     },
     {
      "pos": 19,
@@ -285,12 +285,12 @@
     {
      "pos": 20,
      "team": "Crystal Palace",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 1,
-     "l": 8,
-     "gf": 12,
-     "ga": 27,
+     "l": 9,
+     "gf": 14,
+     "ga": 30,
      "pts": 7,
      "tid": 52,
      "form": "LLLLL"

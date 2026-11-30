@@ -49,41 +49,41 @@
     {
      "pos": 2,
      "team": "BSC Young Boys",
-     "p": 14,
-     "w": 9,
+     "p": 15,
+     "w": 10,
      "d": 4,
      "l": 1,
-     "gf": 44,
+     "gf": 45,
      "ga": 27,
-     "pts": 31,
+     "pts": 34,
      "tid": 565,
-     "form": "WWLWW"
+     "form": "WLWWW"
     },
     {
      "pos": 3,
      "team": "FC Sion",
-     "p": 14,
+     "p": 15,
      "w": 9,
      "d": 2,
-     "l": 3,
+     "l": 4,
      "gf": 31,
-     "ga": 18,
+     "ga": 19,
      "pts": 29,
      "tid": 630,
-     "form": "LWDWW"
+     "form": "WDWWL"
     },
     {
      "pos": 4,
      "team": "FC St. Gallen",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 2,
-     "l": 5,
+     "l": 6,
      "gf": 26,
-     "ga": 24,
+     "ga": 26,
      "pts": 23,
      "tid": 1011,
-     "form": "WLWWD"
+     "form": "LWWDL"
     },
     {
      "pos": 5,
@@ -126,6 +126,19 @@
     },
     {
      "pos": 8,
+     "team": "Thun",
+     "p": 15,
+     "w": 5,
+     "d": 2,
+     "l": 8,
+     "gf": 31,
+     "ga": 40,
+     "pts": 17,
+     "tid": 1012,
+     "form": "LWDLW"
+    },
+    {
+     "pos": 9,
      "team": "FC Basel",
      "p": 15,
      "w": 4,
@@ -136,19 +149,6 @@
      "pts": 15,
      "tid": 551,
      "form": "DLDLL"
-    },
-    {
-     "pos": 9,
-     "team": "Thun",
-     "p": 14,
-     "w": 4,
-     "d": 2,
-     "l": 8,
-     "gf": 29,
-     "ga": 40,
-     "pts": 14,
-     "tid": 1012,
-     "form": "LLWDL"
     },
     {
      "pos": 10,

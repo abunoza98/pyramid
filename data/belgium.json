@@ -57,28 +57,28 @@
     {
      "pos": 1,
      "team": "Union Saint-Gilloise",
-     "p": 12,
-     "w": 10,
+     "p": 13,
+     "w": 11,
      "d": 2,
      "l": 0,
-     "gf": 31,
-     "ga": 7,
-     "pts": 32,
+     "gf": 34,
+     "ga": 8,
+     "pts": 35,
      "tid": 1393,
-     "form": "DWWWW"
+     "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "Club Brugge",
-     "p": 12,
+     "p": 13,
      "w": 10,
      "d": 1,
-     "l": 1,
-     "gf": 32,
-     "ga": 10,
+     "l": 2,
+     "gf": 33,
+     "ga": 13,
      "pts": 31,
      "tid": 569,
-     "form": "WWWDW"
+     "form": "WWDWL"
     },
     {
      "pos": 3,
@@ -96,15 +96,15 @@
     {
      "pos": 4,
      "team": "Gent",
-     "p": 12,
+     "p": 13,
      "w": 9,
      "d": 1,
-     "l": 2,
-     "gf": 20,
-     "ga": 7,
+     "l": 3,
+     "gf": 21,
+     "ga": 10,
      "pts": 28,
      "tid": 631,
-     "form": "WWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 5,
@@ -121,6 +121,19 @@
     },
     {
      "pos": 6,
+     "team": "Standard Liège",
+     "p": 13,
+     "w": 6,
+     "d": 3,
+     "l": 4,
+     "gf": 23,
+     "ga": 18,
+     "pts": 21,
+     "tid": 733,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 7,
      "team": "Genk",
      "p": 13,
      "w": 5,
@@ -131,19 +144,6 @@
      "pts": 19,
      "tid": 742,
      "form": "WLLWD"
-    },
-    {
-     "pos": 7,
-     "team": "Standard Liège",
-     "p": 12,
-     "w": 5,
-     "d": 3,
-     "l": 4,
-     "gf": 20,
-     "ga": 17,
-     "pts": 18,
-     "tid": 733,
-     "form": "LLDWW"
     },
     {
      "pos": 8,
@@ -345,15 +345,15 @@
     {
      "pos": 2,
      "team": "Dender",
-     "p": 10,
-     "w": 6,
+     "p": 11,
+     "w": 7,
      "d": 2,
      "l": 2,
-     "gf": 14,
+     "gf": 16,
      "ga": 6,
-     "pts": 20,
+     "pts": 23,
      "tid": 6215,
-     "form": "WWDLD"
+     "form": "WDLDW"
     },
     {
      "pos": 3,
@@ -383,6 +383,19 @@
     },
     {
      "pos": 5,
+     "team": "Sporting Hasselt",
+     "p": 11,
+     "w": 6,
+     "d": 1,
+     "l": 4,
+     "gf": 19,
+     "ga": 17,
+     "pts": 19,
+     "tid": 5931,
+     "form": "WWLDW"
+    },
+    {
+     "pos": 6,
      "team": "Francs Borains",
      "p": 11,
      "w": 6,
@@ -392,19 +405,6 @@
      "ga": 14,
      "pts": 19,
      "tid": 5805,
-     "form": "LWWLD"
-    },
-    {
-     "pos": 6,
-     "team": "Sporting Hasselt",
-     "p": 10,
-     "w": 5,
-     "d": 1,
-     "l": 4,
-     "gf": 14,
-     "ga": 16,
-     "pts": 16,
-     "tid": 5931,
      "form": "LWWLD"
     },
     {
@@ -423,15 +423,15 @@
     {
      "pos": 8,
      "team": "Excelsior Virton",
-     "p": 10,
+     "p": 11,
      "w": 4,
      "d": 2,
-     "l": 4,
+     "l": 5,
      "gf": 17,
-     "ga": 14,
+     "ga": 16,
      "pts": 14,
      "tid": 4715,
-     "form": "LLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 9,
@@ -514,15 +514,15 @@
     {
      "pos": 15,
      "team": "Liège",
-     "p": 10,
+     "p": 11,
      "w": 2,
      "d": 2,
-     "l": 6,
-     "gf": 15,
-     "ga": 22,
+     "l": 7,
+     "gf": 16,
+     "ga": 27,
      "pts": 8,
      "tid": 6220,
-     "form": "LLLLW"
+     "form": "LLLWL"
     }
    ],
    "updated": "2026-11-29T00:00:00.000Z"

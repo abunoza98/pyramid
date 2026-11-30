@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-28T00:00:00.000Z",
+ "updated": "2026-11-29T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -48,18 +48,31 @@
     {
      "pos": 2,
      "team": "Celtic",
-     "p": 14,
+     "p": 15,
      "w": 11,
      "d": 1,
-     "l": 2,
-     "gf": 32,
-     "ga": 11,
+     "l": 3,
+     "gf": 33,
+     "ga": 14,
      "pts": 34,
      "tid": 247,
-     "form": "WDLWW"
+     "form": "DLWWL"
     },
     {
      "pos": 3,
+     "team": "Heart of Midlothian",
+     "p": 14,
+     "w": 8,
+     "d": 2,
+     "l": 4,
+     "gf": 37,
+     "ga": 23,
+     "pts": 26,
+     "tid": 254,
+     "form": "WDLWW"
+    },
+    {
+     "pos": 4,
      "team": "Falkirk",
      "p": 15,
      "w": 7,
@@ -70,19 +83,6 @@
      "pts": 24,
      "tid": 1389,
      "form": "WWWWL"
-    },
-    {
-     "pos": 4,
-     "team": "Heart of Midlothian",
-     "p": 13,
-     "w": 7,
-     "d": 2,
-     "l": 4,
-     "gf": 34,
-     "ga": 22,
-     "pts": 23,
-     "tid": 254,
-     "form": "LWDLW"
     },
     {
      "pos": 5,
@@ -189,7 +189,7 @@
      "form": "LDLLW"
     }
    ],
-   "updated": "2026-11-28T00:00:00.000Z"
+   "updated": "2026-11-29T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
