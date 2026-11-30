@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -49,6 +49,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Trabzonspor",
+     "p": 13,
+     "w": 10,
+     "d": 1,
+     "l": 2,
+     "gf": 28,
+     "ga": 8,
+     "pts": 31,
+     "tid": 998,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "Galatasaray",
      "p": 12,
      "w": 10,
@@ -58,19 +71,6 @@
      "ga": 16,
      "pts": 31,
      "tid": 645,
-     "form": "WWWWW"
-    },
-    {
-     "pos": 2,
-     "team": "Trabzonspor",
-     "p": 12,
-     "w": 9,
-     "d": 1,
-     "l": 2,
-     "gf": 27,
-     "ga": 8,
-     "pts": 28,
-     "tid": 998,
      "form": "WWWWW"
     },
     {
@@ -167,15 +167,15 @@
     {
      "pos": 10,
      "team": "Göztepe",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 23,
-     "ga": 19,
+     "ga": 20,
      "pts": 18,
      "tid": 994,
-     "form": "WWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 11,
@@ -282,7 +282,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -1111,7 +1111,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   }
  ]
 }

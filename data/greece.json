@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -264,6 +264,19 @@
     },
     {
      "pos": 3,
+     "team": "Kallithea",
+     "p": 13,
+     "w": 7,
+     "d": 4,
+     "l": 2,
+     "gf": 15,
+     "ga": 8,
+     "pts": 25,
+     "tid": 2095,
+     "form": "LWDDW"
+    },
+    {
+     "pos": 4,
      "team": "Panionios",
      "p": 13,
      "w": 7,
@@ -276,7 +289,7 @@
      "form": "WLWDW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Larisa",
      "p": 13,
      "w": 6,
@@ -289,7 +302,7 @@
      "form": "WWDWL"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Niki Volos",
      "p": 13,
      "w": 7,
@@ -302,7 +315,7 @@
      "form": "WWWWL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Ellas Syros",
      "p": 13,
      "w": 6,
@@ -313,19 +326,6 @@
      "pts": 22,
      "tid": 22244,
      "form": "WWWLW"
-    },
-    {
-     "pos": 7,
-     "team": "Kallithea",
-     "p": 12,
-     "w": 6,
-     "d": 4,
-     "l": 2,
-     "gf": 13,
-     "ga": 7,
-     "pts": 22,
-     "tid": 2095,
-     "form": "DLWDD"
     },
     {
      "pos": 8,
@@ -434,18 +434,18 @@
     {
      "pos": 16,
      "team": "Zakynthos",
-     "p": 12,
+     "p": 13,
      "w": 0,
      "d": 4,
-     "l": 8,
-     "gf": 8,
-     "ga": 30,
+     "l": 9,
+     "gf": 9,
+     "ga": 32,
      "pts": 4,
      "tid": 6326,
-     "form": "LDLLL"
+     "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   }
  ]
 }

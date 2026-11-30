@@ -4,7 +4,7 @@
  "adjective": "Italian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Serie D group winners come up",
  "leagues": [
   {
@@ -160,6 +160,19 @@
     },
     {
      "pos": 10,
+     "team": "Atalanta",
+     "p": 13,
+     "w": 5,
+     "d": 3,
+     "l": 5,
+     "gf": 23,
+     "ga": 25,
+     "pts": 18,
+     "tid": 499,
+     "form": "DLWDW"
+    },
+    {
+     "pos": 11,
      "team": "Genoa",
      "p": 13,
      "w": 5,
@@ -172,7 +185,7 @@
      "form": "WWLWL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Cagliari",
      "p": 12,
      "w": 5,
@@ -183,19 +196,6 @@
      "pts": 16,
      "tid": 490,
      "form": "LLLWL"
-    },
-    {
-     "pos": 12,
-     "team": "Atalanta",
-     "p": 12,
-     "w": 4,
-     "d": 3,
-     "l": 5,
-     "gf": 21,
-     "ga": 24,
-     "pts": 15,
-     "tid": 499,
-     "form": "DDLWD"
     },
     {
      "pos": 13,
@@ -226,15 +226,15 @@
     {
      "pos": 15,
      "team": "Lecce",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 1,
-     "l": 8,
-     "gf": 12,
-     "ga": 25,
+     "l": 9,
+     "gf": 13,
+     "ga": 27,
      "pts": 10,
      "tid": 867,
-     "form": "LLLDL"
+     "form": "LLDLL"
     },
     {
      "pos": 16,
@@ -302,7 +302,7 @@
      "form": "LLWLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -604,7 +604,7 @@
      "form": "DDLLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "serie-c",
@@ -918,7 +918,7 @@
     },
     {
      "name": "Girone B",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1450,7 +1450,7 @@
      ]
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   }
  ]
 }
