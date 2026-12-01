@@ -49,6 +49,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Galatasaray",
+     "p": 13,
+     "w": 10,
+     "d": 2,
+     "l": 1,
+     "gf": 30,
+     "ga": 17,
+     "pts": 32,
+     "tid": 645,
+     "form": "WWWWD"
+    },
+    {
+     "pos": 2,
      "team": "Trabzonspor",
      "p": 13,
      "w": 10,
@@ -61,20 +74,20 @@
      "form": "WWWWW"
     },
     {
-     "pos": 2,
-     "team": "Galatasaray",
-     "p": 12,
-     "w": 10,
-     "d": 1,
-     "l": 1,
-     "gf": 29,
-     "ga": 16,
-     "pts": 31,
-     "tid": 645,
-     "form": "WWWWW"
+     "pos": 3,
+     "team": "Beşiktaş",
+     "p": 13,
+     "w": 8,
+     "d": 2,
+     "l": 3,
+     "gf": 28,
+     "ga": 15,
+     "pts": 26,
+     "tid": 549,
+     "form": "WDWWD"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Amed SK",
      "p": 13,
      "w": 8,
@@ -85,19 +98,6 @@
      "pts": 26,
      "tid": 3579,
      "form": "WWLLW"
-    },
-    {
-     "pos": 4,
-     "team": "Beşiktaş",
-     "p": 12,
-     "w": 8,
-     "d": 1,
-     "l": 3,
-     "gf": 27,
-     "ga": 14,
-     "pts": 25,
-     "tid": 549,
-     "form": "LWDWW"
     },
     {
      "pos": 5,
@@ -578,7 +578,7 @@
      "form": "LWLDL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "3-lig",

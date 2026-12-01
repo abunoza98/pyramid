@@ -4,7 +4,7 @@
  "adjective": "Brazilian",
  "season": "2026",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Clubs qualify for Série D through their state championships",
  "leagues": [
   {
@@ -30,12 +30,6 @@
      "to": 13,
      "kind": "mid",
      "label": "Copa Sudamericana"
-    },
-    {
-     "from": 16,
-     "to": 16,
-     "kind": "top",
-     "label": "Copa Libertadores"
     },
     {
      "from": 17,
@@ -102,15 +96,15 @@
     {
      "pos": 5,
      "team": "Athletico Paranaense",
-     "p": 36,
+     "p": 37,
      "w": 16,
      "d": 9,
-     "l": 11,
+     "l": 12,
      "gf": 56,
-     "ga": 47,
+     "ga": 50,
      "pts": 57,
      "tid": 134,
-     "form": "DLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 6,
@@ -141,31 +135,44 @@
     {
      "pos": 8,
      "team": "Atlético Mineiro",
-     "p": 36,
+     "p": 37,
      "w": 14,
      "d": 10,
-     "l": 12,
+     "l": 13,
      "gf": 45,
-     "ga": 41,
+     "ga": 43,
      "pts": 52,
      "tid": 1062,
-     "form": "LLLDD"
+     "form": "LLDDL"
     },
     {
      "pos": 9,
      "team": "Red Bull Bragantino",
-     "p": 36,
+     "p": 37,
      "w": 14,
      "d": 8,
-     "l": 14,
+     "l": 15,
      "gf": 46,
-     "ga": 41,
+     "ga": 42,
      "pts": 50,
      "tid": 794,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 10,
+     "team": "Vasco da Gama",
+     "p": 37,
+     "w": 14,
+     "d": 8,
+     "l": 15,
+     "gf": 49,
+     "ga": 52,
+     "pts": 50,
+     "tid": 133,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 11,
      "team": "São Paulo",
      "p": 37,
      "w": 13,
@@ -176,19 +183,6 @@
      "pts": 48,
      "tid": 126,
      "form": "LDLDW"
-    },
-    {
-     "pos": 11,
-     "team": "Vasco da Gama",
-     "p": 36,
-     "w": 13,
-     "d": 8,
-     "l": 15,
-     "gf": 47,
-     "ga": 52,
-     "pts": 47,
-     "tid": 133,
-     "form": "LWWWL"
     },
     {
      "pos": 12,
@@ -218,6 +212,32 @@
     },
     {
      "pos": 14,
+     "team": "Corinthians",
+     "p": 37,
+     "w": 11,
+     "d": 11,
+     "l": 15,
+     "gf": 44,
+     "ga": 44,
+     "pts": 44,
+     "tid": 131,
+     "form": "WDWDW"
+    },
+    {
+     "pos": 15,
+     "team": "Mirassol",
+     "p": 37,
+     "w": 11,
+     "d": 11,
+     "l": 15,
+     "gf": 42,
+     "ga": 49,
+     "pts": 44,
+     "tid": 7848,
+     "form": "LWDLW"
+    },
+    {
+     "pos": 16,
      "team": "Botafogo",
      "p": 37,
      "w": 11,
@@ -230,56 +250,30 @@
      "form": "LWLDL"
     },
     {
-     "pos": 15,
-     "team": "Corinthians",
-     "p": 36,
-     "w": 10,
-     "d": 11,
-     "l": 15,
-     "gf": 41,
-     "ga": 43,
-     "pts": 41,
-     "tid": 131,
-     "form": "LWDWD"
-    },
-    {
-     "pos": 16,
-     "team": "Grêmio",
-     "p": 36,
-     "w": 10,
-     "d": 11,
-     "l": 15,
-     "gf": 40,
-     "ga": 47,
-     "pts": 41,
-     "tid": 130,
-     "form": "WWLDW"
-    },
-    {
      "pos": 17,
-     "team": "Mirassol",
-     "p": 36,
+     "team": "Internacional",
+     "p": 37,
      "w": 10,
      "d": 11,
-     "l": 15,
-     "gf": 39,
+     "l": 16,
+     "gf": 42,
      "ga": 49,
      "pts": 41,
-     "tid": 7848,
-     "form": "DLWDL"
+     "tid": 119,
+     "form": "LWLLW"
     },
     {
      "pos": 18,
-     "team": "Internacional",
-     "p": 36,
-     "w": 9,
+     "team": "Grêmio",
+     "p": 37,
+     "w": 10,
      "d": 11,
      "l": 16,
      "gf": 41,
-     "ga": 49,
-     "pts": 38,
-     "tid": 119,
-     "form": "WLWLL"
+     "ga": 50,
+     "pts": 41,
+     "tid": 130,
+     "form": "WLDWL"
     },
     {
      "pos": 19,
@@ -308,7 +302,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -600,7 +594,7 @@
      "form": "DDLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "serie-c",

@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-11-30T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -173,6 +173,19 @@
     },
     {
      "pos": 11,
+     "team": "Espanyol",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 14,
+     "ga": 14,
+     "pts": 16,
+     "tid": 540,
+     "form": "LWDWD"
+    },
+    {
+     "pos": 12,
      "team": "Osasuna",
      "p": 14,
      "w": 4,
@@ -183,19 +196,6 @@
      "pts": 16,
      "tid": 727,
      "form": "LLDWD"
-    },
-    {
-     "pos": 12,
-     "team": "Espanyol",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 14,
-     "ga": 14,
-     "pts": 15,
-     "tid": 540,
-     "form": "LLWDW"
     },
     {
      "pos": 13,
@@ -251,6 +251,19 @@
     },
     {
      "pos": 17,
+     "team": "Getafe",
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 8,
+     "ga": 21,
+     "pts": 13,
+     "tid": 546,
+     "form": "LWLLD"
+    },
+    {
+     "pos": 18,
      "team": "Levante",
      "p": 14,
      "w": 2,
@@ -261,19 +274,6 @@
      "pts": 12,
      "tid": 539,
      "form": "LLDDL"
-    },
-    {
-     "pos": 18,
-     "team": "Getafe",
-     "p": 13,
-     "w": 3,
-     "d": 3,
-     "l": 7,
-     "gf": 8,
-     "ga": 21,
-     "pts": 12,
-     "tid": 546,
-     "form": "DLWLL"
     },
     {
      "pos": 19,
@@ -302,7 +302,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -481,15 +481,15 @@
     {
      "pos": 12,
      "team": "Oviedo",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 20,
-     "ga": 21,
-     "pts": 21,
+     "gf": 22,
+     "ga": 23,
+     "pts": 22,
      "tid": 718,
-     "form": "DLWLL"
+     "form": "LWLLD"
     },
     {
      "pos": 13,
@@ -558,6 +558,19 @@
     },
     {
      "pos": 18,
+     "team": "Celta Fortuna",
+     "p": 16,
+     "w": 3,
+     "d": 6,
+     "l": 7,
+     "gf": 22,
+     "ga": 29,
+     "pts": 15,
+     "tid": 9571,
+     "form": "DLLDD"
+    },
+    {
+     "pos": 19,
      "team": "Cádiz",
      "p": 16,
      "w": 3,
@@ -568,19 +581,6 @@
      "pts": 14,
      "tid": 724,
      "form": "LLDWL"
-    },
-    {
-     "pos": 19,
-     "team": "Celta Fortuna",
-     "p": 15,
-     "w": 3,
-     "d": 5,
-     "l": 7,
-     "gf": 20,
-     "ga": 27,
-     "pts": 14,
-     "tid": 9571,
-     "form": "LDLLD"
     },
     {
      "pos": 20,
@@ -622,7 +622,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-29T00:00:00.000Z",
+     "updated": "2026-11-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-11-30T00:00:00.000Z"
   }
  ]
 }
