@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-30T00:00:00.000Z",
+ "updated": "2026-12-02T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -578,7 +578,7 @@
      "form": "LWLDL"
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-11-30T00:00:00.000Z",
+     "updated": "2026-12-01T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-11-30T00:00:00.000Z",
+     "updated": "2026-12-01T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "3-lig",
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-11-30T00:00:00.000Z",
+     "updated": "2026-12-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1738,6 +1738,19 @@
       },
       {
        "pos": 12,
+       "team": "Yozgat Bld Bozokspor",
+       "p": 14,
+       "w": 4,
+       "d": 3,
+       "l": 7,
+       "gf": 11,
+       "ga": 27,
+       "pts": 15,
+       "tid": 22448,
+       "form": "LDLWW"
+      },
+      {
+       "pos": 13,
        "team": "Adana Adaletgucu",
        "p": 14,
        "w": 4,
@@ -1748,19 +1761,6 @@
        "pts": 13,
        "tid": 27999,
        "form": "WDLLL"
-      },
-      {
-       "pos": 13,
-       "team": "Yozgat Bld Bozokspor",
-       "p": 14,
-       "w": 3,
-       "d": 4,
-       "l": 7,
-       "gf": 8,
-       "ga": 27,
-       "pts": 13,
-       "tid": 22448,
-       "form": "LDLWD"
       },
       {
        "pos": 14,
@@ -1819,18 +1819,18 @@
        "team": "Yeni Malatyaspor",
        "p": 14,
        "w": 0,
-       "d": 1,
-       "l": 13,
+       "d": 0,
+       "l": 14,
        "gf": 0,
-       "ga": 39,
-       "pts": 1,
+       "ga": 42,
+       "pts": 0,
        "tid": 999,
-       "form": "LLLLD"
+       "form": "LLLLL"
       }
      ]
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-01T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -189,7 +189,7 @@
      "form": "LDLLW"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -241,6 +241,19 @@
     },
     {
      "pos": 2,
+     "team": "Dunfermline",
+     "p": 15,
+     "w": 7,
+     "d": 7,
+     "l": 1,
+     "gf": 16,
+     "ga": 7,
+     "pts": 28,
+     "tid": 1388,
+     "form": "WWWDW"
+    },
+    {
+     "pos": 3,
      "team": "Livingston",
      "p": 16,
      "w": 8,
@@ -253,7 +266,7 @@
      "form": "WWDWW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Stenhousemuir",
      "p": 16,
      "w": 8,
@@ -264,19 +277,6 @@
      "pts": 26,
      "tid": 6784,
      "form": "LLLWL"
-    },
-    {
-     "pos": 4,
-     "team": "Dunfermline",
-     "p": 14,
-     "w": 6,
-     "d": 7,
-     "l": 1,
-     "gf": 15,
-     "ga": 7,
-     "pts": 25,
-     "tid": 1388,
-     "form": "DWWWD"
     },
     {
      "pos": 5,
@@ -320,15 +320,15 @@
     {
      "pos": 8,
      "team": "Arbroath",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 2,
-     "l": 8,
+     "l": 9,
      "gf": 13,
-     "ga": 24,
+     "ga": 25,
      "pts": 17,
      "tid": 4249,
-     "form": "LLLWW"
+     "form": "LLWWL"
     },
     {
      "pos": 9,
@@ -357,7 +357,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-24T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
