@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-30T00:00:00.000Z",
+ "updated": "2026-12-02T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -44,41 +44,41 @@
     {
      "pos": 1,
      "team": "Barcelona",
-     "p": 14,
-     "w": 13,
+     "p": 15,
+     "w": 14,
      "d": 0,
      "l": 1,
-     "gf": 56,
-     "ga": 16,
-     "pts": 39,
+     "gf": 58,
+     "ga": 17,
+     "pts": 42,
      "tid": 529,
-     "form": "LWWWW"
+     "form": "WWWWW"
     },
     {
      "pos": 2,
-     "team": "Atlético Madrid",
-     "p": 14,
-     "w": 11,
-     "d": 1,
-     "l": 2,
-     "gf": 29,
-     "ga": 12,
-     "pts": 34,
-     "tid": 530,
-     "form": "WWLWW"
+     "team": "Real Madrid",
+     "p": 15,
+     "w": 12,
+     "d": 0,
+     "l": 3,
+     "gf": 38,
+     "ga": 13,
+     "pts": 36,
+     "tid": 541,
+     "form": "WWWLW"
     },
     {
      "pos": 3,
-     "team": "Real Madrid",
-     "p": 14,
+     "team": "Atlético Madrid",
+     "p": 15,
      "w": 11,
-     "d": 0,
+     "d": 1,
      "l": 3,
-     "gf": 34,
-     "ga": 13,
-     "pts": 33,
-     "tid": 541,
-     "form": "WWWWL"
+     "gf": 30,
+     "ga": 14,
+     "pts": 34,
+     "tid": 530,
+     "form": "WLWWL"
     },
     {
      "pos": 4,
@@ -109,15 +109,15 @@
     {
      "pos": 6,
      "team": "Real Sociedad",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 1,
-     "l": 6,
+     "l": 7,
      "gf": 25,
-     "ga": 27,
+     "ga": 31,
      "pts": 22,
      "tid": 548,
-     "form": "WLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 7,
@@ -302,7 +302,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -622,7 +622,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-11-30T00:00:00.000Z",
+     "updated": "2026-12-01T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-30T00:00:00.000Z",
+     "updated": "2026-12-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   }
  ]
 }

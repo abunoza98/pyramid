@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-02T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -45,7 +45,9 @@
     }
    ],
    "relegationNote": "17th–18th drop to the Challenger Pro League",
-   "notes": [],
+   "notes": [
+    "Anderlecht: 1 point deducted."
+   ],
    "history": [
     {
      "until": 2021,
@@ -115,7 +117,8 @@
      "l": 3,
      "gf": 16,
      "ga": 12,
-     "pts": 26,
+     "pts": 25,
+     "ded": 1,
      "tid": 554,
      "form": "LWDWW"
     },
@@ -289,7 +292,7 @@
      "form": "DLLLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -525,7 +528,7 @@
      "form": "LLLWL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   }
  ]
 }

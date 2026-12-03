@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-02T00:00:00.000Z",
+ "updated": "2026-12-03T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-01T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-12-01T00:00:00.000Z",
+     "updated": "2026-12-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-12-01T00:00:00.000Z",
+     "updated": "2026-12-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-12-01T00:00:00.000Z"
+   "updated": "2026-12-02T00:00:00.000Z"
   },
   {
    "id": "3-lig",
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-02T00:00:00.000Z",
+     "updated": "2026-12-03T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1660,6 +1660,19 @@
       },
       {
        "pos": 6,
+       "team": "Yeni Mersin Idmanyurdu",
+       "p": 14,
+       "w": 9,
+       "d": 1,
+       "l": 4,
+       "gf": 23,
+       "ga": 14,
+       "pts": 28,
+       "tid": 6546,
+       "form": "WWWDW"
+      },
+      {
+       "pos": 7,
        "team": "Kırıkkale Büyük Anadolu",
        "p": 14,
        "w": 8,
@@ -1672,7 +1685,7 @@
        "form": "WWWDW"
       },
       {
-       "pos": 7,
+       "pos": 8,
        "team": "Karaköprü Belediyespor",
        "p": 14,
        "w": 8,
@@ -1683,19 +1696,6 @@
        "pts": 26,
        "tid": 7408,
        "form": "LDWLL"
-      },
-      {
-       "pos": 8,
-       "team": "Yeni Mersin Idmanyurdu",
-       "p": 13,
-       "w": 8,
-       "d": 1,
-       "l": 4,
-       "gf": 19,
-       "ga": 12,
-       "pts": 25,
-       "tid": 6546,
-       "form": "WWWWD"
       },
       {
        "pos": 9,
@@ -1804,12 +1804,12 @@
       {
        "pos": 17,
        "team": "Karaman FK",
-       "p": 13,
+       "p": 14,
        "w": 2,
        "d": 0,
-       "l": 11,
-       "gf": 10,
-       "ga": 39,
+       "l": 12,
+       "gf": 12,
+       "ga": 43,
        "pts": 6,
        "tid": 6526,
        "form": "LLLLL"
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-03T00:00:00.000Z"
   }
  ]
 }
