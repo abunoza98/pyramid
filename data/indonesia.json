@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -36,15 +36,15 @@
     {
      "pos": 1,
      "team": "Persija",
-     "p": 11,
+     "p": 12,
      "w": 8,
-     "d": 1,
+     "d": 2,
      "l": 2,
      "gf": 25,
      "ga": 10,
-     "pts": 25,
+     "pts": 26,
      "tid": 10134,
-     "form": "WLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 2,
@@ -62,41 +62,41 @@
     {
      "pos": 3,
      "team": "Dewa United",
-     "p": 11,
+     "p": 12,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 2,
-     "gf": 19,
-     "ga": 13,
-     "pts": 23,
+     "gf": 20,
+     "ga": 14,
+     "pts": 24,
      "tid": 17902,
-     "form": "LWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 4,
      "team": "Bali United",
-     "p": 11,
+     "p": 12,
      "w": 7,
-     "d": 1,
+     "d": 2,
      "l": 3,
-     "gf": 31,
-     "ga": 11,
-     "pts": 22,
+     "gf": 32,
+     "ga": 12,
+     "pts": 23,
      "tid": 2448,
-     "form": "DWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 5,
      "team": "Madura United",
-     "p": 11,
+     "p": 12,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 3,
-     "gf": 18,
-     "ga": 13,
-     "pts": 20,
+     "gf": 19,
+     "ga": 14,
+     "pts": 21,
      "tid": 2444,
-     "form": "LWWLD"
+     "form": "WWLDD"
     },
     {
      "pos": 6,
@@ -113,6 +113,19 @@
     },
     {
      "pos": 7,
+     "team": "Bhayangkara FC",
+     "p": 12,
+     "w": 3,
+     "d": 7,
+     "l": 2,
+     "gf": 13,
+     "ga": 15,
+     "pts": 16,
+     "tid": 2443,
+     "form": "LDWLD"
+    },
+    {
+     "pos": 8,
      "team": "Java United",
      "p": 11,
      "w": 4,
@@ -126,7 +139,7 @@
      "form": "DWWDD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Arema FC",
      "p": 11,
      "w": 4,
@@ -139,46 +152,7 @@
      "form": "WLLWW"
     },
     {
-     "pos": 9,
-     "team": "Bhayangkara FC",
-     "p": 11,
-     "w": 3,
-     "d": 6,
-     "l": 2,
-     "gf": 13,
-     "ga": 15,
-     "pts": 15,
-     "tid": 2443,
-     "form": "DLDWL"
-    },
-    {
      "pos": 10,
-     "team": "Persebaya Surabaya",
-     "p": 11,
-     "w": 3,
-     "d": 5,
-     "l": 3,
-     "gf": 11,
-     "ga": 10,
-     "pts": 14,
-     "tid": 2446,
-     "form": "WDLDL"
-    },
-    {
-     "pos": 11,
-     "team": "Garudayaksa",
-     "p": 11,
-     "w": 4,
-     "d": 2,
-     "l": 5,
-     "gf": 14,
-     "ga": 21,
-     "pts": 14,
-     "tid": 26645,
-     "form": "LWWWL"
-    },
-    {
-     "pos": 12,
      "team": "Borneo FC",
      "p": 11,
      "w": 4,
@@ -191,44 +165,70 @@
      "form": "LDDLW"
     },
     {
-     "pos": 13,
+     "pos": 11,
      "team": "Persik Kediri",
-     "p": 11,
-     "w": 3,
+     "p": 12,
+     "w": 4,
      "d": 2,
      "l": 6,
-     "gf": 13,
-     "ga": 19,
-     "pts": 11,
+     "gf": 17,
+     "ga": 21,
+     "pts": 14,
      "tid": 4241,
-     "form": "LLLDL"
+     "form": "LLDLW"
+    },
+    {
+     "pos": 12,
+     "team": "Persebaya Surabaya",
+     "p": 11,
+     "w": 3,
+     "d": 5,
+     "l": 3,
+     "gf": 11,
+     "ga": 10,
+     "pts": 14,
+     "tid": 2446,
+     "form": "WDLDL"
+    },
+    {
+     "pos": 13,
+     "team": "Garudayaksa",
+     "p": 11,
+     "w": 4,
+     "d": 2,
+     "l": 5,
+     "gf": 14,
+     "ga": 21,
+     "pts": 14,
+     "tid": 26645,
+     "form": "LWWWL"
     },
     {
      "pos": 14,
      "team": "PSM Makassar",
-     "p": 11,
+     "p": 12,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 4,
-     "gf": 11,
-     "ga": 18,
-     "pts": 11,
+     "gf": 12,
+     "ga": 19,
+     "pts": 12,
      "tid": 2441,
-     "form": "DLDDL"
+     "form": "LDDLD"
     },
     {
      "pos": 15,
      "team": "Isenmulang Kalteng",
-     "p": 11,
+     "p": 12,
      "w": 3,
      "d": 3,
-     "l": 5,
-     "gf": 8,
-     "ga": 18,
+     "l": 6,
+     "gf": 10,
+     "ga": 22,
      "pts": 10,
      "ded": 2,
      "tid": 24993,
-     "form": "DLWDW"
+     "form": "LWDWL"
     },
     {
      "pos": 16,
@@ -270,7 +270,7 @@
      "form": "DDLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }

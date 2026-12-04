@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-03T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -256,6 +256,19 @@
     },
     {
      "pos": 4,
+     "team": "Cibalia",
+     "p": 15,
+     "w": 6,
+     "d": 5,
+     "l": 4,
+     "gf": 16,
+     "ga": 15,
+     "pts": 23,
+     "tid": 1021,
+     "form": "WLLDW"
+    },
+    {
+     "pos": 5,
      "team": "Vukovar",
      "p": 14,
      "w": 6,
@@ -266,19 +279,6 @@
      "pts": 20,
      "tid": 5730,
      "form": "LLWWW"
-    },
-    {
-     "pos": 5,
-     "team": "Cibalia",
-     "p": 14,
-     "w": 5,
-     "d": 5,
-     "l": 4,
-     "gf": 14,
-     "ga": 14,
-     "pts": 20,
-     "tid": 1021,
-     "form": "WWLLD"
     },
     {
      "pos": 6,
@@ -387,15 +387,15 @@
     {
      "pos": 14,
      "team": "Hrvace",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 2,
-     "l": 7,
-     "gf": 14,
-     "ga": 16,
+     "l": 8,
+     "gf": 15,
+     "ga": 18,
      "pts": 17,
      "tid": 6241,
-     "form": "DWLWW"
+     "form": "WLWWL"
     },
     {
      "pos": 15,
@@ -424,7 +424,7 @@
      "form": "LLDDW"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "druga-nl",
@@ -452,15 +452,15 @@
     {
      "pos": 1,
      "team": "Uskok Klis",
-     "p": 13,
-     "w": 10,
+     "p": 14,
+     "w": 11,
      "d": 1,
      "l": 2,
-     "gf": 30,
-     "ga": 8,
-     "pts": 31,
+     "gf": 33,
+     "ga": 9,
+     "pts": 34,
      "tid": 8589,
-     "form": "WWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -478,15 +478,15 @@
     {
      "pos": 3,
      "team": "Križevci",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 3,
-     "l": 4,
-     "gf": 22,
-     "ga": 16,
+     "l": 5,
+     "gf": 23,
+     "ga": 19,
      "pts": 24,
      "tid": 5711,
-     "form": "DWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 4,
@@ -658,7 +658,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }
