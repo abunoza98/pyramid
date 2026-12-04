@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -560,7 +560,7 @@
      "form": "LLLWL"
     }
    ],
-   "updated": "2026-11-26T00:00:00.000Z"
+   "updated": "2026-12-03T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -654,19 +654,32 @@
     },
     {
      "pos": 5,
-     "team": "Caen",
-     "p": 13,
-     "w": 7,
-     "d": 1,
-     "l": 5,
-     "gf": 23,
-     "ga": 17,
+     "team": "Cannes",
+     "p": 14,
+     "w": 5,
+     "d": 7,
+     "l": 2,
+     "gf": 17,
+     "ga": 8,
      "pts": 22,
-     "tid": 88,
-     "form": "LWDWL"
+     "tid": 9932,
+     "form": "LWLDW"
     },
     {
      "pos": 6,
+     "team": "Caen",
+     "p": 14,
+     "w": 7,
+     "d": 1,
+     "l": 6,
+     "gf": 23,
+     "ga": 20,
+     "pts": 22,
+     "tid": 88,
+     "form": "WDWLL"
+    },
+    {
+     "pos": 7,
      "team": "Concarneau",
      "p": 13,
      "w": 5,
@@ -677,19 +690,6 @@
      "pts": 20,
      "tid": 1300,
      "form": "WDLWL"
-    },
-    {
-     "pos": 7,
-     "team": "Cannes",
-     "p": 13,
-     "w": 4,
-     "d": 7,
-     "l": 2,
-     "gf": 14,
-     "ga": 8,
-     "pts": 19,
-     "tid": 9932,
-     "form": "WLWLD"
     },
     {
      "pos": 8,
@@ -835,7 +835,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-11-26T00:00:00.000Z"
+   "updated": "2026-12-03T00:00:00.000Z"
   }
  ]
 }
