@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-03T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -437,6 +437,32 @@
     },
     {
      "pos": 9,
+     "team": "West Ham United",
+     "p": 19,
+     "w": 7,
+     "d": 7,
+     "l": 5,
+     "gf": 40,
+     "ga": 26,
+     "pts": 28,
+     "tid": 48,
+     "form": "LDLWD"
+    },
+    {
+     "pos": 10,
+     "team": "Sheffield United",
+     "p": 19,
+     "w": 7,
+     "d": 7,
+     "l": 5,
+     "gf": 28,
+     "ga": 22,
+     "pts": 28,
+     "tid": 62,
+     "form": "LWDDD"
+    },
+    {
+     "pos": 11,
      "team": "Blackburn Rovers",
      "p": 18,
      "w": 8,
@@ -447,32 +473,6 @@
      "pts": 28,
      "tid": 67,
      "form": "LWDWW"
-    },
-    {
-     "pos": 10,
-     "team": "West Ham United",
-     "p": 18,
-     "w": 7,
-     "d": 6,
-     "l": 5,
-     "gf": 39,
-     "ga": 25,
-     "pts": 27,
-     "tid": 48,
-     "form": "DLDLW"
-    },
-    {
-     "pos": 11,
-     "team": "Sheffield United",
-     "p": 18,
-     "w": 7,
-     "d": 6,
-     "l": 5,
-     "gf": 27,
-     "ga": 21,
-     "pts": 27,
-     "tid": 62,
-     "form": "WLWDD"
     },
     {
      "pos": 12,
@@ -644,7 +644,7 @@
      "form": "LWLLD"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -1569,19 +1569,32 @@
     },
     {
      "pos": 16,
-     "team": "Woking",
-     "p": 19,
+     "team": "Wealdstone",
+     "p": 21,
      "w": 7,
-     "d": 3,
-     "l": 9,
-     "gf": 30,
-     "ga": 34,
-     "pts": 24,
-     "tid": 1836,
-     "form": "LWLWL"
+     "d": 4,
+     "l": 10,
+     "gf": 31,
+     "ga": 38,
+     "pts": 25,
+     "tid": 8663,
+     "form": "DWLLW"
     },
     {
      "pos": 17,
+     "team": "Woking",
+     "p": 20,
+     "w": 7,
+     "d": 3,
+     "l": 10,
+     "gf": 31,
+     "ga": 36,
+     "pts": 24,
+     "tid": 1836,
+     "form": "WLWLL"
+    },
+    {
+     "pos": 18,
      "team": "Forest Green Rovers",
      "p": 17,
      "w": 6,
@@ -1594,7 +1607,7 @@
      "form": "WDLLW"
     },
     {
-     "pos": 18,
+     "pos": 19,
      "team": "Hartlepool United",
      "p": 20,
      "w": 7,
@@ -1605,19 +1618,6 @@
      "pts": 22,
      "tid": 1366,
      "form": "LDWWL"
-    },
-    {
-     "pos": 19,
-     "team": "Wealdstone",
-     "p": 20,
-     "w": 6,
-     "d": 4,
-     "l": 10,
-     "gf": 29,
-     "ga": 37,
-     "pts": 22,
-     "tid": 8663,
-     "form": "WDWLL"
     },
     {
      "pos": 20,
@@ -1685,7 +1685,7 @@
      "form": "LLLWL"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",

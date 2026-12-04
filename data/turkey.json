@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-03T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -50,15 +50,15 @@
     {
      "pos": 1,
      "team": "Galatasaray",
-     "p": 13,
-     "w": 10,
+     "p": 14,
+     "w": 11,
      "d": 2,
      "l": 1,
-     "gf": 30,
-     "ga": 17,
-     "pts": 32,
+     "gf": 33,
+     "ga": 19,
+     "pts": 35,
      "tid": 645,
-     "form": "WWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -154,15 +154,15 @@
     {
      "pos": 9,
      "team": "Rizespor",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 2,
-     "l": 5,
-     "gf": 18,
-     "ga": 18,
+     "l": 6,
+     "gf": 20,
+     "ga": 21,
      "pts": 20,
      "tid": 1007,
-     "form": "LDWWW"
+     "form": "DWWWL"
     },
     {
      "pos": 10,
@@ -282,7 +282,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "1-lig",

@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-02T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -412,42 +412,42 @@
     },
     {
      "pos": 7,
-     "team": "Gent II",
-     "p": 11,
-     "w": 4,
-     "d": 3,
-     "l": 4,
-     "gf": 14,
-     "ga": 21,
-     "pts": 15,
-     "tid": 19685,
-     "form": "LWDWL"
+     "team": "Excelsior Virton",
+     "p": 12,
+     "w": 5,
+     "d": 2,
+     "l": 5,
+     "gf": 20,
+     "ga": 18,
+     "pts": 17,
+     "tid": 4715,
+     "form": "WLDLW"
     },
     {
      "pos": 8,
-     "team": "Excelsior Virton",
-     "p": 11,
+     "team": "Gent II",
+     "p": 12,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 17,
-     "ga": 16,
-     "pts": 14,
-     "tid": 4715,
-     "form": "LWLDL"
+     "gf": 16,
+     "ga": 24,
+     "pts": 15,
+     "tid": 19685,
+     "form": "WDWLL"
     },
     {
      "pos": 9,
      "team": "Lokeren-Temse",
-     "p": 11,
+     "p": 12,
      "w": 4,
      "d": 2,
-     "l": 5,
-     "gf": 20,
-     "ga": 21,
+     "l": 6,
+     "gf": 21,
+     "ga": 23,
      "pts": 14,
      "tid": 14128,
-     "form": "WLDLL"
+     "form": "LDLLL"
     },
     {
      "pos": 10,
@@ -477,6 +477,19 @@
     },
     {
      "pos": 12,
+     "team": "Liège",
+     "p": 12,
+     "w": 3,
+     "d": 2,
+     "l": 7,
+     "gf": 18,
+     "ga": 28,
+     "pts": 11,
+     "tid": 6220,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 13,
      "team": "Anderlecht II",
      "p": 11,
      "w": 3,
@@ -489,7 +502,7 @@
      "form": "LWWLW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Genk II",
      "p": 12,
      "w": 2,
@@ -502,7 +515,7 @@
      "form": "DDDLL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Seraing United",
      "p": 11,
      "w": 2,
@@ -513,22 +526,9 @@
      "pts": 9,
      "tid": 10244,
      "form": "LWWLD"
-    },
-    {
-     "pos": 15,
-     "team": "Liège",
-     "p": 11,
-     "w": 2,
-     "d": 2,
-     "l": 7,
-     "gf": 16,
-     "ga": 27,
-     "pts": 8,
-     "tid": 6220,
-     "form": "LLLWL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }

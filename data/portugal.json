@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-02T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -82,15 +82,15 @@
     {
      "pos": 3,
      "team": "Sporting CP",
-     "p": 12,
-     "w": 7,
+     "p": 13,
+     "w": 8,
      "d": 3,
      "l": 2,
-     "gf": 24,
-     "ga": 13,
-     "pts": 24,
+     "gf": 27,
+     "ga": 15,
+     "pts": 27,
      "tid": 228,
-     "form": "WLWWL"
+     "form": "LWWLW"
     },
     {
      "pos": 4,
@@ -251,15 +251,15 @@
     {
      "pos": 16,
      "team": "Marítimo",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 2,
-     "l": 7,
-     "gf": 10,
-     "ga": 23,
+     "l": 8,
+     "gf": 12,
+     "ga": 26,
      "pts": 8,
      "tid": 214,
-     "form": "DLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 17,
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -460,15 +460,15 @@
     {
      "pos": 11,
      "team": "Leixões",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 3,
-     "l": 5,
+     "l": 6,
      "gf": 18,
-     "ga": 20,
+     "ga": 21,
      "pts": 15,
      "tid": 244,
-     "form": "LLDWD"
+     "form": "LDWDL"
     },
     {
      "pos": 12,
@@ -551,18 +551,18 @@
     {
      "pos": 18,
      "team": "Feirense",
-     "p": 12,
-     "w": 1,
+     "p": 13,
+     "w": 2,
      "d": 3,
      "l": 8,
-     "gf": 6,
+     "gf": 7,
      "ga": 15,
-     "pts": 6,
+     "pts": 9,
      "tid": 213,
-     "form": "DLWDL"
+     "form": "LWDLW"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }

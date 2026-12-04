@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-02T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -189,7 +189,7 @@
      "form": "DLLWL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-03T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -241,6 +241,19 @@
     },
     {
      "pos": 2,
+     "team": "Livingston",
+     "p": 17,
+     "w": 9,
+     "d": 3,
+     "l": 5,
+     "gf": 28,
+     "ga": 14,
+     "pts": 30,
+     "tid": 255,
+     "form": "WDWWW"
+    },
+    {
+     "pos": 3,
      "team": "Dunfermline",
      "p": 15,
      "w": 7,
@@ -251,19 +264,6 @@
      "pts": 28,
      "tid": 1388,
      "form": "WWWDW"
-    },
-    {
-     "pos": 3,
-     "team": "Livingston",
-     "p": 16,
-     "w": 8,
-     "d": 3,
-     "l": 5,
-     "gf": 25,
-     "ga": 13,
-     "pts": 27,
-     "tid": 255,
-     "form": "WWDWW"
     },
     {
      "pos": 4,
@@ -281,15 +281,15 @@
     {
      "pos": 5,
      "team": "Raith Rovers",
-     "p": 16,
+     "p": 17,
      "w": 7,
      "d": 4,
-     "l": 5,
-     "gf": 21,
-     "ga": 14,
+     "l": 6,
+     "gf": 22,
+     "ga": 17,
      "pts": 25,
      "tid": 1385,
-     "form": "LWDLL"
+     "form": "WDLLL"
     },
     {
      "pos": 6,
@@ -357,7 +357,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-01T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -561,15 +561,15 @@
     {
      "pos": 1,
      "team": "Stranraer",
-     "p": 15,
-     "w": 10,
+     "p": 16,
+     "w": 11,
      "d": 3,
      "l": 2,
-     "gf": 32,
+     "gf": 34,
      "ga": 9,
-     "pts": 33,
+     "pts": 36,
      "tid": 6785,
-     "form": "WDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 2,
@@ -652,15 +652,15 @@
     {
      "pos": 8,
      "team": "Dumbarton",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
+     "l": 9,
      "gf": 15,
-     "ga": 25,
+     "ga": 27,
      "pts": 16,
      "tid": 1382,
-     "form": "LDLWL"
+     "form": "DLWLL"
     },
     {
      "pos": 9,
@@ -690,7 +690,7 @@
      "form": "LLLWD"
     }
    ],
-   "updated": "2026-11-24T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }

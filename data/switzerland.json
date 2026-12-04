@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -190,7 +190,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-01T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -275,6 +275,19 @@
     },
     {
      "pos": 5,
+     "team": "SC Kriens",
+     "p": 16,
+     "w": 5,
+     "d": 5,
+     "l": 6,
+     "gf": 26,
+     "ga": 27,
+     "pts": 20,
+     "tid": 2186,
+     "form": "DWLLD"
+    },
+    {
+     "pos": 6,
      "team": "FC Wil",
      "p": 15,
      "w": 5,
@@ -285,19 +298,6 @@
      "pts": 20,
      "tid": 2179,
      "form": "DLWWW"
-    },
-    {
-     "pos": 6,
-     "team": "SC Kriens",
-     "p": 15,
-     "w": 5,
-     "d": 4,
-     "l": 6,
-     "gf": 23,
-     "ga": 24,
-     "pts": 19,
-     "tid": 2186,
-     "form": "LDWLL"
     },
     {
      "pos": 7,
@@ -341,18 +341,18 @@
     {
      "pos": 10,
      "team": "Stade Nyonnais",
-     "p": 15,
+     "p": 16,
      "w": 2,
-     "d": 2,
+     "d": 3,
      "l": 11,
-     "gf": 13,
-     "ga": 36,
-     "pts": 8,
+     "gf": 16,
+     "ga": 39,
+     "pts": 9,
      "tid": 6646,
-     "form": "LWLLL"
+     "form": "WLLLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "promotion-league",

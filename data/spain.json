@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-02T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -121,6 +121,19 @@
     },
     {
      "pos": 7,
+     "team": "Alavés",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 22,
+     "ga": 21,
+     "pts": 20,
+     "tid": 542,
+     "form": "LDWWD"
+    },
+    {
+     "pos": 8,
      "team": "Racing Santander",
      "p": 14,
      "w": 6,
@@ -133,7 +146,7 @@
      "form": "WLWWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Athletic Bilbao",
      "p": 13,
      "w": 5,
@@ -144,19 +157,6 @@
      "pts": 19,
      "tid": 531,
      "form": "WWDLW"
-    },
-    {
-     "pos": 9,
-     "team": "Alavés",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 20,
-     "ga": 19,
-     "pts": 19,
-     "tid": 542,
-     "form": "DLDWW"
     },
     {
      "pos": 10,
@@ -174,15 +174,15 @@
     {
      "pos": 11,
      "team": "Espanyol",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 6,
-     "gf": 14,
-     "ga": 14,
-     "pts": 16,
+     "gf": 16,
+     "ga": 16,
+     "pts": 17,
      "tid": 540,
-     "form": "LWDWD"
+     "form": "WDWDD"
     },
     {
      "pos": 12,
@@ -302,7 +302,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-02T00:00:00.000Z",
+     "updated": "2026-12-04T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -940,28 +940,28 @@
       {
        "pos": 2,
        "team": "Villarreal B",
-       "p": 14,
+       "p": 15,
        "w": 7,
-       "d": 6,
+       "d": 7,
        "l": 1,
        "gf": 32,
        "ga": 18,
-       "pts": 27,
+       "pts": 28,
        "tid": 9595,
-       "form": "DDDDW"
+       "form": "DDDWD"
       },
       {
        "pos": 3,
        "team": "Alcorcón",
-       "p": 14,
+       "p": 15,
        "w": 6,
-       "d": 7,
+       "d": 8,
        "l": 1,
        "gf": 26,
        "ga": 15,
-       "pts": 25,
+       "pts": 26,
        "tid": 711,
-       "form": "DWWWD"
+       "form": "WWWDD"
       },
       {
        "pos": 4,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }

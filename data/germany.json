@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-29T00:00:00.000Z",
+ "updated": "2026-12-04T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -49,6 +49,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Bayern Munich",
+     "p": 12,
+     "w": 7,
+     "d": 5,
+     "l": 0,
+     "gf": 31,
+     "ga": 10,
+     "pts": 26,
+     "tid": 157,
+     "form": "DWDDW"
+    },
+    {
+     "pos": 2,
      "team": "Borussia Dortmund",
      "p": 11,
      "w": 7,
@@ -59,19 +72,6 @@
      "pts": 24,
      "tid": 165,
      "form": "WDWWL"
-    },
-    {
-     "pos": 2,
-     "team": "Bayern Munich",
-     "p": 11,
-     "w": 6,
-     "d": 5,
-     "l": 0,
-     "gf": 30,
-     "ga": 10,
-     "pts": 23,
-     "tid": 157,
-     "form": "WDWDD"
     },
     {
      "pos": 3,
@@ -180,15 +180,15 @@
     {
      "pos": 11,
      "team": "SC Paderborn",
-     "p": 11,
+     "p": 12,
      "w": 3,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 16,
-     "ga": 16,
+     "ga": 17,
      "pts": 13,
      "tid": 185,
-     "form": "WDDLW"
+     "form": "DDLWL"
     },
     {
      "pos": 12,
@@ -282,7 +282,7 @@
      "form": "WDLLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -386,6 +386,19 @@
     },
     {
      "pos": 6,
+     "team": "Arminia Bielefeld",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 18,
+     "pts": 19,
+     "tid": 188,
+     "form": "WWLDD"
+    },
+    {
+     "pos": 7,
      "team": "1. FC Heidenheim",
      "p": 13,
      "w": 5,
@@ -396,19 +409,6 @@
      "pts": 19,
      "tid": 180,
      "form": "DLDLW"
-    },
-    {
-     "pos": 7,
-     "team": "Arminia Bielefeld",
-     "p": 13,
-     "w": 5,
-     "d": 3,
-     "l": 5,
-     "gf": 19,
-     "ga": 18,
-     "pts": 18,
-     "tid": 188,
-     "form": "LWWLD"
     },
     {
      "pos": 8,
@@ -438,6 +438,19 @@
     },
     {
      "pos": 10,
+     "team": "Dynamo Dresden",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 19,
+     "ga": 23,
+     "pts": 16,
+     "tid": 183,
+     "form": "LWDWD"
+    },
+    {
+     "pos": 11,
      "team": "Eintracht Braunschweig",
      "p": 13,
      "w": 4,
@@ -450,7 +463,7 @@
      "form": "WLDWD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "FC St. Pauli",
      "p": 13,
      "w": 3,
@@ -463,20 +476,20 @@
      "form": "DLLWL"
     },
     {
-     "pos": 12,
-     "team": "Dynamo Dresden",
-     "p": 13,
-     "w": 4,
-     "d": 3,
+     "pos": 13,
+     "team": "Energie Cottbus",
+     "p": 14,
+     "w": 3,
+     "d": 5,
      "l": 6,
-     "gf": 19,
-     "ga": 23,
-     "pts": 15,
-     "tid": 183,
-     "form": "LLWDW"
+     "gf": 21,
+     "ga": 27,
+     "pts": 14,
+     "tid": 1320,
+     "form": "LDLLW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Greuther Fürth",
      "p": 13,
      "w": 3,
@@ -489,20 +502,20 @@
      "form": "LWLLD"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "VfL Osnabrück",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 3,
-     "l": 7,
-     "gf": 14,
-     "ga": 19,
+     "l": 8,
+     "gf": 15,
+     "ga": 21,
      "pts": 12,
      "tid": 1324,
-     "form": "WLLDL"
+     "form": "LLDLL"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Darmstadt 98",
      "p": 13,
      "w": 3,
@@ -515,7 +528,7 @@
      "form": "DDLWL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Karlsruher SC",
      "p": 13,
      "w": 3,
@@ -528,7 +541,7 @@
      "form": "LWLDL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Holstein Kiel",
      "p": 13,
      "w": 2,
@@ -539,22 +552,9 @@
      "pts": 11,
      "tid": 191,
      "form": "WLLLW"
-    },
-    {
-     "pos": 18,
-     "team": "Energie Cottbus",
-     "p": 13,
-     "w": 2,
-     "d": 5,
-     "l": 6,
-     "gf": 19,
-     "ga": 26,
-     "pts": 11,
-     "tid": 1320,
-     "form": "DLDLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -589,6 +589,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "MSV Duisburg",
+     "p": 16,
+     "w": 12,
+     "d": 2,
+     "l": 2,
+     "gf": 40,
+     "ga": 20,
+     "pts": 38,
+     "tid": 187,
+     "form": "DWWWW"
+    },
+    {
+     "pos": 2,
      "team": "Viktoria Köln",
      "p": 15,
      "w": 11,
@@ -599,19 +612,6 @@
      "pts": 35,
      "tid": 1620,
      "form": "WWWWW"
-    },
-    {
-     "pos": 2,
-     "team": "MSV Duisburg",
-     "p": 15,
-     "w": 11,
-     "d": 2,
-     "l": 2,
-     "gf": 37,
-     "ga": 19,
-     "pts": 35,
-     "tid": 187,
-     "form": "LDWWW"
     },
     {
      "pos": 3,
@@ -720,15 +720,15 @@
     {
      "pos": 11,
      "team": "Waldhof Mannheim",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 2,
-     "l": 7,
-     "gf": 24,
-     "ga": 24,
+     "l": 8,
+     "gf": 25,
+     "ga": 27,
      "pts": 20,
      "tid": 4268,
-     "form": "WLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 12,
@@ -848,7 +848,7 @@
      "form": "WDLLL"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   }
  ]
 }
