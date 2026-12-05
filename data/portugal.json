@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -355,6 +355,19 @@
     },
     {
      "pos": 3,
+     "team": "Penafiel",
+     "p": 13,
+     "w": 7,
+     "d": 3,
+     "l": 3,
+     "gf": 24,
+     "ga": 13,
+     "pts": 24,
+     "tid": 235,
+     "form": "WWLDD"
+    },
+    {
+     "pos": 4,
      "team": "Benfica B",
      "p": 12,
      "w": 7,
@@ -367,43 +380,30 @@
      "form": "DWWDW"
     },
     {
-     "pos": 4,
-     "team": "Penafiel",
-     "p": 12,
-     "w": 7,
-     "d": 2,
-     "l": 3,
-     "gf": 23,
-     "ga": 12,
-     "pts": 23,
-     "tid": 235,
-     "form": "WWWLD"
-    },
-    {
      "pos": 5,
-     "team": "Tondela",
-     "p": 12,
+     "team": "Académica",
+     "p": 13,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 16,
-     "ga": 12,
-     "pts": 20,
-     "tid": 218,
-     "form": "LWDWD"
+     "gf": 19,
+     "ga": 15,
+     "pts": 21,
+     "tid": 239,
+     "form": "LDDDW"
     },
     {
      "pos": 6,
-     "team": "Académica",
-     "p": 12,
-     "w": 5,
+     "team": "Tondela",
+     "p": 13,
+     "w": 6,
      "d": 3,
      "l": 4,
-     "gf": 16,
+     "gf": 17,
      "ga": 13,
-     "pts": 18,
-     "tid": 239,
-     "form": "WLDDD"
+     "pts": 21,
+     "tid": 218,
+     "form": "WDWDD"
     },
     {
      "pos": 7,
@@ -525,15 +525,15 @@
     {
      "pos": 16,
      "team": "FC Porto B",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 3,
-     "l": 6,
-     "gf": 11,
-     "ga": 21,
+     "l": 7,
+     "gf": 13,
+     "ga": 24,
      "pts": 9,
      "tid": 243,
-     "form": "WDLLD"
+     "form": "DLLDL"
     },
     {
      "pos": 17,
@@ -562,7 +562,7 @@
      "form": "LWDLW"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

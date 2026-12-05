@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -135,15 +135,15 @@
     {
      "pos": 8,
      "team": "Racing Santander",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 2,
-     "l": 6,
-     "gf": 23,
-     "ga": 33,
+     "l": 7,
+     "gf": 24,
+     "ga": 35,
      "pts": 20,
      "tid": 4665,
-     "form": "WLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 9,
@@ -173,6 +173,19 @@
     },
     {
      "pos": 11,
+     "team": "Deportivo La Coruña",
+     "p": 15,
+     "w": 4,
+     "d": 6,
+     "l": 5,
+     "gf": 19,
+     "ga": 23,
+     "pts": 18,
+     "tid": 544,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 12,
      "team": "Espanyol",
      "p": 15,
      "w": 4,
@@ -185,7 +198,7 @@
      "form": "WDWDD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Osasuna",
      "p": 14,
      "w": 4,
@@ -196,19 +209,6 @@
      "pts": 16,
      "tid": 727,
      "form": "LLDWD"
-    },
-    {
-     "pos": 13,
-     "team": "Deportivo La Coruña",
-     "p": 14,
-     "w": 3,
-     "d": 6,
-     "l": 5,
-     "gf": 17,
-     "ga": 22,
-     "pts": 15,
-     "tid": 544,
-     "form": "LWDLL"
     },
     {
      "pos": 14,
@@ -302,7 +302,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -533,15 +533,15 @@
     {
      "pos": 16,
      "team": "Leganés",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 4,
-     "l": 7,
+     "l": 8,
      "gf": 17,
-     "ga": 25,
+     "ga": 27,
      "pts": 19,
      "tid": 537,
-     "form": "LLWWD"
+     "form": "LWWDL"
     },
     {
      "pos": 17,
@@ -558,6 +558,19 @@
     },
     {
      "pos": 18,
+     "team": "Real Sociedad B",
+     "p": 17,
+     "w": 4,
+     "d": 4,
+     "l": 9,
+     "gf": 20,
+     "ga": 30,
+     "pts": 16,
+     "tid": 9585,
+     "form": "DDLLW"
+    },
+    {
+     "pos": 19,
      "team": "Celta Fortuna",
      "p": 16,
      "w": 3,
@@ -570,7 +583,7 @@
      "form": "DLLDD"
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Cádiz",
      "p": 16,
      "w": 3,
@@ -581,19 +594,6 @@
      "pts": 14,
      "tid": 724,
      "form": "LLDWL"
-    },
-    {
-     "pos": 20,
-     "team": "Real Sociedad B",
-     "p": 16,
-     "w": 3,
-     "d": 4,
-     "l": 9,
-     "gf": 18,
-     "ga": 30,
-     "pts": 13,
-     "tid": 9585,
-     "form": "WDDLL"
     },
     {
      "pos": 21,
@@ -622,7 +622,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-01T00:00:00.000Z",
+     "updated": "2026-12-05T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-04T00:00:00.000Z",
+     "updated": "2026-12-05T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1017,7 +1017,7 @@
       },
       {
        "pos": 8,
-       "team": "Hércules",
+       "team": "Hercules",
        "p": 14,
        "w": 6,
        "d": 3,
@@ -1025,7 +1025,6 @@
        "gf": 15,
        "ga": 16,
        "pts": 21,
-       "tid": 4666,
        "form": "WDDWL"
       },
       {
@@ -1187,7 +1186,7 @@
      ]
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

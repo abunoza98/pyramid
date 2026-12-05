@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-11-30T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -222,7 +222,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-11-29T00:00:00.000Z"
+   "updated": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -264,6 +264,19 @@
     },
     {
      "pos": 3,
+     "team": "Ellas Syros",
+     "p": 14,
+     "w": 7,
+     "d": 4,
+     "l": 3,
+     "gf": 22,
+     "ga": 11,
+     "pts": 25,
+     "tid": 22244,
+     "form": "WWLWW"
+    },
+    {
+     "pos": 4,
      "team": "Kallithea",
      "p": 13,
      "w": 7,
@@ -276,7 +289,7 @@
      "form": "LWDDW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Panionios",
      "p": 13,
      "w": 7,
@@ -289,7 +302,7 @@
      "form": "WLWDW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Larisa",
      "p": 13,
      "w": 6,
@@ -302,7 +315,7 @@
      "form": "WWDWL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Niki Volos",
      "p": 13,
      "w": 7,
@@ -315,56 +328,43 @@
      "form": "WWWWL"
     },
     {
-     "pos": 7,
-     "team": "Ellas Syros",
-     "p": 13,
-     "w": 6,
-     "d": 4,
-     "l": 3,
-     "gf": 21,
-     "ga": 11,
-     "pts": 22,
-     "tid": 22244,
-     "form": "WWWLW"
-    },
-    {
      "pos": 8,
-     "team": "Asteras Tripolis II",
-     "p": 13,
+     "team": "Panthrakikos",
+     "p": 14,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 4,
      "gf": 17,
-     "ga": 13,
-     "pts": 19,
-     "tid": 25017,
-     "form": "DWWLW"
+     "ga": 16,
+     "pts": 20,
+     "tid": 2090,
+     "form": "LLDWW"
     },
     {
      "pos": 9,
-     "team": "Panthrakikos",
-     "p": 13,
-     "w": 4,
-     "d": 5,
-     "l": 4,
-     "gf": 15,
-     "ga": 16,
-     "pts": 17,
-     "tid": 2090,
-     "form": "WLLDW"
+     "team": "Asteras Tripolis II",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 17,
+     "ga": 14,
+     "pts": 19,
+     "tid": 25017,
+     "form": "WWLWL"
     },
     {
      "pos": 10,
      "team": "Anagennisi Karditsas",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 5,
-     "l": 5,
+     "l": 6,
      "gf": 8,
-     "ga": 12,
+     "ga": 14,
      "pts": 14,
      "tid": 2094,
-     "form": "LDLDD"
+     "form": "DLDDL"
     },
     {
      "pos": 11,
@@ -445,7 +445,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-11-30T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

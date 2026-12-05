@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -64,15 +64,15 @@
     {
      "pos": 3,
      "team": "Liverpool",
-     "p": 13,
+     "p": 14,
      "w": 7,
      "d": 4,
-     "l": 2,
+     "l": 3,
      "gf": 21,
-     "ga": 12,
+     "ga": 15,
      "pts": 25,
      "tid": 40,
-     "form": "LWWDW"
+     "form": "WWDWL"
     },
     {
      "pos": 4,
@@ -102,6 +102,19 @@
     },
     {
      "pos": 6,
+     "team": "Chelsea",
+     "p": 14,
+     "w": 7,
+     "d": 1,
+     "l": 6,
+     "gf": 27,
+     "ga": 24,
+     "pts": 22,
+     "tid": 49,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 7,
      "team": "Brentford",
      "p": 13,
      "w": 5,
@@ -114,7 +127,7 @@
      "form": "WLWWD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Leeds United",
      "p": 13,
      "w": 5,
@@ -127,7 +140,7 @@
      "form": "LWWWL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Tottenham Hotspur",
      "p": 13,
      "w": 5,
@@ -138,19 +151,6 @@
      "pts": 19,
      "tid": 47,
      "form": "WLWWD"
-    },
-    {
-     "pos": 9,
-     "team": "Chelsea",
-     "p": 13,
-     "w": 6,
-     "d": 1,
-     "l": 6,
-     "gf": 24,
-     "ga": 24,
-     "pts": 19,
-     "tid": 49,
-     "form": "WLLLW"
     },
     {
      "pos": 10,
@@ -296,7 +296,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -333,15 +333,15 @@
     {
      "pos": 1,
      "team": "Middlesbrough",
-     "p": 18,
+     "p": 19,
      "w": 10,
-     "d": 5,
+     "d": 6,
      "l": 3,
-     "gf": 34,
-     "ga": 22,
-     "pts": 35,
+     "gf": 35,
+     "ga": 23,
+     "pts": 36,
      "tid": 70,
-     "form": "LDWWL"
+     "form": "DWWLD"
     },
     {
      "pos": 2,
@@ -384,6 +384,19 @@
     },
     {
      "pos": 5,
+     "team": "Swansea City",
+     "p": 19,
+     "w": 10,
+     "d": 3,
+     "l": 6,
+     "gf": 32,
+     "ga": 24,
+     "pts": 33,
+     "tid": 76,
+     "form": "LDLWW"
+    },
+    {
+     "pos": 6,
      "team": "Birmingham City",
      "p": 18,
      "w": 9,
@@ -396,7 +409,7 @@
      "form": "WWLWL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Southampton",
      "p": 18,
      "w": 10,
@@ -408,19 +421,6 @@
      "ded": 4,
      "tid": 41,
      "form": "DLWDW"
-    },
-    {
-     "pos": 7,
-     "team": "Swansea City",
-     "p": 18,
-     "w": 9,
-     "d": 3,
-     "l": 6,
-     "gf": 28,
-     "ga": 22,
-     "pts": 30,
-     "tid": 76,
-     "form": "LLDLW"
     },
     {
      "pos": 8,
@@ -464,15 +464,15 @@
     {
      "pos": 11,
      "team": "Blackburn Rovers",
-     "p": 18,
+     "p": 19,
      "w": 8,
      "d": 4,
-     "l": 6,
-     "gf": 26,
-     "ga": 25,
+     "l": 7,
+     "gf": 27,
+     "ga": 28,
      "pts": 28,
      "tid": 67,
-     "form": "LWDWW"
+     "form": "WDWWL"
     },
     {
      "pos": 12,
@@ -516,18 +516,31 @@
     {
      "pos": 15,
      "team": "Bolton Wanderers",
-     "p": 18,
-     "w": 6,
+     "p": 19,
+     "w": 7,
      "d": 3,
      "l": 9,
-     "gf": 26,
-     "ga": 35,
-     "pts": 21,
+     "gf": 29,
+     "ga": 36,
+     "pts": 24,
      "tid": 68,
-     "form": "WLDLW"
+     "form": "LDLWW"
     },
     {
      "pos": 16,
+     "team": "Millwall",
+     "p": 19,
+     "w": 6,
+     "d": 3,
+     "l": 10,
+     "gf": 26,
+     "ga": 32,
+     "pts": 21,
+     "tid": 58,
+     "form": "LLLLW"
+    },
+    {
+     "pos": 17,
      "team": "Charlton Athletic",
      "p": 18,
      "w": 5,
@@ -540,30 +553,17 @@
      "form": "LWLWL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Bristol City",
-     "p": 18,
+     "p": 19,
      "w": 5,
      "d": 4,
-     "l": 9,
-     "gf": 17,
-     "ga": 28,
+     "l": 10,
+     "gf": 19,
+     "ga": 32,
      "pts": 19,
      "tid": 56,
-     "form": "LLLDL"
-    },
-    {
-     "pos": 18,
-     "team": "Millwall",
-     "p": 18,
-     "w": 5,
-     "d": 3,
-     "l": 10,
-     "gf": 24,
-     "ga": 31,
-     "pts": 18,
-     "tid": 58,
-     "form": "LLLLL"
+     "form": "LLDLL"
     },
     {
      "pos": 19,
@@ -580,19 +580,6 @@
     },
     {
      "pos": 20,
-     "team": "Watford",
-     "p": 18,
-     "w": 4,
-     "d": 4,
-     "l": 10,
-     "gf": 13,
-     "ga": 28,
-     "pts": 16,
-     "tid": 38,
-     "form": "WDLLD"
-    },
-    {
-     "pos": 21,
      "team": "Lincoln City",
      "p": 18,
      "w": 4,
@@ -603,6 +590,19 @@
      "pts": 16,
      "tid": 1379,
      "form": "LLLLD"
+    },
+    {
+     "pos": 21,
+     "team": "Watford",
+     "p": 19,
+     "w": 4,
+     "d": 4,
+     "l": 11,
+     "gf": 14,
+     "ga": 30,
+     "pts": 16,
+     "tid": 38,
+     "form": "DLLDL"
     },
     {
      "pos": 22,
@@ -633,18 +633,18 @@
     {
      "pos": 24,
      "team": "Derby County",
-     "p": 18,
+     "p": 19,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 11,
-     "gf": 14,
-     "ga": 35,
-     "pts": 11,
+     "gf": 15,
+     "ga": 36,
+     "pts": 12,
      "tid": 69,
-     "form": "LWLLD"
+     "form": "WLLDD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1332,7 +1332,7 @@
      "form": "WWDDL"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1518,15 +1518,15 @@
     {
      "pos": 12,
      "team": "AFC Hornchurch",
-     "p": 20,
+     "p": 21,
      "w": 9,
      "d": 1,
-     "l": 10,
-     "gf": 21,
-     "ga": 31,
+     "l": 11,
+     "gf": 23,
+     "ga": 34,
      "pts": 28,
      "tid": 7690,
-     "form": "LWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 13,
@@ -1674,18 +1674,18 @@
     {
      "pos": 24,
      "team": "Gateshead",
-     "p": 19,
-     "w": 2,
+     "p": 20,
+     "w": 3,
      "d": 1,
      "l": 16,
-     "gf": 13,
-     "ga": 43,
-     "pts": 7,
+     "gf": 16,
+     "ga": 45,
+     "pts": 10,
      "tid": 1823,
-     "form": "LLLWL"
+     "form": "LLWLW"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1727,7 +1727,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-03T00:00:00.000Z",
+     "updated": "2026-12-05T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2045,7 +2045,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-01T00:00:00.000Z",
+     "updated": "2026-12-05T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

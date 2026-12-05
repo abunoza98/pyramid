@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "WDLLD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -347,19 +347,32 @@
     },
     {
      "pos": 3,
-     "team": "1. FC Nürnberg",
-     "p": 13,
+     "team": "1. FC Kaiserslautern",
+     "p": 14,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 3,
-     "gf": 28,
-     "ga": 18,
-     "pts": 24,
-     "tid": 171,
-     "form": "LWWLL"
+     "gf": 15,
+     "ga": 14,
+     "pts": 25,
+     "tid": 745,
+     "form": "LWDLW"
     },
     {
      "pos": 4,
+     "team": "1. FC Nürnberg",
+     "p": 14,
+     "w": 7,
+     "d": 3,
+     "l": 4,
+     "gf": 29,
+     "ga": 21,
+     "pts": 24,
+     "tid": 171,
+     "form": "WWLLL"
+    },
+    {
+     "pos": 5,
      "team": "VfL Wolfsburg",
      "p": 13,
      "w": 6,
@@ -372,20 +385,20 @@
      "form": "DWLWD"
     },
     {
-     "pos": 5,
-     "team": "1. FC Kaiserslautern",
-     "p": 13,
+     "pos": 6,
+     "team": "VfL Bochum",
+     "p": 14,
      "w": 6,
-     "d": 4,
-     "l": 3,
-     "gf": 12,
-     "ga": 12,
-     "pts": 22,
-     "tid": 745,
-     "form": "WLWDL"
+     "d": 2,
+     "l": 6,
+     "gf": 16,
+     "ga": 16,
+     "pts": 20,
+     "tid": 176,
+     "form": "WWLWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Arminia Bielefeld",
      "p": 14,
      "w": 5,
@@ -398,7 +411,7 @@
      "form": "WWLDD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "1. FC Heidenheim",
      "p": 13,
      "w": 5,
@@ -411,7 +424,7 @@
      "form": "DLDLW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Hannover 96",
      "p": 13,
      "w": 5,
@@ -422,19 +435,6 @@
      "pts": 18,
      "tid": 166,
      "form": "LWDWW"
-    },
-    {
-     "pos": 9,
-     "team": "VfL Bochum",
-     "p": 13,
-     "w": 5,
-     "d": 2,
-     "l": 6,
-     "gf": 13,
-     "ga": 15,
-     "pts": 17,
-     "tid": 176,
-     "form": "DWWLW"
     },
     {
      "pos": 10,
@@ -477,6 +477,19 @@
     },
     {
      "pos": 13,
+     "team": "Holstein Kiel",
+     "p": 14,
+     "w": 3,
+     "d": 5,
+     "l": 6,
+     "gf": 15,
+     "ga": 17,
+     "pts": 14,
+     "tid": 191,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 14,
      "team": "Energie Cottbus",
      "p": 14,
      "w": 3,
@@ -489,20 +502,20 @@
      "form": "LDLLW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Greuther Fürth",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 4,
-     "l": 6,
-     "gf": 14,
-     "ga": 21,
+     "l": 7,
+     "gf": 16,
+     "ga": 24,
      "pts": 13,
      "tid": 178,
-     "form": "LWLLD"
+     "form": "WLLDL"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "VfL Osnabrück",
      "p": 14,
      "w": 3,
@@ -515,7 +528,7 @@
      "form": "LLDLL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Darmstadt 98",
      "p": 13,
      "w": 3,
@@ -528,33 +541,20 @@
      "form": "DDLWL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Karlsruher SC",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "gf": 15,
-     "ga": 28,
+     "ga": 29,
      "pts": 12,
      "tid": 785,
-     "form": "LWLDL"
-    },
-    {
-     "pos": 18,
-     "team": "Holstein Kiel",
-     "p": 13,
-     "w": 2,
-     "d": 5,
-     "l": 6,
-     "gf": 14,
-     "ga": 17,
-     "pts": 11,
-     "tid": 191,
-     "form": "WLLLW"
+     "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -589,6 +589,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Viktoria Köln",
+     "p": 16,
+     "w": 12,
+     "d": 2,
+     "l": 2,
+     "gf": 50,
+     "ga": 21,
+     "pts": 38,
+     "tid": 1620,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "MSV Duisburg",
      "p": 16,
      "w": 12,
@@ -601,28 +614,15 @@
      "form": "DWWWW"
     },
     {
-     "pos": 2,
-     "team": "Viktoria Köln",
-     "p": 15,
-     "w": 11,
-     "d": 2,
-     "l": 2,
-     "gf": 46,
-     "ga": 20,
-     "pts": 35,
-     "tid": 1620,
-     "form": "WWWWW"
-    },
-    {
      "pos": 3,
      "team": "Rot-Weiss Essen",
-     "p": 15,
-     "w": 10,
+     "p": 16,
+     "w": 11,
      "d": 3,
      "l": 2,
-     "gf": 26,
+     "gf": 27,
      "ga": 13,
-     "pts": 33,
+     "pts": 36,
      "tid": 1621,
      "form": "WWWWW"
     },
@@ -641,6 +641,19 @@
     },
     {
      "pos": 5,
+     "team": "Hansa Rostock",
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 26,
+     "ga": 25,
+     "pts": 25,
+     "tid": 1321,
+     "form": "LWLWW"
+    },
+    {
+     "pos": 6,
      "team": "1. FC Saarbrücken",
      "p": 15,
      "w": 7,
@@ -653,7 +666,7 @@
      "form": "LWLWL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Wehen Wiesbaden",
      "p": 15,
      "w": 6,
@@ -664,19 +677,6 @@
      "pts": 22,
      "tid": 1319,
      "form": "WWWLD"
-    },
-    {
-     "pos": 7,
-     "team": "VfB Stuttgart II",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 28,
-     "ga": 24,
-     "pts": 22,
-     "tid": 12867,
-     "form": "LDWWD"
     },
     {
      "pos": 8,
@@ -693,29 +693,29 @@
     },
     {
      "pos": 9,
-     "team": "Hansa Rostock",
-     "p": 15,
+     "team": "VfB Stuttgart II",
+     "p": 16,
      "w": 6,
      "d": 4,
-     "l": 5,
-     "gf": 24,
-     "ga": 24,
+     "l": 6,
+     "gf": 28,
+     "ga": 28,
      "pts": 22,
-     "tid": 1321,
-     "form": "DLWLW"
+     "tid": 12867,
+     "form": "DWWDL"
     },
     {
      "pos": 10,
      "team": "FC Ingolstadt",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 4,
-     "l": 5,
-     "gf": 20,
-     "ga": 25,
+     "l": 6,
+     "gf": 21,
+     "ga": 27,
      "pts": 22,
      "tid": 184,
-     "form": "WDWLD"
+     "form": "DWLDL"
     },
     {
      "pos": 11,
@@ -733,15 +733,15 @@
     {
      "pos": 12,
      "team": "SV Meppen",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 4,
-     "l": 6,
+     "l": 7,
      "gf": 20,
-     "ga": 21,
+     "ga": 22,
      "pts": 19,
      "tid": 1318,
-     "form": "WDWLD"
+     "form": "DWLDL"
     },
     {
      "pos": 13,
@@ -772,15 +772,15 @@
     {
      "pos": 15,
      "team": "Würzburger Kickers",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 2,
-     "l": 8,
-     "gf": 21,
-     "ga": 29,
+     "l": 9,
+     "gf": 22,
+     "ga": 33,
      "pts": 17,
      "tid": 784,
-     "form": "LWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 16,
@@ -797,42 +797,42 @@
     },
     {
      "pos": 17,
-     "team": "Fortuna Köln",
-     "p": 15,
-     "w": 3,
+     "team": "SC Verl",
+     "p": 16,
+     "w": 4,
      "d": 4,
      "l": 8,
-     "gf": 13,
-     "ga": 21,
-     "pts": 13,
-     "tid": 1326,
-     "form": "LLLWL"
+     "gf": 19,
+     "ga": 31,
+     "pts": 16,
+     "tid": 4265,
+     "form": "LLLDW"
     },
     {
      "pos": 18,
-     "team": "SC Verl",
-     "p": 15,
-     "w": 3,
-     "d": 4,
-     "l": 8,
-     "gf": 17,
-     "ga": 30,
-     "pts": 13,
-     "tid": 4265,
-     "form": "LLLLD"
+     "team": "Sonnenhof Großaspach",
+     "p": 16,
+     "w": 4,
+     "d": 3,
+     "l": 9,
+     "gf": 19,
+     "ga": 34,
+     "pts": 15,
+     "tid": 1317,
+     "form": "LLLLW"
     },
     {
      "pos": 19,
-     "team": "Sonnenhof Großaspach",
-     "p": 15,
+     "team": "Fortuna Köln",
+     "p": 16,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 9,
-     "gf": 15,
-     "ga": 34,
-     "pts": 12,
-     "tid": 1317,
-     "form": "LLLLL"
+     "gf": 14,
+     "ga": 23,
+     "pts": 13,
+     "tid": 1326,
+     "form": "LLWLL"
     },
     {
      "pos": 20,
@@ -848,7 +848,7 @@
      "form": "WDLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

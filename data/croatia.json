@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -181,7 +181,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "prva-nl",
@@ -218,41 +218,41 @@
     {
      "pos": 1,
      "team": "Mladost Ždralovi",
-     "p": 14,
+     "p": 15,
      "w": 9,
      "d": 2,
-     "l": 3,
+     "l": 4,
      "gf": 19,
-     "ga": 10,
+     "ga": 11,
      "pts": 29,
      "tid": 8593,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 2,
      "team": "Croatia Zmijavci",
-     "p": 14,
+     "p": 15,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 21,
-     "ga": 14,
-     "pts": 26,
+     "gf": 24,
+     "ga": 17,
+     "pts": 27,
      "tid": 6254,
-     "form": "LLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 3,
      "team": "Jadran LP",
-     "p": 14,
+     "p": 15,
      "w": 6,
-     "d": 5,
+     "d": 6,
      "l": 3,
-     "gf": 22,
-     "ga": 17,
-     "pts": 23,
+     "gf": 23,
+     "ga": 18,
+     "pts": 24,
      "tid": 5708,
-     "form": "LDWWL"
+     "form": "DWWLD"
     },
     {
      "pos": 4,
@@ -269,6 +269,19 @@
     },
     {
      "pos": 5,
+     "team": "Orijent 1919",
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 15,
+     "ga": 17,
+     "pts": 21,
+     "tid": 6256,
+     "form": "WLLLW"
+    },
+    {
+     "pos": 6,
      "team": "Vukovar",
      "p": 14,
      "w": 6,
@@ -281,7 +294,20 @@
      "form": "LLWWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
+     "team": "Dubrava Zagreb",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 19,
+     "ga": 18,
+     "pts": 19,
+     "tid": 6255,
+     "form": "DDLWW"
+    },
+    {
+     "pos": 8,
      "team": "Kustošija",
      "p": 14,
      "w": 5,
@@ -294,7 +320,33 @@
      "form": "WWWLL"
     },
     {
-     "pos": 7,
+     "pos": 9,
+     "team": "Opatija",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 18,
+     "ga": 21,
+     "pts": 19,
+     "tid": 6246,
+     "form": "LWLDD"
+    },
+    {
+     "pos": 10,
+     "team": "Karlovac 1919",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 16,
+     "ga": 22,
+     "pts": 19,
+     "tid": 15295,
+     "form": "LLDWD"
+    },
+    {
+     "pos": 11,
      "team": "Sesvete",
      "p": 14,
      "w": 5,
@@ -307,7 +359,7 @@
      "form": "DDWWL"
     },
     {
-     "pos": 8,
+     "pos": 12,
      "team": "Segesta Sisak",
      "p": 14,
      "w": 5,
@@ -320,46 +372,20 @@
      "form": "WDLLL"
     },
     {
-     "pos": 9,
+     "pos": 13,
      "team": "Dinamo Zagreb II",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 0,
-     "l": 8,
+     "l": 9,
      "gf": 19,
-     "ga": 20,
+     "ga": 22,
      "pts": 18,
      "tid": 22416,
-     "form": "LWLWL"
+     "form": "WLWLL"
     },
     {
-     "pos": 10,
-     "team": "Opatija",
-     "p": 14,
-     "w": 5,
-     "d": 3,
-     "l": 6,
-     "gf": 15,
-     "ga": 18,
-     "pts": 18,
-     "tid": 6246,
-     "form": "WLWLD"
-    },
-    {
-     "pos": 11,
-     "team": "Orijent 1919",
-     "p": 14,
-     "w": 5,
-     "d": 3,
-     "l": 6,
-     "gf": 14,
-     "ga": 17,
-     "pts": 18,
-     "tid": 6256,
-     "form": "WWLLL"
-    },
-    {
-     "pos": 12,
+     "pos": 14,
      "team": "BSK Bijelo Brdo",
      "p": 14,
      "w": 5,
@@ -372,20 +398,7 @@
      "form": "WLLDL"
     },
     {
-     "pos": 13,
-     "team": "Karlovac 1919",
-     "p": 14,
-     "w": 5,
-     "d": 3,
-     "l": 6,
-     "gf": 15,
-     "ga": 21,
-     "pts": 18,
-     "tid": 15295,
-     "form": "LLLDW"
-    },
-    {
-     "pos": 14,
+     "pos": 15,
      "team": "Hrvace",
      "p": 15,
      "w": 5,
@@ -396,19 +409,6 @@
      "pts": 17,
      "tid": 6241,
      "form": "WLWWL"
-    },
-    {
-     "pos": 15,
-     "team": "Dubrava Zagreb",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 17,
-     "ga": 18,
-     "pts": 16,
-     "tid": 6255,
-     "form": "LDDLW"
     },
     {
      "pos": 16,
@@ -424,7 +424,7 @@
      "form": "LLDDW"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "druga-nl",
@@ -465,18 +465,31 @@
     {
      "pos": 2,
      "team": "Solin",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 3,
      "l": 3,
-     "gf": 26,
+     "gf": 29,
      "ga": 12,
-     "pts": 27,
+     "pts": 30,
      "tid": 1480,
      "form": "WWWWW"
     },
     {
      "pos": 3,
+     "team": "Dugo Selo",
+     "p": 15,
+     "w": 8,
+     "d": 2,
+     "l": 5,
+     "gf": 20,
+     "ga": 14,
+     "pts": 26,
+     "tid": 8602,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 4,
      "team": "Križevci",
      "p": 15,
      "w": 7,
@@ -487,19 +500,6 @@
      "pts": 24,
      "tid": 5711,
      "form": "WWWWL"
-    },
-    {
-     "pos": 4,
-     "team": "Dugo Selo",
-     "p": 14,
-     "w": 7,
-     "d": 2,
-     "l": 5,
-     "gf": 18,
-     "ga": 13,
-     "pts": 23,
-     "tid": 8602,
-     "form": "WDLLW"
     },
     {
      "pos": 5,
@@ -516,6 +516,19 @@
     },
     {
      "pos": 6,
+     "team": "Trnje",
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 16,
+     "pts": 22,
+     "tid": 8607,
+     "form": "DLWDW"
+    },
+    {
+     "pos": 7,
      "team": "Zagora",
      "p": 14,
      "w": 5,
@@ -528,7 +541,7 @@
      "form": "DWLWW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Bjelovar",
      "p": 14,
      "w": 6,
@@ -541,7 +554,7 @@
      "form": "DLLWL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Slavonija Požega",
      "p": 14,
      "w": 6,
@@ -554,7 +567,7 @@
      "form": "WLWLW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Uljanik",
      "p": 14,
      "w": 6,
@@ -567,30 +580,17 @@
      "form": "LWWLD"
     },
     {
-     "pos": 10,
-     "team": "Trnje",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 17,
-     "ga": 15,
-     "pts": 19,
-     "tid": 8607,
-     "form": "LDLWD"
-    },
-    {
      "pos": 11,
      "team": "Hrvatski Dragovoljac",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 18,
-     "ga": 20,
+     "ga": 23,
      "pts": 18,
      "tid": 1472,
-     "form": "DWWDL"
+     "form": "WWDLL"
     },
     {
      "pos": 12,
@@ -621,25 +621,25 @@
     {
      "pos": 14,
      "team": "Grobničan",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 3,
-     "l": 8,
-     "gf": 18,
-     "ga": 31,
+     "l": 9,
+     "gf": 19,
+     "ga": 33,
      "pts": 12,
      "tid": 8580,
-     "form": "DLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 15,
      "team": "Varteks Varaždin",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 2,
-     "l": 10,
-     "gf": 9,
-     "ga": 25,
+     "l": 11,
+     "gf": 10,
+     "ga": 27,
      "pts": 8,
      "tid": 8599,
      "form": "LLLLL"
@@ -658,7 +658,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

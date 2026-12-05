@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -190,7 +190,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-12-01T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -352,7 +352,7 @@
      "form": "WLLLD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "promotion-league",
@@ -843,7 +843,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-11-23T00:00:00.000Z",
+     "updated": "2026-12-05T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -964,6 +964,19 @@
       },
       {
        "pos": 10,
+       "team": "Thun II",
+       "p": 15,
+       "w": 5,
+       "d": 4,
+       "l": 6,
+       "gf": 34,
+       "ga": 34,
+       "pts": 19,
+       "tid": 16348,
+       "form": "LWDLW"
+      },
+      {
+       "pos": 11,
        "team": "Black Stars",
        "p": 15,
        "w": 4,
@@ -976,7 +989,7 @@
        "form": "LDWWW"
       },
       {
-       "pos": 11,
+       "pos": 12,
        "team": "Muri-Gümligen",
        "p": 15,
        "w": 5,
@@ -989,30 +1002,17 @@
        "form": "WDDLD"
       },
       {
-       "pos": 12,
-       "team": "Thun II",
-       "p": 14,
-       "w": 4,
-       "d": 4,
-       "l": 6,
-       "gf": 30,
-       "ga": 32,
-       "pts": 16,
-       "tid": 16348,
-       "form": "LLWDL"
-      },
-      {
        "pos": 13,
        "team": "Grasshopper II",
-       "p": 14,
+       "p": 15,
        "w": 5,
        "d": 1,
-       "l": 8,
-       "gf": 19,
-       "ga": 25,
+       "l": 9,
+       "gf": 21,
+       "ga": 29,
        "pts": 16,
        "tid": 12704,
-       "form": "LLDLL"
+       "form": "LDLLL"
       },
       {
        "pos": 14,
@@ -1270,7 +1270,7 @@
      ]
     }
    ],
-   "updated": "2026-11-25T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

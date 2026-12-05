@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -392,6 +392,19 @@
     },
     {
      "pos": 6,
+     "team": "Dunkerque",
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 23,
+     "ga": 21,
+     "pts": 21,
+     "tid": 1304,
+     "form": "DLWWW"
+    },
+    {
+     "pos": 7,
      "team": "Pau",
      "p": 14,
      "w": 6,
@@ -404,7 +417,7 @@
      "form": "WWLLL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Annecy",
      "p": 14,
      "w": 6,
@@ -417,20 +430,20 @@
      "form": "WLLWD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Red Star",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 2,
-     "l": 5,
-     "gf": 16,
-     "ga": 18,
+     "l": 6,
+     "gf": 18,
+     "ga": 21,
      "pts": 20,
      "tid": 104,
-     "form": "LLLLW"
+     "form": "LLLWL"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Dijon",
      "p": 14,
      "w": 5,
@@ -441,19 +454,6 @@
      "pts": 19,
      "tid": 89,
      "form": "LWWLD"
-    },
-    {
-     "pos": 10,
-     "team": "Dunkerque",
-     "p": 13,
-     "w": 5,
-     "d": 3,
-     "l": 5,
-     "gf": 20,
-     "ga": 19,
-     "pts": 18,
-     "tid": 1304,
-     "form": "WDLWW"
     },
     {
      "pos": 11,
@@ -560,7 +560,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -835,7 +835,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-03T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

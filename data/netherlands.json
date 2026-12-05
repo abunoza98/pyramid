@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -733,6 +733,19 @@
     },
     {
      "pos": 11,
+     "team": "Hoek",
+     "p": 16,
+     "w": 4,
+     "d": 6,
+     "l": 6,
+     "gf": 20,
+     "ga": 27,
+     "pts": 18,
+     "tid": 1276,
+     "form": "LWDDW"
+    },
+    {
+     "pos": 12,
      "team": "AFC Amsterdam",
      "p": 14,
      "w": 5,
@@ -745,20 +758,20 @@
      "form": "LLDWL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Rijnsburgse Boys",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
-     "gf": 20,
-     "ga": 33,
+     "l": 9,
+     "gf": 21,
+     "ga": 35,
      "pts": 16,
      "tid": 1248,
-     "form": "WLLLW"
+     "form": "LLLWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Koninklijke HFC",
      "p": 14,
      "w": 4,
@@ -771,7 +784,7 @@
      "form": "WLWWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Katwijk",
      "p": 14,
      "w": 4,
@@ -782,19 +795,6 @@
      "pts": 15,
      "tid": 1237,
      "form": "LWLDL"
-    },
-    {
-     "pos": 15,
-     "team": "Hoek",
-     "p": 15,
-     "w": 3,
-     "d": 6,
-     "l": 6,
-     "gf": 18,
-     "ga": 26,
-     "pts": 15,
-     "tid": 1276,
-     "form": "LLWDD"
     },
     {
      "pos": 16,
@@ -836,7 +836,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-01T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }
