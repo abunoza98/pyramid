@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -1111,7 +1111,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-05T00:00:00.000Z",
+     "updated": "2026-12-06T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-05T00:00:00.000Z",
+     "updated": "2026-12-06T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-03T00:00:00.000Z",
+     "updated": "2026-12-06T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1765,15 +1765,15 @@
       {
        "pos": 14,
        "team": "Ağrı 1970",
-       "p": 14,
+       "p": 15,
        "w": 3,
-       "d": 2,
+       "d": 3,
        "l": 9,
        "gf": 14,
        "ga": 24,
-       "pts": 11,
+       "pts": 12,
        "tid": 6509,
-       "form": "LWLLL"
+       "form": "WLLLD"
       },
       {
        "pos": 15,
@@ -1817,20 +1817,20 @@
       {
        "pos": 18,
        "team": "Yeni Malatyaspor",
-       "p": 14,
+       "p": 15,
        "w": 0,
-       "d": 0,
+       "d": 1,
        "l": 14,
        "gf": 0,
        "ga": 42,
-       "pts": 0,
+       "pts": 1,
        "tid": 999,
-       "form": "LLLLL"
+       "form": "LLLLD"
       }
      ]
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

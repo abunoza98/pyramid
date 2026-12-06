@@ -507,28 +507,28 @@
     {
      "pos": 14,
      "team": "Eldense",
-     "p": 16,
+     "p": 17,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 8,
-     "gf": 18,
-     "ga": 23,
-     "pts": 20,
+     "gf": 19,
+     "ga": 24,
+     "pts": 21,
      "tid": 9692,
-     "form": "LLWLW"
+     "form": "LWLWD"
     },
     {
      "pos": 15,
      "team": "Tenerife",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 7,
+     "d": 8,
      "l": 4,
-     "gf": 17,
-     "ga": 21,
-     "pts": 19,
+     "gf": 18,
+     "ga": 22,
+     "pts": 20,
      "tid": 719,
-     "form": "DDWDL"
+     "form": "DWDLD"
     },
     {
      "pos": 16,
