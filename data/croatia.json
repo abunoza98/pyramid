@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -181,7 +181,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "prva-nl",
@@ -282,6 +282,19 @@
     },
     {
      "pos": 6,
+     "team": "BSK Bijelo Brdo",
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 19,
+     "ga": 23,
+     "pts": 21,
+     "tid": 1487,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 7,
      "team": "Vukovar",
      "p": 14,
      "w": 6,
@@ -294,7 +307,7 @@
      "form": "LLWWW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Dubrava Zagreb",
      "p": 15,
      "w": 5,
@@ -307,7 +320,7 @@
      "form": "DDLWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Kustošija",
      "p": 14,
      "w": 5,
@@ -320,7 +333,7 @@
      "form": "WWWLL"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Opatija",
      "p": 15,
      "w": 5,
@@ -333,7 +346,7 @@
      "form": "LWLDD"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Karlovac 1919",
      "p": 15,
      "w": 5,
@@ -346,7 +359,7 @@
      "form": "LLDWD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Sesvete",
      "p": 14,
      "w": 5,
@@ -359,20 +372,20 @@
      "form": "DDWWL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Segesta Sisak",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 3,
-     "l": 6,
-     "gf": 19,
-     "ga": 19,
+     "l": 7,
+     "gf": 20,
+     "ga": 21,
      "pts": 18,
      "tid": 5722,
-     "form": "WDLLL"
+     "form": "DLLLL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Dinamo Zagreb II",
      "p": 15,
      "w": 6,
@@ -383,19 +396,6 @@
      "pts": 18,
      "tid": 22416,
      "form": "WLWLL"
-    },
-    {
-     "pos": 14,
-     "team": "BSK Bijelo Brdo",
-     "p": 14,
-     "w": 5,
-     "d": 3,
-     "l": 6,
-     "gf": 17,
-     "ga": 22,
-     "pts": 18,
-     "tid": 1487,
-     "form": "WLLDL"
     },
     {
      "pos": 15,
@@ -424,7 +424,7 @@
      "form": "LLDDW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "druga-nl",
@@ -658,7 +658,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

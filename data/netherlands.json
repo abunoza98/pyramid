@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -68,40 +68,40 @@
     },
     {
      "pos": 2,
-     "team": "Twente",
-     "p": 14,
+     "team": "Ajax",
+     "p": 15,
      "w": 9,
-     "d": 3,
-     "l": 2,
-     "gf": 33,
-     "ga": 13,
-     "pts": 30,
-     "tid": 415,
-     "form": "WWDWW"
+     "d": 5,
+     "l": 1,
+     "gf": 40,
+     "ga": 16,
+     "pts": 32,
+     "tid": 194,
+     "form": "WDWDW"
     },
     {
      "pos": 3,
-     "team": "Ajax",
-     "p": 14,
-     "w": 8,
-     "d": 5,
-     "l": 1,
-     "gf": 36,
+     "team": "Twente",
+     "p": 15,
+     "w": 9,
+     "d": 3,
+     "l": 3,
+     "gf": 35,
      "ga": 16,
-     "pts": 29,
-     "tid": 194,
-     "form": "WWDWD"
+     "pts": 30,
+     "tid": 415,
+     "form": "WDWWL"
     },
     {
      "pos": 4,
      "team": "Heerenveen",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 3,
      "l": 3,
-     "gf": 29,
-     "ga": 18,
-     "pts": 27,
+     "gf": 31,
+     "ga": 19,
+     "pts": 30,
      "tid": 210,
      "form": "WWWWW"
     },
@@ -146,29 +146,29 @@
     },
     {
      "pos": 8,
-     "team": "Cambuur",
-     "p": 14,
+     "team": "Go Ahead Eagles",
+     "p": 15,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 5,
-     "gf": 30,
-     "ga": 31,
-     "pts": 19,
-     "tid": 420,
-     "form": "WWLWD"
+     "gf": 27,
+     "ga": 34,
+     "pts": 20,
+     "tid": 410,
+     "form": "LWLLW"
     },
     {
      "pos": 9,
-     "team": "Go Ahead Eagles",
-     "p": 14,
-     "w": 4,
-     "d": 5,
-     "l": 5,
-     "gf": 24,
-     "ga": 32,
-     "pts": 17,
-     "tid": 410,
-     "form": "WLWLL"
+     "team": "Cambuur",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 31,
+     "ga": 33,
+     "pts": 19,
+     "tid": 420,
+     "form": "WLWDL"
     },
     {
      "pos": 10,
@@ -225,15 +225,15 @@
     {
      "pos": 14,
      "team": "Utrecht",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "gf": 27,
-     "ga": 40,
+     "ga": 44,
      "pts": 15,
      "tid": 207,
-     "form": "DLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 15,
@@ -288,7 +288,7 @@
      "form": "LDLDW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -319,15 +319,15 @@
     {
      "pos": 1,
      "team": "Heracles",
-     "p": 17,
-     "w": 13,
+     "p": 18,
+     "w": 14,
      "d": 3,
      "l": 1,
-     "gf": 52,
+     "gf": 59,
      "ga": 21,
-     "pts": 42,
+     "pts": 45,
      "tid": 206,
-     "form": "WWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -371,15 +371,15 @@
     {
      "pos": 5,
      "team": "Roda JC",
-     "p": 17,
+     "p": 18,
      "w": 8,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 22,
-     "ga": 21,
+     "ga": 22,
      "pts": 28,
      "tid": 414,
-     "form": "WLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 6,
@@ -397,15 +397,15 @@
     {
      "pos": 7,
      "team": "Emmen",
-     "p": 16,
+     "p": 17,
      "w": 8,
      "d": 1,
-     "l": 7,
+     "l": 8,
      "gf": 28,
-     "ga": 31,
+     "ga": 38,
      "pts": 25,
      "tid": 208,
-     "form": "WLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 8,
@@ -513,6 +513,19 @@
     },
     {
      "pos": 16,
+     "team": "FC Eindhoven",
+     "p": 17,
+     "w": 6,
+     "d": 2,
+     "l": 9,
+     "gf": 24,
+     "ga": 34,
+     "pts": 20,
+     "tid": 422,
+     "form": "LLWWW"
+    },
+    {
+     "pos": 17,
      "team": "Helmond Sport",
      "p": 17,
      "w": 5,
@@ -525,7 +538,7 @@
      "form": "WLLWW"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Vitesse",
      "p": 17,
      "w": 5,
@@ -536,19 +549,6 @@
      "pts": 18,
      "tid": 200,
      "form": "DLLLL"
-    },
-    {
-     "pos": 18,
-     "team": "FC Eindhoven",
-     "p": 16,
-     "w": 5,
-     "d": 2,
-     "l": 9,
-     "gf": 23,
-     "ga": 34,
-     "pts": 17,
-     "tid": 422,
-     "form": "LLLWW"
     },
     {
      "pos": 19,
@@ -577,7 +577,7 @@
      "form": "WDWLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",

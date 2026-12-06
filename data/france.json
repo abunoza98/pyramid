@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -81,6 +81,19 @@
     },
     {
      "pos": 3,
+     "team": "Lyon",
+     "p": 13,
+     "w": 7,
+     "d": 2,
+     "l": 4,
+     "gf": 19,
+     "ga": 13,
+     "pts": 23,
+     "tid": 80,
+     "form": "WLWLW"
+    },
+    {
+     "pos": 4,
      "team": "Monaco",
      "p": 13,
      "w": 6,
@@ -93,7 +106,7 @@
      "form": "LDDWW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Lille",
      "p": 13,
      "w": 6,
@@ -106,7 +119,7 @@
      "form": "WWLLD"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Marseille",
      "p": 12,
      "w": 7,
@@ -119,7 +132,7 @@
      "form": "WWWLW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Brest",
      "p": 12,
      "w": 6,
@@ -132,7 +145,7 @@
      "form": "LWWWW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Nice",
      "p": 12,
      "w": 6,
@@ -143,19 +156,6 @@
      "pts": 20,
      "tid": 84,
      "form": "WWWLW"
-    },
-    {
-     "pos": 8,
-     "team": "Lyon",
-     "p": 12,
-     "w": 6,
-     "d": 2,
-     "l": 4,
-     "gf": 17,
-     "ga": 12,
-     "pts": 20,
-     "tid": 80,
-     "form": "LWLWL"
     },
     {
      "pos": 9,
@@ -251,15 +251,15 @@
     {
      "pos": 16,
      "team": "Troyes",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 2,
-     "l": 7,
-     "gf": 11,
-     "ga": 22,
+     "l": 8,
+     "gf": 12,
+     "ga": 24,
      "pts": 11,
      "tid": 110,
-     "form": "DWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 17,
@@ -288,7 +288,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "ligue-2",

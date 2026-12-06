@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -167,19 +167,6 @@
     },
     {
      "pos": 11,
-     "team": "Newcastle United",
-     "p": 13,
-     "w": 5,
-     "d": 4,
-     "l": 4,
-     "gf": 18,
-     "ga": 19,
-     "pts": 19,
-     "tid": 34,
-     "form": "LDDWW"
-    },
-    {
-     "pos": 12,
      "team": "Aston Villa",
      "p": 14,
      "w": 4,
@@ -192,17 +179,30 @@
      "form": "DDDWD"
     },
     {
+     "pos": 12,
+     "team": "Newcastle United",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 18,
+     "ga": 20,
+     "pts": 19,
+     "tid": 34,
+     "form": "DDWWL"
+    },
+    {
      "pos": 13,
      "team": "Everton",
-     "p": 13,
+     "p": 14,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 4,
-     "gf": 14,
-     "ga": 17,
-     "pts": 17,
+     "gf": 16,
+     "ga": 19,
+     "pts": 18,
      "tid": 45,
-     "form": "WWLDL"
+     "form": "WLDLD"
     },
     {
      "pos": 14,
@@ -233,15 +233,15 @@
     {
      "pos": 16,
      "team": "Fulham",
-     "p": 13,
+     "p": 14,
      "w": 2,
-     "d": 6,
+     "d": 7,
      "l": 5,
-     "gf": 13,
-     "ga": 16,
-     "pts": 12,
+     "gf": 15,
+     "ga": 18,
+     "pts": 13,
      "tid": 36,
-     "form": "DDDLD"
+     "form": "DDLDD"
     },
     {
      "pos": 17,
@@ -258,6 +258,19 @@
     },
     {
      "pos": 18,
+     "team": "Sunderland",
+     "p": 14,
+     "w": 3,
+     "d": 3,
+     "l": 8,
+     "gf": 10,
+     "ga": 21,
+     "pts": 12,
+     "tid": 746,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 19,
      "team": "Manchester United",
      "p": 14,
      "w": 2,
@@ -268,19 +281,6 @@
      "pts": 11,
      "tid": 33,
      "form": "DLLLW"
-    },
-    {
-     "pos": 19,
-     "team": "Sunderland",
-     "p": 13,
-     "w": 2,
-     "d": 3,
-     "l": 8,
-     "gf": 9,
-     "ga": 21,
-     "pts": 9,
-     "tid": 746,
-     "form": "LWDLL"
     },
     {
      "pos": 20,
@@ -296,7 +296,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -607,28 +607,28 @@
     {
      "pos": 22,
      "team": "Burnley",
-     "p": 18,
+     "p": 19,
      "w": 2,
-     "d": 8,
+     "d": 9,
      "l": 8,
-     "gf": 25,
-     "ga": 35,
-     "pts": 14,
+     "gf": 26,
+     "ga": 36,
+     "pts": 15,
      "tid": 44,
-     "form": "DLDLW"
+     "form": "LDLWD"
     },
     {
      "pos": 23,
      "team": "Preston North End",
-     "p": 18,
+     "p": 19,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 11,
-     "gf": 19,
-     "ga": 32,
-     "pts": 13,
+     "gf": 20,
+     "ga": 33,
+     "pts": 14,
      "tid": 59,
-     "form": "LWDWD"
+     "form": "WDWDD"
     },
     {
      "pos": 24,
@@ -644,7 +644,7 @@
      "form": "WLLDD"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "league-one",

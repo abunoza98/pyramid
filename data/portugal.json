@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -407,6 +407,19 @@
     },
     {
      "pos": 7,
+     "team": "Portimonense",
+     "p": 13,
+     "w": 5,
+     "d": 4,
+     "l": 4,
+     "gf": 9,
+     "ga": 11,
+     "pts": 19,
+     "tid": 216,
+     "form": "DWDWD"
+    },
+    {
+     "pos": 8,
      "team": "Farense",
      "p": 12,
      "w": 5,
@@ -419,7 +432,7 @@
      "form": "LDLLW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "União de Leiria",
      "p": 12,
      "w": 5,
@@ -430,19 +443,6 @@
      "pts": 18,
      "tid": 4662,
      "form": "DWWLD"
-    },
-    {
-     "pos": 9,
-     "team": "Portimonense",
-     "p": 12,
-     "w": 5,
-     "d": 3,
-     "l": 4,
-     "gf": 9,
-     "ga": 11,
-     "pts": 18,
-     "tid": 216,
-     "form": "LDWDW"
     },
     {
      "pos": 10,
@@ -499,15 +499,15 @@
     {
      "pos": 14,
      "team": "Felgueiras 1932",
-     "p": 12,
+     "p": 13,
      "w": 1,
-     "d": 7,
+     "d": 8,
      "l": 4,
      "gf": 16,
      "ga": 19,
-     "pts": 10,
+     "pts": 11,
      "tid": 4744,
-     "form": "DLDDD"
+     "form": "LDDDD"
     },
     {
      "pos": 15,
@@ -562,7 +562,7 @@
      "form": "LWDLW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

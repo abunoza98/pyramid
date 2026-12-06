@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -67,6 +67,19 @@
     },
     {
      "pos": 4,
+     "team": "SV Ried",
+     "p": 15,
+     "w": 6,
+     "d": 5,
+     "l": 4,
+     "gf": 27,
+     "ga": 25,
+     "pts": 23,
+     "tid": 1028,
+     "form": "DLWDW"
+    },
+    {
+     "pos": 5,
      "team": "TSV Hartberg",
      "p": 15,
      "w": 6,
@@ -77,19 +90,6 @@
      "pts": 21,
      "tid": 1072,
      "form": "WWLDL"
-    },
-    {
-     "pos": 5,
-     "team": "SV Ried",
-     "p": 14,
-     "w": 5,
-     "d": 5,
-     "l": 4,
-     "gf": 23,
-     "ga": 23,
-     "pts": 20,
-     "tid": 1028,
-     "form": "DDLWD"
     },
     {
      "pos": 6,
@@ -107,15 +107,15 @@
     {
      "pos": 7,
      "team": "WSG Tirol",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 4,
-     "l": 6,
-     "gf": 17,
-     "ga": 20,
+     "l": 7,
+     "gf": 19,
+     "ga": 24,
      "pts": 16,
      "tid": 1398,
-     "form": "DLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 8,
@@ -146,15 +146,15 @@
     {
      "pos": 10,
      "team": "Austria Lustenau",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 2,
-     "l": 8,
-     "gf": 18,
-     "ga": 33,
+     "l": 9,
+     "gf": 19,
+     "ga": 38,
      "pts": 14,
      "tid": 1399,
-     "form": "LLWWL"
+     "form": "LWWLL"
     },
     {
      "pos": 11,
@@ -172,18 +172,18 @@
     {
      "pos": 12,
      "team": "Wolfsberger AC",
-     "p": 14,
-     "w": 1,
+     "p": 15,
+     "w": 2,
      "d": 3,
      "l": 10,
-     "gf": 10,
-     "ga": 32,
-     "pts": 6,
+     "gf": 15,
+     "ga": 33,
+     "pts": 9,
      "tid": 1025,
-     "form": "LDLLL"
+     "form": "DLLLW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -246,28 +246,28 @@
     {
      "pos": 3,
      "team": "Admira Wacker",
-     "p": 14,
+     "p": 15,
      "w": 8,
-     "d": 1,
+     "d": 2,
      "l": 5,
      "gf": 19,
      "ga": 15,
-     "pts": 25,
+     "pts": 26,
      "tid": 1023,
-     "form": "WLDWW"
+     "form": "LDWWD"
     },
     {
      "pos": 4,
      "team": "Austria Wien II",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 5,
      "gf": 23,
      "ga": 21,
-     "pts": 23,
+     "pts": 24,
      "tid": 2860,
-     "form": "WWDLL"
+     "form": "WDLLD"
     },
     {
      "pos": 5,
@@ -426,7 +426,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "regionalliga",

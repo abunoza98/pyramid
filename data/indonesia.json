@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -49,15 +49,15 @@
     {
      "pos": 2,
      "team": "Persita",
-     "p": 11,
+     "p": 12,
      "w": 7,
      "d": 3,
-     "l": 1,
-     "gf": 23,
-     "ga": 14,
+     "l": 2,
+     "gf": 25,
+     "ga": 17,
      "pts": 24,
      "tid": 4244,
-     "form": "WLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 3,
@@ -87,6 +87,19 @@
     },
     {
      "pos": 5,
+     "team": "Persib Bandung",
+     "p": 12,
+     "w": 7,
+     "d": 1,
+     "l": 4,
+     "gf": 22,
+     "ga": 14,
+     "pts": 22,
+     "tid": 2445,
+     "form": "WLWLW"
+    },
+    {
+     "pos": 6,
      "team": "Madura United",
      "p": 12,
      "w": 6,
@@ -97,19 +110,6 @@
      "pts": 21,
      "tid": 2444,
      "form": "WWLDD"
-    },
-    {
-     "pos": 6,
-     "team": "Persib Bandung",
-     "p": 11,
-     "w": 6,
-     "d": 1,
-     "l": 4,
-     "gf": 19,
-     "ga": 13,
-     "pts": 19,
-     "tid": 2445,
-     "form": "WWLWL"
     },
     {
      "pos": 7,
@@ -180,15 +180,15 @@
     {
      "pos": 12,
      "team": "Persebaya Surabaya",
-     "p": 11,
+     "p": 12,
      "w": 3,
      "d": 5,
-     "l": 3,
-     "gf": 11,
-     "ga": 10,
+     "l": 4,
+     "gf": 12,
+     "ga": 13,
      "pts": 14,
      "tid": 2446,
-     "form": "WDLDL"
+     "form": "DLDLL"
     },
     {
      "pos": 13,
@@ -246,15 +246,15 @@
     {
      "pos": 17,
      "team": "PSS Sleman",
-     "p": 11,
-     "w": 1,
+     "p": 12,
+     "w": 2,
      "d": 2,
      "l": 8,
-     "gf": 14,
-     "ga": 24,
-     "pts": 5,
+     "gf": 17,
+     "ga": 26,
+     "pts": 8,
      "tid": 3882,
-     "form": "LLDLL"
+     "form": "LDLLW"
     },
     {
      "pos": 18,
@@ -270,7 +270,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

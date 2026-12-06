@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "DLLDL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -335,15 +335,15 @@
     {
      "pos": 2,
      "team": "1. FC Magdeburg",
-     "p": 13,
-     "w": 8,
+     "p": 14,
+     "w": 9,
      "d": 2,
      "l": 3,
-     "gf": 29,
+     "gf": 32,
      "ga": 16,
-     "pts": 26,
+     "pts": 29,
      "tid": 179,
-     "form": "WDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 3,
@@ -374,15 +374,15 @@
     {
      "pos": 5,
      "team": "VfL Wolfsburg",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 5,
-     "l": 2,
+     "l": 3,
      "gf": 30,
-     "ga": 17,
+     "ga": 20,
      "pts": 23,
      "tid": 161,
-     "form": "DWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 6,
@@ -413,15 +413,15 @@
     {
      "pos": 8,
      "team": "1. FC Heidenheim",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
-     "gf": 23,
-     "ga": 24,
+     "l": 5,
+     "gf": 24,
+     "ga": 26,
      "pts": 19,
      "tid": 180,
-     "form": "DLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 9,
@@ -438,6 +438,19 @@
     },
     {
      "pos": 10,
+     "team": "FC St. Pauli",
+     "p": 14,
+     "w": 4,
+     "d": 6,
+     "l": 4,
+     "gf": 18,
+     "ga": 19,
+     "pts": 18,
+     "tid": 186,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 11,
      "team": "Dynamo Dresden",
      "p": 14,
      "w": 4,
@@ -450,33 +463,33 @@
      "form": "LWDWD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Eintracht Braunschweig",
-     "p": 13,
+     "p": 14,
      "w": 4,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 19,
-     "ga": 20,
+     "ga": 21,
      "pts": 15,
      "tid": 744,
-     "form": "WLDWD"
-    },
-    {
-     "pos": 12,
-     "team": "FC St. Pauli",
-     "p": 13,
-     "w": 3,
-     "d": 6,
-     "l": 4,
-     "gf": 16,
-     "ga": 18,
-     "pts": 15,
-     "tid": 186,
-     "form": "DLLWL"
+     "form": "LDWDL"
     },
     {
      "pos": 13,
+     "team": "Darmstadt 98",
+     "p": 14,
+     "w": 4,
+     "d": 3,
+     "l": 7,
+     "gf": 13,
+     "ga": 24,
+     "pts": 15,
+     "tid": 181,
+     "form": "DLWLW"
+    },
+    {
+     "pos": 14,
      "team": "Holstein Kiel",
      "p": 14,
      "w": 3,
@@ -489,7 +502,7 @@
      "form": "LLLWW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Energie Cottbus",
      "p": 14,
      "w": 3,
@@ -502,7 +515,7 @@
      "form": "LDLLW"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Greuther Fürth",
      "p": 14,
      "w": 3,
@@ -515,7 +528,7 @@
      "form": "WLLDL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "VfL Osnabrück",
      "p": 14,
      "w": 3,
@@ -526,19 +539,6 @@
      "pts": 12,
      "tid": 1324,
      "form": "LLDLL"
-    },
-    {
-     "pos": 17,
-     "team": "Darmstadt 98",
-     "p": 13,
-     "w": 3,
-     "d": 3,
-     "l": 7,
-     "gf": 12,
-     "ga": 24,
-     "pts": 12,
-     "tid": 181,
-     "form": "DDLWL"
     },
     {
      "pos": 18,
@@ -554,7 +554,7 @@
      "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -759,18 +759,31 @@
     {
      "pos": 14,
      "team": "Jahn Regensburg",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 26,
-     "ga": 25,
-     "pts": 17,
+     "gf": 27,
+     "ga": 26,
+     "pts": 18,
      "tid": 177,
-     "form": "LWLWD"
+     "form": "WLWDD"
     },
     {
      "pos": 15,
+     "team": "Preußen Münster",
+     "p": 16,
+     "w": 4,
+     "d": 5,
+     "l": 7,
+     "gf": 22,
+     "ga": 30,
+     "pts": 17,
+     "tid": 1313,
+     "form": "LLLDD"
+    },
+    {
+     "pos": 16,
      "team": "Würzburger Kickers",
      "p": 16,
      "w": 5,
@@ -781,19 +794,6 @@
      "pts": 17,
      "tid": 784,
      "form": "WLLWL"
-    },
-    {
-     "pos": 16,
-     "team": "Preußen Münster",
-     "p": 15,
-     "w": 4,
-     "d": 4,
-     "l": 7,
-     "gf": 21,
-     "ga": 29,
-     "pts": 16,
-     "tid": 1313,
-     "form": "WLLLD"
     },
     {
      "pos": 17,
@@ -848,7 +848,7 @@
      "form": "WDLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

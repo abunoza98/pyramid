@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -101,15 +101,15 @@
     {
      "pos": 6,
      "team": "Servette FC",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 17,
-     "ga": 18,
-     "pts": 18,
+     "gf": 18,
+     "ga": 19,
+     "pts": 19,
      "tid": 2184,
-     "form": "WLDLD"
+     "form": "LDLDD"
     },
     {
      "pos": 7,
@@ -140,15 +140,15 @@
     {
      "pos": 9,
      "team": "FC Basel",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 8,
-     "gf": 22,
-     "ga": 29,
-     "pts": 15,
+     "gf": 23,
+     "ga": 30,
+     "pts": 16,
      "tid": 551,
-     "form": "DLDLL"
+     "form": "LDLLD"
     },
     {
      "pos": 10,
@@ -190,7 +190,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -263,18 +263,31 @@
     {
      "pos": 4,
      "team": "Neuchâtel Xamax",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 6,
-     "gf": 18,
-     "ga": 20,
-     "pts": 23,
+     "gf": 19,
+     "ga": 21,
+     "pts": 24,
      "tid": 1015,
-     "form": "DLDWW"
+     "form": "LDWWD"
     },
     {
      "pos": 5,
+     "team": "FC Wil",
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 28,
+     "ga": 29,
+     "pts": 23,
+     "tid": 2179,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 6,
      "team": "SC Kriens",
      "p": 16,
      "w": 5,
@@ -285,19 +298,6 @@
      "pts": 20,
      "tid": 2186,
      "form": "DWLLD"
-    },
-    {
-     "pos": 6,
-     "team": "FC Wil",
-     "p": 15,
-     "w": 5,
-     "d": 5,
-     "l": 5,
-     "gf": 26,
-     "ga": 29,
-     "pts": 20,
-     "tid": 2179,
-     "form": "DLWWW"
     },
     {
      "pos": 7,
@@ -314,29 +314,29 @@
     },
     {
      "pos": 8,
-     "team": "Étoile Carouge",
-     "p": 15,
-     "w": 3,
-     "d": 5,
-     "l": 7,
-     "gf": 14,
-     "ga": 22,
-     "pts": 14,
-     "tid": 6654,
-     "form": "WDDLL"
+     "team": "Rapperswil-Jona",
+     "p": 16,
+     "w": 4,
+     "d": 3,
+     "l": 9,
+     "gf": 22,
+     "ga": 34,
+     "pts": 15,
+     "tid": 2185,
+     "form": "LLWLD"
     },
     {
      "pos": 9,
-     "team": "Rapperswil-Jona",
-     "p": 15,
-     "w": 4,
-     "d": 2,
-     "l": 9,
-     "gf": 21,
-     "ga": 33,
+     "team": "Étoile Carouge",
+     "p": 16,
+     "w": 3,
+     "d": 5,
+     "l": 8,
+     "gf": 14,
+     "ga": 24,
      "pts": 14,
-     "tid": 2185,
-     "form": "DLLWL"
+     "tid": 6654,
+     "form": "DDLLL"
     },
     {
      "pos": 10,
@@ -352,7 +352,7 @@
      "form": "WLLLD"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   },
   {
    "id": "promotion-league",
@@ -843,7 +843,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-05T00:00:00.000Z",
+     "updated": "2026-12-06T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1270,7 +1270,7 @@
      ]
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }
