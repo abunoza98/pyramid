@@ -108,15 +108,15 @@
     {
      "pos": 5,
      "team": "Gil Vicente",
-     "p": 12,
+     "p": 13,
      "w": 6,
      "d": 3,
-     "l": 3,
+     "l": 4,
      "gf": 14,
-     "ga": 9,
+     "ga": 10,
      "pts": 21,
      "tid": 762,
-     "form": "WLDWW"
+     "form": "LDWWL"
     },
     {
      "pos": 6,
@@ -147,18 +147,31 @@
     {
      "pos": 8,
      "team": "Académico de Viseu",
-     "p": 12,
+     "p": 13,
      "w": 6,
      "d": 2,
-     "l": 4,
-     "gf": 16,
-     "ga": 15,
+     "l": 5,
+     "gf": 17,
+     "ga": 18,
      "pts": 20,
      "tid": 238,
-     "form": "WWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 9,
+     "team": "Famalicão",
+     "p": 13,
+     "w": 4,
+     "d": 4,
+     "l": 5,
+     "gf": 18,
+     "ga": 19,
+     "pts": 16,
+     "tid": 242,
+     "form": "WLWLW"
+    },
+    {
+     "pos": 10,
      "team": "Alverca",
      "p": 12,
      "w": 4,
@@ -171,7 +184,20 @@
      "form": "WLLDW"
     },
     {
-     "pos": 10,
+     "pos": 11,
+     "team": "Estrela da Amadora",
+     "p": 13,
+     "w": 3,
+     "d": 5,
+     "l": 5,
+     "gf": 19,
+     "ga": 23,
+     "pts": 14,
+     "tid": 15130,
+     "form": "LLLDW"
+    },
+    {
+     "pos": 12,
      "team": "Moreirense",
      "p": 12,
      "w": 4,
@@ -184,20 +210,7 @@
      "form": "LWWLL"
     },
     {
-     "pos": 11,
-     "team": "Famalicão",
-     "p": 12,
-     "w": 3,
-     "d": 4,
-     "l": 5,
-     "gf": 15,
-     "ga": 18,
-     "pts": 13,
-     "tid": 242,
-     "form": "LWLWL"
-    },
-    {
-     "pos": 12,
+     "pos": 13,
      "team": "Nacional",
      "p": 13,
      "w": 4,
@@ -210,46 +223,46 @@
      "form": "WLWWL"
     },
     {
-     "pos": 13,
-     "team": "Estrela da Amadora",
-     "p": 12,
-     "w": 2,
-     "d": 5,
-     "l": 5,
-     "gf": 18,
-     "ga": 23,
-     "pts": 11,
-     "tid": 15130,
-     "form": "LLLLD"
-    },
-    {
      "pos": 14,
      "team": "Vitória de Guimarães",
-     "p": 12,
+     "p": 13,
      "w": 2,
-     "d": 4,
+     "d": 5,
      "l": 6,
      "gf": 12,
      "ga": 13,
-     "pts": 10,
+     "pts": 11,
      "tid": 224,
-     "form": "LWDLD"
+     "form": "WDLDD"
     },
     {
      "pos": 15,
      "team": "Casa Pia",
-     "p": 12,
+     "p": 13,
      "w": 2,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 7,
-     "ga": 21,
-     "pts": 9,
+     "gf": 9,
+     "ga": 23,
+     "pts": 10,
      "tid": 4716,
-     "form": "LWLDD"
+     "form": "WLDDD"
     },
     {
      "pos": 16,
+     "team": "Rio Ave",
+     "p": 13,
+     "w": 2,
+     "d": 3,
+     "l": 8,
+     "gf": 11,
+     "ga": 26,
+     "pts": 9,
+     "tid": 226,
+     "form": "LLLDD"
+    },
+    {
+     "pos": 17,
      "team": "Marítimo",
      "p": 12,
      "w": 2,
@@ -262,30 +275,17 @@
      "form": "LLLLL"
     },
     {
-     "pos": 17,
-     "team": "Rio Ave",
-     "p": 12,
-     "w": 2,
-     "d": 2,
-     "l": 8,
-     "gf": 9,
-     "ga": 24,
-     "pts": 8,
-     "tid": 226,
-     "form": "WLLLD"
-    },
-    {
      "pos": 18,
      "team": "Estoril",
-     "p": 11,
+     "p": 12,
      "w": 0,
-     "d": 2,
+     "d": 3,
      "l": 9,
      "gf": 6,
      "ga": 23,
-     "pts": 2,
+     "pts": 3,
      "tid": 230,
-     "form": "LLLLL"
+     "form": "LLLLD"
     }
    ],
    "updated": "2026-12-06T00:00:00.000Z"
@@ -329,32 +329,45 @@
    "rows": [
     {
      "pos": 1,
-     "team": "Sporting CP B",
-     "p": 12,
-     "w": 8,
-     "d": 2,
-     "l": 2,
-     "gf": 19,
-     "ga": 10,
+     "team": "Lusitânia Lourosa",
+     "p": 13,
+     "w": 7,
+     "d": 5,
+     "l": 1,
+     "gf": 21,
+     "ga": 13,
      "pts": 26,
-     "tid": 761,
-     "form": "WWDWD"
+     "tid": 6358,
+     "form": "DLWWD"
     },
     {
      "pos": 2,
-     "team": "Lusitânia Lourosa",
-     "p": 12,
-     "w": 7,
-     "d": 4,
-     "l": 1,
-     "gf": 19,
-     "ga": 11,
-     "pts": 25,
-     "tid": 6358,
-     "form": "DDLWW"
+     "team": "Sporting CP B",
+     "p": 13,
+     "w": 8,
+     "d": 2,
+     "l": 3,
+     "gf": 21,
+     "ga": 13,
+     "pts": 26,
+     "tid": 761,
+     "form": "WDWDL"
     },
     {
      "pos": 3,
+     "team": "Benfica B",
+     "p": 13,
+     "w": 7,
+     "d": 4,
+     "l": 2,
+     "gf": 18,
+     "ga": 10,
+     "pts": 25,
+     "tid": 229,
+     "form": "WWDWD"
+    },
+    {
+     "pos": 4,
      "team": "Penafiel",
      "p": 13,
      "w": 7,
@@ -365,19 +378,6 @@
      "pts": 24,
      "tid": 235,
      "form": "WWLDD"
-    },
-    {
-     "pos": 4,
-     "team": "Benfica B",
-     "p": 12,
-     "w": 7,
-     "d": 3,
-     "l": 2,
-     "gf": 16,
-     "ga": 8,
-     "pts": 24,
-     "tid": 229,
-     "form": "DWWDW"
     },
     {
      "pos": 5,
@@ -407,6 +407,19 @@
     },
     {
      "pos": 7,
+     "team": "Farense",
+     "p": 13,
+     "w": 6,
+     "d": 3,
+     "l": 4,
+     "gf": 19,
+     "ga": 16,
+     "pts": 21,
+     "tid": 231,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 8,
      "team": "Portimonense",
      "p": 13,
      "w": 5,
@@ -417,19 +430,6 @@
      "pts": 19,
      "tid": 216,
      "form": "DWDWD"
-    },
-    {
-     "pos": 8,
-     "team": "Farense",
-     "p": 12,
-     "w": 5,
-     "d": 3,
-     "l": 4,
-     "gf": 18,
-     "ga": 16,
-     "pts": 18,
-     "tid": 231,
-     "form": "LDLLW"
     },
     {
      "pos": 9,
@@ -447,15 +447,15 @@
     {
      "pos": 10,
      "team": "Vizela",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 15,
-     "ga": 15,
+     "ga": 16,
      "pts": 16,
      "tid": 810,
-     "form": "LWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 11,
@@ -486,15 +486,15 @@
     {
      "pos": 13,
      "team": "Torreense",
-     "p": 11,
-     "w": 2,
+     "p": 12,
+     "w": 3,
      "d": 5,
      "l": 4,
-     "gf": 10,
-     "ga": 13,
-     "pts": 11,
+     "gf": 13,
+     "ga": 15,
+     "pts": 14,
      "tid": 4799,
-     "form": "LWDLD"
+     "form": "WDLDW"
     },
     {
      "pos": 14,

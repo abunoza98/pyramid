@@ -68,6 +68,19 @@
     },
     {
      "pos": 2,
+     "team": "Marseille",
+     "p": 13,
+     "w": 8,
+     "d": 0,
+     "l": 5,
+     "gf": 27,
+     "ga": 17,
+     "pts": 24,
+     "tid": 81,
+     "form": "WWLWW"
+    },
+    {
+     "pos": 3,
      "team": "Paris FC",
      "p": 13,
      "w": 7,
@@ -80,7 +93,7 @@
      "form": "WWWLD"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Lyon",
      "p": 13,
      "w": 7,
@@ -93,7 +106,7 @@
      "form": "WLWLW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Monaco",
      "p": 13,
      "w": 6,
@@ -106,7 +119,7 @@
      "form": "LDDWW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Lille",
      "p": 13,
      "w": 6,
@@ -119,46 +132,46 @@
      "form": "WWLLD"
     },
     {
-     "pos": 6,
-     "team": "Marseille",
-     "p": 12,
-     "w": 7,
-     "d": 0,
-     "l": 5,
-     "gf": 26,
-     "ga": 17,
-     "pts": 21,
-     "tid": 81,
-     "form": "WWWLW"
-    },
-    {
      "pos": 7,
      "team": "Brest",
-     "p": 12,
+     "p": 13,
      "w": 6,
      "d": 3,
-     "l": 3,
-     "gf": 20,
-     "ga": 12,
+     "l": 4,
+     "gf": 23,
+     "ga": 16,
      "pts": 21,
      "tid": 106,
-     "form": "LWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 8,
      "team": "Nice",
-     "p": 12,
+     "p": 13,
      "w": 6,
      "d": 2,
-     "l": 4,
+     "l": 5,
      "gf": 21,
-     "ga": 16,
+     "ga": 17,
      "pts": 20,
      "tid": 84,
-     "form": "WWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 9,
+     "team": "Rennes",
+     "p": 13,
+     "w": 6,
+     "d": 2,
+     "l": 5,
+     "gf": 28,
+     "ga": 28,
+     "pts": 20,
+     "tid": 94,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 10,
      "team": "Lorient",
      "p": 13,
      "w": 5,
@@ -171,7 +184,7 @@
      "form": "LWDLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Lens",
      "p": 13,
      "w": 5,
@@ -184,7 +197,7 @@
      "form": "LLDWL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Toulouse",
      "p": 13,
      "w": 4,
@@ -195,19 +208,6 @@
      "pts": 17,
      "tid": 96,
      "form": "LWDWL"
-    },
-    {
-     "pos": 12,
-     "team": "Rennes",
-     "p": 12,
-     "w": 5,
-     "d": 2,
-     "l": 5,
-     "gf": 24,
-     "ga": 25,
-     "pts": 17,
-     "tid": 94,
-     "form": "WLLDL"
     },
     {
      "pos": 13,

@@ -49,6 +49,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Borussia Dortmund",
+     "p": 12,
+     "w": 8,
+     "d": 3,
+     "l": 1,
+     "gf": 19,
+     "ga": 9,
+     "pts": 27,
+     "tid": 165,
+     "form": "DWWLW"
+    },
+    {
+     "pos": 2,
      "team": "Bayern Munich",
      "p": 12,
      "w": 7,
@@ -61,7 +74,7 @@
      "form": "DWDDW"
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "Bayer Leverkusen",
      "p": 12,
      "w": 8,
@@ -74,7 +87,7 @@
      "form": "LWWWW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "SC Freiburg",
      "p": 12,
      "w": 7,
@@ -85,19 +98,6 @@
      "pts": 24,
      "tid": 160,
      "form": "WWWDD"
-    },
-    {
-     "pos": 4,
-     "team": "Borussia Dortmund",
-     "p": 11,
-     "w": 7,
-     "d": 3,
-     "l": 1,
-     "gf": 18,
-     "ga": 9,
-     "pts": 24,
-     "tid": 165,
-     "form": "WDWWL"
     },
     {
      "pos": 5,
@@ -166,6 +166,19 @@
     },
     {
      "pos": 10,
+     "team": "SV Elversberg",
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 22,
+     "ga": 26,
+     "pts": 16,
+     "tid": 1660,
+     "form": "WLLLW"
+    },
+    {
+     "pos": 11,
      "team": "Hamburger SV",
      "p": 12,
      "w": 5,
@@ -178,20 +191,20 @@
      "form": "LWLDW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "VfB Stuttgart",
-     "p": 11,
+     "p": 12,
      "w": 4,
      "d": 2,
-     "l": 5,
-     "gf": 17,
-     "ga": 17,
+     "l": 6,
+     "gf": 19,
+     "ga": 22,
      "pts": 14,
      "tid": 172,
-     "form": "LWWDD"
+     "form": "WWDDL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "1. FC Köln",
      "p": 12,
      "w": 3,
@@ -204,7 +217,7 @@
      "form": "DLDWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "SC Paderborn",
      "p": 12,
      "w": 3,
@@ -217,7 +230,7 @@
      "form": "DDLWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "TSG Hoffenheim",
      "p": 12,
      "w": 4,
@@ -230,30 +243,17 @@
      "form": "LWLLD"
     },
     {
-     "pos": 15,
-     "team": "SV Elversberg",
-     "p": 11,
-     "w": 4,
-     "d": 1,
-     "l": 6,
-     "gf": 17,
-     "ga": 24,
-     "pts": 13,
-     "tid": 1660,
-     "form": "LWLLL"
-    },
-    {
      "pos": 16,
      "team": "Schalke 04",
-     "p": 11,
+     "p": 12,
      "w": 1,
      "d": 4,
-     "l": 6,
+     "l": 7,
      "gf": 6,
-     "ga": 19,
+     "ga": 20,
      "pts": 7,
      "tid": 174,
-     "form": "DLLDL"
+     "form": "LLDLL"
     },
     {
      "pos": 17,
@@ -629,18 +629,31 @@
     {
      "pos": 4,
      "team": "Alemannia Aachen",
-     "p": 15,
-     "w": 8,
+     "p": 16,
+     "w": 9,
      "d": 2,
      "l": 5,
-     "gf": 23,
-     "ga": 19,
-     "pts": 26,
+     "gf": 28,
+     "ga": 20,
+     "pts": 29,
      "tid": 4259,
-     "form": "WWLWW"
+     "form": "WLWWW"
     },
     {
      "pos": 5,
+     "team": "TSG Hoffenheim II",
+     "p": 16,
+     "w": 8,
+     "d": 1,
+     "l": 7,
+     "gf": 28,
+     "ga": 23,
+     "pts": 25,
+     "tid": 9364,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 6,
      "team": "Hansa Rostock",
      "p": 16,
      "w": 7,
@@ -653,7 +666,7 @@
      "form": "LWLWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Wehen Wiesbaden",
      "p": 16,
      "w": 6,
@@ -666,30 +679,17 @@
      "form": "WWLDD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "1. FC Saarbrücken",
-     "p": 15,
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
-     "gf": 33,
-     "ga": 28,
+     "l": 7,
+     "gf": 34,
+     "ga": 30,
      "pts": 23,
      "tid": 1639,
-     "form": "LWLWL"
-    },
-    {
-     "pos": 8,
-     "team": "TSG Hoffenheim II",
-     "p": 15,
-     "w": 7,
-     "d": 1,
-     "l": 7,
-     "gf": 26,
-     "ga": 22,
-     "pts": 22,
-     "tid": 9364,
-     "form": "LLWWL"
+     "form": "WLWLL"
     },
     {
      "pos": 9,
@@ -837,15 +837,15 @@
     {
      "pos": 20,
      "team": "TSV Havelse",
-     "p": 15,
+     "p": 16,
      "w": 2,
      "d": 4,
-     "l": 9,
-     "gf": 18,
-     "ga": 37,
+     "l": 10,
+     "gf": 19,
+     "ga": 42,
      "pts": 10,
      "tid": 9342,
-     "form": "WDLLL"
+     "form": "DLLLL"
     }
    ],
    "updated": "2026-12-06T00:00:00.000Z"

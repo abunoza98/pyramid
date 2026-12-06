@@ -332,15 +332,15 @@
     {
      "pos": 2,
      "team": "NAC Breda",
-     "p": 17,
+     "p": 18,
      "w": 10,
      "d": 4,
-     "l": 3,
+     "l": 4,
      "gf": 39,
-     "ga": 25,
+     "ga": 26,
      "pts": 34,
      "tid": 203,
-     "form": "WDWWW"
+     "form": "DWWWL"
     },
     {
      "pos": 3,
@@ -396,6 +396,19 @@
     },
     {
      "pos": 7,
+     "team": "FC Volendam",
+     "p": 17,
+     "w": 8,
+     "d": 1,
+     "l": 8,
+     "gf": 36,
+     "ga": 29,
+     "pts": 25,
+     "tid": 416,
+     "form": "LWLLW"
+    },
+    {
+     "pos": 8,
      "team": "Emmen",
      "p": 17,
      "w": 8,
@@ -408,7 +421,7 @@
      "form": "LLLLL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "De Graafschap",
      "p": 17,
      "w": 7,
@@ -421,7 +434,20 @@
      "form": "WLWWW"
     },
     {
-     "pos": 9,
+     "pos": 10,
+     "team": "Jong Ajax",
+     "p": 18,
+     "w": 6,
+     "d": 6,
+     "l": 6,
+     "gf": 33,
+     "ga": 37,
+     "pts": 24,
+     "tid": 425,
+     "form": "WWWDD"
+    },
+    {
+     "pos": 11,
      "team": "RKC Waalwijk",
      "p": 17,
      "w": 5,
@@ -434,7 +460,7 @@
      "form": "LDWLW"
     },
     {
-     "pos": 10,
+     "pos": 12,
      "team": "TOP Oss",
      "p": 17,
      "w": 7,
@@ -447,43 +473,17 @@
      "form": "LDWWW"
     },
     {
-     "pos": 11,
-     "team": "Jong Ajax",
-     "p": 17,
-     "w": 6,
-     "d": 5,
-     "l": 6,
-     "gf": 31,
-     "ga": 35,
-     "pts": 23,
-     "tid": 425,
-     "form": "DWWWD"
-    },
-    {
-     "pos": 12,
-     "team": "FC Volendam",
-     "p": 16,
-     "w": 7,
-     "d": 1,
-     "l": 8,
-     "gf": 35,
-     "ga": 29,
-     "pts": 22,
-     "tid": 416,
-     "form": "WLWLL"
-    },
-    {
      "pos": 13,
      "team": "FC Den Bosch",
-     "p": 17,
+     "p": 18,
      "w": 6,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 27,
-     "ga": 32,
-     "pts": 22,
+     "gf": 29,
+     "ga": 34,
+     "pts": 23,
      "tid": 421,
-     "form": "WDLWL"
+     "form": "DLWLD"
     },
     {
      "pos": 14,

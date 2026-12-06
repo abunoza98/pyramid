@@ -80,6 +80,19 @@
     },
     {
      "pos": 5,
+     "team": "Sturm Graz",
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 24,
+     "ga": 20,
+     "pts": 22,
+     "tid": 637,
+     "form": "DLLLW"
+    },
+    {
+     "pos": 6,
      "team": "TSV Hartberg",
      "p": 15,
      "w": 6,
@@ -90,19 +103,6 @@
      "pts": 21,
      "tid": 1072,
      "form": "WWLDL"
-    },
-    {
-     "pos": 6,
-     "team": "Sturm Graz",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 23,
-     "ga": 20,
-     "pts": 19,
-     "tid": 637,
-     "form": "DDLLL"
     },
     {
      "pos": 7,
@@ -133,15 +133,15 @@
     {
      "pos": 9,
      "team": "Austria Wien",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 2,
-     "l": 8,
+     "l": 9,
      "gf": 16,
-     "ga": 24,
+     "ga": 25,
      "pts": 14,
      "tid": 601,
-     "form": "LLDWW"
+     "form": "LDWWL"
     },
     {
      "pos": 10,

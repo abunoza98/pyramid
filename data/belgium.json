@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-06T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -348,28 +348,28 @@
     {
      "pos": 2,
      "team": "Dender",
-     "p": 11,
-     "w": 7,
+     "p": 12,
+     "w": 8,
      "d": 2,
      "l": 2,
-     "gf": 16,
-     "ga": 6,
-     "pts": 23,
+     "gf": 18,
+     "ga": 7,
+     "pts": 26,
      "tid": 6215,
-     "form": "WDLDW"
+     "form": "DLDWW"
     },
     {
      "pos": 3,
      "team": "AS Eupen",
-     "p": 11,
-     "w": 6,
+     "p": 12,
+     "w": 7,
      "d": 2,
      "l": 3,
-     "gf": 21,
-     "ga": 14,
-     "pts": 20,
+     "gf": 24,
+     "ga": 16,
+     "pts": 23,
      "tid": 739,
-     "form": "LLWDD"
+     "form": "LWDDW"
     },
     {
      "pos": 4,
@@ -504,31 +504,31 @@
     {
      "pos": 14,
      "team": "Anderlecht II",
-     "p": 11,
+     "p": 12,
      "w": 3,
      "d": 1,
-     "l": 7,
-     "gf": 17,
-     "ga": 19,
+     "l": 8,
+     "gf": 18,
+     "ga": 21,
      "pts": 10,
      "tid": 19046,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 15,
      "team": "Seraing United",
-     "p": 11,
+     "p": 12,
      "w": 2,
      "d": 3,
-     "l": 6,
-     "gf": 13,
-     "ga": 18,
+     "l": 7,
+     "gf": 15,
+     "ga": 21,
      "pts": 9,
      "tid": 10244,
-     "form": "LWWLD"
+     "form": "WWLDL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-06T00:00:00.000Z"
   }
  ]
 }

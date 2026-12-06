@@ -62,18 +62,31 @@
     {
      "pos": 3,
      "team": "FC Sion",
-     "p": 15,
+     "p": 16,
      "w": 9,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 31,
-     "ga": 19,
-     "pts": 29,
+     "gf": 33,
+     "ga": 21,
+     "pts": 30,
      "tid": 630,
-     "form": "WDWWL"
+     "form": "DWWLD"
     },
     {
      "pos": 4,
+     "team": "FC St. Gallen",
+     "p": 16,
+     "w": 8,
+     "d": 2,
+     "l": 6,
+     "gf": 29,
+     "ga": 27,
+     "pts": 26,
+     "tid": 1011,
+     "form": "WWDLW"
+    },
+    {
+     "pos": 5,
      "team": "FC Zürich",
      "p": 16,
      "w": 6,
@@ -84,19 +97,6 @@
      "pts": 24,
      "tid": 783,
      "form": "WDDDD"
-    },
-    {
-     "pos": 5,
-     "team": "FC St. Gallen",
-     "p": 15,
-     "w": 7,
-     "d": 2,
-     "l": 6,
-     "gf": 26,
-     "ga": 26,
-     "pts": 23,
-     "tid": 1011,
-     "form": "LWWDL"
     },
     {
      "pos": 6,
@@ -153,15 +153,15 @@
     {
      "pos": 10,
      "team": "Grasshopper Club",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 5,
-     "l": 7,
-     "gf": 19,
-     "ga": 32,
+     "l": 8,
+     "gf": 20,
+     "ga": 35,
      "pts": 14,
      "tid": 1013,
-     "form": "DDDLW"
+     "form": "DDLWL"
     },
     {
      "pos": 11,
@@ -179,15 +179,15 @@
     {
      "pos": 12,
      "team": "Lausanne-Sport",
-     "p": 15,
+     "p": 16,
      "w": 1,
-     "d": 6,
+     "d": 7,
      "l": 8,
-     "gf": 14,
-     "ga": 25,
-     "pts": 9,
+     "gf": 16,
+     "ga": 27,
+     "pts": 10,
      "tid": 1014,
-     "form": "LLDDD"
+     "form": "LDDDD"
     }
    ],
    "updated": "2026-12-06T00:00:00.000Z"

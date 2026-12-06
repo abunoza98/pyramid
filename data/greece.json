@@ -41,13 +41,13 @@
     {
      "pos": 1,
      "team": "Panathinaikos",
-     "p": 12,
-     "w": 11,
+     "p": 13,
+     "w": 12,
      "d": 0,
      "l": 1,
-     "gf": 28,
+     "gf": 30,
      "ga": 5,
-     "pts": 33,
+     "pts": 36,
      "tid": 617,
      "form": "WWWWW"
     },
@@ -80,44 +80,57 @@
     {
      "pos": 4,
      "team": "PAOK",
-     "p": 12,
-     "w": 7,
+     "p": 13,
+     "w": 8,
      "d": 1,
      "l": 4,
-     "gf": 25,
+     "gf": 27,
      "ga": 16,
-     "pts": 22,
+     "pts": 25,
      "tid": 619,
-     "form": "LWDWL"
+     "form": "WDWLW"
     },
     {
      "pos": 5,
-     "team": "Aris",
-     "p": 12,
+     "team": "OFI Crete",
+     "p": 13,
      "w": 7,
-     "d": 1,
+     "d": 2,
      "l": 4,
      "gf": 17,
-     "ga": 19,
-     "pts": 22,
-     "tid": 1123,
-     "form": "WLWWL"
+     "ga": 14,
+     "pts": 23,
+     "tid": 1124,
+     "form": "WDLWW"
     },
     {
      "pos": 6,
-     "team": "OFI Crete",
-     "p": 12,
-     "w": 6,
-     "d": 2,
-     "l": 4,
-     "gf": 15,
-     "ga": 14,
-     "pts": 20,
-     "tid": 1124,
-     "form": "WWDLW"
+     "team": "Aris",
+     "p": 13,
+     "w": 7,
+     "d": 1,
+     "l": 5,
+     "gf": 17,
+     "ga": 21,
+     "pts": 22,
+     "tid": 1123,
+     "form": "LWWLL"
     },
     {
      "pos": 7,
+     "team": "Kifisia",
+     "p": 13,
+     "w": 5,
+     "d": 3,
+     "l": 5,
+     "gf": 21,
+     "ga": 22,
+     "pts": 18,
+     "tid": 5050,
+     "form": "LWLDW"
+    },
+    {
+     "pos": 8,
      "team": "Kalamata",
      "p": 13,
      "w": 4,
@@ -130,30 +143,17 @@
      "form": "DDLDW"
     },
     {
-     "pos": 8,
-     "team": "Kifisia",
-     "p": 12,
-     "w": 4,
-     "d": 3,
-     "l": 5,
-     "gf": 17,
-     "ga": 21,
-     "pts": 15,
-     "tid": 5050,
-     "form": "WLWLD"
-    },
-    {
      "pos": 9,
      "team": "Iraklis 1908",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 16,
-     "ga": 20,
+     "ga": 22,
      "pts": 13,
      "tid": 17991,
-     "form": "LDLLW"
+     "form": "DLLWL"
     },
     {
      "pos": 10,
@@ -171,15 +171,15 @@
     {
      "pos": 11,
      "team": "Asteras Tripolis",
-     "p": 12,
+     "p": 13,
      "w": 1,
      "d": 5,
-     "l": 6,
-     "gf": 9,
-     "ga": 19,
+     "l": 7,
+     "gf": 10,
+     "ga": 23,
      "pts": 8,
      "tid": 955,
-     "form": "DLDLD"
+     "form": "LDLDL"
     },
     {
      "pos": 12,
@@ -210,16 +210,16 @@
     {
      "pos": 14,
      "team": "Volos",
-     "p": 12,
+     "p": 13,
      "w": 0,
      "d": 4,
-     "l": 8,
+     "l": 9,
      "gf": 7,
-     "ga": 20,
+     "ga": 22,
      "pts": 1,
      "ded": 3,
      "tid": 2110,
-     "form": "LLLLD"
+     "form": "LLLDL"
     }
    ],
    "updated": "2026-12-06T00:00:00.000Z"

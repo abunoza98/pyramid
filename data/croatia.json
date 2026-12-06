@@ -52,6 +52,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Dinamo Zagreb",
+     "p": 16,
+     "w": 12,
+     "d": 1,
+     "l": 3,
+     "gf": 43,
+     "ga": 18,
+     "pts": 37,
+     "tid": 620,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "Hajduk Split",
      "p": 15,
      "w": 11,
@@ -64,33 +77,33 @@
      "form": "DWWWW"
     },
     {
-     "pos": 2,
-     "team": "Dinamo Zagreb",
-     "p": 15,
-     "w": 11,
-     "d": 1,
-     "l": 3,
-     "gf": 36,
-     "ga": 18,
-     "pts": 34,
-     "tid": 620,
-     "form": "LWWWW"
-    },
-    {
      "pos": 3,
-     "team": "Osijek",
-     "p": 15,
-     "w": 7,
-     "d": 2,
-     "l": 6,
-     "gf": 23,
-     "ga": 19,
+     "team": "Varaždin",
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 20,
+     "ga": 16,
      "pts": 23,
-     "tid": 616,
-     "form": "LWLLW"
+     "tid": 1483,
+     "form": "DLWLD"
     },
     {
      "pos": 4,
+     "team": "Osijek",
+     "p": 16,
+     "w": 7,
+     "d": 2,
+     "l": 7,
+     "gf": 23,
+     "ga": 26,
+     "pts": 23,
+     "tid": 616,
+     "form": "WLLWL"
+    },
+    {
+     "pos": 5,
      "team": "Istra 1961",
      "p": 15,
      "w": 6,
@@ -101,19 +114,6 @@
      "pts": 22,
      "tid": 1016,
      "form": "DWWLW"
-    },
-    {
-     "pos": 5,
-     "team": "Varaždin",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 20,
-     "ga": 16,
-     "pts": 22,
-     "tid": 1483,
-     "form": "LDLWL"
     },
     {
      "pos": 6,
@@ -170,15 +170,15 @@
     {
      "pos": 10,
      "team": "Gorica",
-     "p": 15,
+     "p": 16,
      "w": 1,
-     "d": 4,
+     "d": 5,
      "l": 10,
      "gf": 10,
      "ga": 30,
-     "pts": 7,
+     "pts": 8,
      "tid": 1068,
-     "form": "DLLLL"
+     "form": "LLLLD"
     }
    ],
    "updated": "2026-12-06T00:00:00.000Z"
