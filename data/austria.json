@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -29,15 +29,15 @@
     {
      "pos": 1,
      "team": "Rapid Wien",
-     "p": 14,
+     "p": 15,
      "w": 13,
      "d": 0,
-     "l": 1,
+     "l": 2,
      "gf": 45,
-     "ga": 11,
+     "ga": 12,
      "pts": 39,
      "tid": 781,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 2,
@@ -55,28 +55,28 @@
     {
      "pos": 3,
      "team": "LASK",
-     "p": 14,
-     "w": 9,
+     "p": 15,
+     "w": 10,
      "d": 2,
      "l": 3,
-     "gf": 33,
+     "gf": 34,
      "ga": 17,
-     "pts": 29,
+     "pts": 32,
      "tid": 1026,
-     "form": "LWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 4,
      "team": "TSV Hartberg",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 3,
-     "l": 5,
-     "gf": 24,
-     "ga": 21,
+     "l": 6,
+     "gf": 25,
+     "ga": 23,
      "pts": 21,
      "tid": 1072,
-     "form": "WWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 5,
@@ -159,15 +159,15 @@
     {
      "pos": 11,
      "team": "Grazer AK",
-     "p": 14,
-     "w": 2,
+     "p": 15,
+     "w": 3,
      "d": 4,
      "l": 8,
-     "gf": 11,
-     "ga": 35,
-     "pts": 10,
+     "gf": 13,
+     "ga": 36,
+     "pts": 13,
      "tid": 4256,
-     "form": "DLLLL"
+     "form": "LLLLW"
     },
     {
      "pos": 12,
@@ -183,7 +183,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -220,28 +220,28 @@
     {
      "pos": 1,
      "team": "Blau-Weiß Linz",
-     "p": 14,
-     "w": 12,
+     "p": 15,
+     "w": 13,
      "d": 1,
      "l": 1,
-     "gf": 43,
+     "gf": 46,
      "ga": 8,
-     "pts": 37,
+     "pts": 40,
      "tid": 1394,
      "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "First Vienna",
-     "p": 14,
-     "w": 10,
+     "p": 15,
+     "w": 11,
      "d": 2,
      "l": 2,
-     "gf": 25,
-     "ga": 17,
-     "pts": 32,
+     "gf": 28,
+     "ga": 18,
+     "pts": 35,
      "tid": 4990,
-     "form": "WLDWW"
+     "form": "LDWWW"
     },
     {
      "pos": 3,
@@ -271,6 +271,19 @@
     },
     {
      "pos": 5,
+     "team": "Wacker Innsbruck",
+     "p": 15,
+     "w": 7,
+     "d": 2,
+     "l": 6,
+     "gf": 23,
+     "ga": 17,
+     "pts": 23,
+     "tid": 1073,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 6,
      "team": "Voitsberg",
      "p": 14,
      "w": 6,
@@ -283,7 +296,7 @@
      "form": "WLWWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "SKU Amstetten",
      "p": 15,
      "w": 5,
@@ -296,7 +309,7 @@
      "form": "LLDLW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Floridsdorfer AC",
      "p": 14,
      "w": 6,
@@ -307,19 +320,6 @@
      "pts": 20,
      "tid": 1395,
      "form": "LDLWW"
-    },
-    {
-     "pos": 8,
-     "team": "Wacker Innsbruck",
-     "p": 14,
-     "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 19,
-     "ga": 16,
-     "pts": 20,
-     "tid": 1073,
-     "form": "LLWWL"
     },
     {
      "pos": 9,
@@ -337,28 +337,28 @@
     {
      "pos": 10,
      "team": "Schwarz-Weiß Bregenz",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 18,
-     "ga": 19,
+     "ga": 22,
      "pts": 19,
      "tid": 8259,
-     "form": "DWDLW"
+     "form": "WDLWL"
     },
     {
      "pos": 11,
      "team": "Austria Salzburg",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 1,
-     "l": 7,
+     "l": 8,
      "gf": 23,
-     "ga": 22,
+     "ga": 24,
      "pts": 19,
      "tid": 5000,
-     "form": "LWLLL"
+     "form": "WLLLL"
     },
     {
      "pos": 12,
@@ -389,44 +389,44 @@
     {
      "pos": 14,
      "team": "SV Kapfenberg",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 2,
-     "l": 8,
-     "gf": 17,
-     "ga": 26,
+     "l": 9,
+     "gf": 18,
+     "ga": 29,
      "pts": 14,
      "tid": 1401,
-     "form": "DDLWW"
+     "form": "DLWWL"
     },
     {
      "pos": 15,
      "team": "Rapid Wien II",
-     "p": 14,
-     "w": 2,
+     "p": 15,
+     "w": 3,
      "d": 2,
      "l": 10,
-     "gf": 14,
+     "gf": 16,
      "ga": 33,
-     "pts": 8,
+     "pts": 11,
      "tid": 8247,
-     "form": "LLDLL"
+     "form": "LDLLW"
     },
     {
      "pos": 16,
      "team": "WSPG Wels",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 2,
-     "l": 10,
-     "gf": 15,
-     "ga": 33,
+     "l": 11,
+     "gf": 16,
+     "ga": 37,
      "pts": 8,
      "tid": 22213,
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   },
   {
    "id": "regionalliga",

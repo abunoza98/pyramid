@@ -36,28 +36,28 @@
     {
      "pos": 1,
      "team": "Lugano",
-     "p": 15,
+     "p": 16,
      "w": 12,
-     "d": 2,
+     "d": 3,
      "l": 1,
-     "gf": 40,
-     "ga": 18,
-     "pts": 38,
+     "gf": 41,
+     "ga": 19,
+     "pts": 39,
      "tid": 606,
-     "form": "WWLWD"
+     "form": "WLWDD"
     },
     {
      "pos": 2,
      "team": "BSC Young Boys",
-     "p": 15,
-     "w": 10,
+     "p": 16,
+     "w": 11,
      "d": 4,
      "l": 1,
-     "gf": 45,
+     "gf": 46,
      "ga": 27,
-     "pts": 34,
+     "pts": 37,
      "tid": 565,
-     "form": "WLWWW"
+     "form": "LWWWW"
     },
     {
      "pos": 3,
@@ -74,6 +74,19 @@
     },
     {
      "pos": 4,
+     "team": "FC Zürich",
+     "p": 16,
+     "w": 6,
+     "d": 6,
+     "l": 4,
+     "gf": 30,
+     "ga": 31,
+     "pts": 24,
+     "tid": 783,
+     "form": "WDDDD"
+    },
+    {
+     "pos": 5,
      "team": "FC St. Gallen",
      "p": 15,
      "w": 7,
@@ -84,19 +97,6 @@
      "pts": 23,
      "tid": 1011,
      "form": "LWWDL"
-    },
-    {
-     "pos": 5,
-     "team": "FC Zürich",
-     "p": 15,
-     "w": 6,
-     "d": 5,
-     "l": 4,
-     "gf": 29,
-     "ga": 30,
-     "pts": 23,
-     "tid": 783,
-     "form": "WWDDD"
     },
     {
      "pos": 6,
@@ -114,28 +114,28 @@
     {
      "pos": 7,
      "team": "FC Luzern",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 25,
-     "ga": 30,
-     "pts": 17,
+     "gf": 28,
+     "ga": 33,
+     "pts": 18,
      "tid": 644,
-     "form": "LDLWD"
+     "form": "DLWDD"
     },
     {
      "pos": 8,
      "team": "Thun",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 2,
+     "d": 3,
      "l": 8,
-     "gf": 31,
-     "ga": 40,
-     "pts": 17,
+     "gf": 34,
+     "ga": 43,
+     "pts": 18,
      "tid": 1012,
-     "form": "LWDLW"
+     "form": "WDLWD"
     },
     {
      "pos": 9,
@@ -166,15 +166,15 @@
     {
      "pos": 11,
      "team": "FC Vaduz",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 3,
-     "l": 9,
+     "l": 10,
      "gf": 28,
-     "ga": 33,
+     "ga": 34,
      "pts": 12,
      "tid": 660,
-     "form": "LDLDD"
+     "form": "DLDDL"
     },
     {
      "pos": 12,
@@ -224,41 +224,41 @@
     {
      "pos": 1,
      "team": "Stade Lausanne-Ouchy",
-     "p": 15,
+     "p": 16,
      "w": 11,
      "d": 4,
-     "l": 0,
+     "l": 1,
      "gf": 33,
-     "ga": 7,
+     "ga": 9,
      "pts": 37,
      "tid": 4269,
-     "form": "DWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 2,
      "team": "FC Winterthur",
-     "p": 15,
-     "w": 8,
+     "p": 16,
+     "w": 9,
      "d": 4,
      "l": 3,
-     "gf": 34,
+     "gf": 36,
      "ga": 16,
-     "pts": 28,
+     "pts": 31,
      "tid": 2180,
-     "form": "WWDLW"
+     "form": "WDLWW"
     },
     {
      "pos": 3,
      "team": "Yverdon Sport",
-     "p": 15,
-     "w": 7,
+     "p": 16,
+     "w": 8,
      "d": 5,
      "l": 3,
-     "gf": 27,
+     "gf": 28,
      "ga": 18,
-     "pts": 26,
+     "pts": 29,
      "tid": 6653,
-     "form": "WLDWL"
+     "form": "LDWLW"
     },
     {
      "pos": 4,
@@ -302,15 +302,15 @@
     {
      "pos": 7,
      "team": "FC Aarau",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "gf": 22,
-     "ga": 26,
+     "ga": 27,
      "pts": 18,
      "tid": 2177,
-     "form": "LWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 8,

@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-04T00:00:00.000Z",
+ "updated": "2026-12-05T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -373,6 +373,19 @@
     },
     {
      "pos": 4,
+     "team": "Francs Borains",
+     "p": 12,
+     "w": 6,
+     "d": 2,
+     "l": 4,
+     "gf": 15,
+     "ga": 16,
+     "pts": 20,
+     "tid": 5805,
+     "form": "WWLDD"
+    },
+    {
+     "pos": 5,
      "team": "Patro Eisden",
      "p": 12,
      "w": 6,
@@ -385,30 +398,17 @@
      "form": "WWWDW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Sporting Hasselt",
-     "p": 11,
+     "p": 12,
      "w": 6,
      "d": 1,
-     "l": 4,
-     "gf": 19,
-     "ga": 17,
+     "l": 5,
+     "gf": 21,
+     "ga": 20,
      "pts": 19,
      "tid": 5931,
-     "form": "WWLDW"
-    },
-    {
-     "pos": 6,
-     "team": "Francs Borains",
-     "p": 11,
-     "w": 6,
-     "d": 1,
-     "l": 4,
-     "gf": 13,
-     "ga": 14,
-     "pts": 19,
-     "tid": 5805,
-     "form": "LWWLD"
+     "form": "WLDWL"
     },
     {
      "pos": 7,
@@ -451,6 +451,19 @@
     },
     {
      "pos": 10,
+     "team": "Lierse",
+     "p": 12,
+     "w": 4,
+     "d": 2,
+     "l": 6,
+     "gf": 14,
+     "ga": 18,
+     "pts": 14,
+     "tid": 6219,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 11,
      "team": "Club Brugge II",
      "p": 11,
      "w": 3,
@@ -461,19 +474,6 @@
      "pts": 13,
      "tid": 14130,
      "form": "DLLDW"
-    },
-    {
-     "pos": 11,
-     "team": "Lierse",
-     "p": 11,
-     "w": 3,
-     "d": 2,
-     "l": 6,
-     "gf": 11,
-     "ga": 16,
-     "pts": 11,
-     "tid": 6219,
-     "form": "LLLWL"
     },
     {
      "pos": 12,
@@ -490,6 +490,19 @@
     },
     {
      "pos": 13,
+     "team": "Genk II",
+     "p": 13,
+     "w": 2,
+     "d": 5,
+     "l": 6,
+     "gf": 17,
+     "ga": 29,
+     "pts": 11,
+     "tid": 19045,
+     "form": "DDLLD"
+    },
+    {
+     "pos": 14,
      "team": "Anderlecht II",
      "p": 11,
      "w": 3,
@@ -500,19 +513,6 @@
      "pts": 10,
      "tid": 19046,
      "form": "LWWLW"
-    },
-    {
-     "pos": 14,
-     "team": "Genk II",
-     "p": 12,
-     "w": 2,
-     "d": 4,
-     "l": 6,
-     "gf": 15,
-     "ga": 27,
-     "pts": 10,
-     "tid": 19045,
-     "form": "DDDLL"
     },
     {
      "pos": 15,
@@ -528,7 +528,7 @@
      "form": "LWWLD"
     }
    ],
-   "updated": "2026-12-04T00:00:00.000Z"
+   "updated": "2026-12-05T00:00:00.000Z"
   }
  ]
 }

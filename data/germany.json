@@ -62,6 +62,32 @@
     },
     {
      "pos": 2,
+     "team": "Bayer Leverkusen",
+     "p": 12,
+     "w": 8,
+     "d": 1,
+     "l": 3,
+     "gf": 29,
+     "ga": 19,
+     "pts": 25,
+     "tid": 168,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 3,
+     "team": "SC Freiburg",
+     "p": 12,
+     "w": 7,
+     "d": 3,
+     "l": 2,
+     "gf": 24,
+     "ga": 13,
+     "pts": 24,
+     "tid": 160,
+     "form": "WWWDD"
+    },
+    {
+     "pos": 4,
      "team": "Borussia Dortmund",
      "p": 11,
      "w": 7,
@@ -74,85 +100,85 @@
      "form": "WDWWL"
     },
     {
-     "pos": 3,
-     "team": "SC Freiburg",
-     "p": 11,
-     "w": 7,
-     "d": 2,
-     "l": 2,
-     "gf": 23,
-     "ga": 12,
-     "pts": 23,
-     "tid": 160,
-     "form": "LWWWD"
-    },
-    {
-     "pos": 4,
+     "pos": 5,
      "team": "RB Leipzig",
-     "p": 11,
+     "p": 12,
      "w": 7,
      "d": 1,
-     "l": 3,
-     "gf": 34,
-     "ga": 16,
+     "l": 4,
+     "gf": 35,
+     "ga": 19,
      "pts": 22,
      "tid": 173,
-     "form": "WWWWD"
-    },
-    {
-     "pos": 5,
-     "team": "Bayer Leverkusen",
-     "p": 11,
-     "w": 7,
-     "d": 1,
-     "l": 3,
-     "gf": 26,
-     "ga": 18,
-     "pts": 22,
-     "tid": 168,
-     "form": "LLWWW"
+     "form": "WWWDL"
     },
     {
      "pos": 6,
      "team": "Werder Bremen",
-     "p": 11,
+     "p": 12,
      "w": 5,
      "d": 4,
-     "l": 2,
-     "gf": 24,
-     "ga": 18,
+     "l": 3,
+     "gf": 25,
+     "ga": 20,
      "pts": 19,
      "tid": 162,
-     "form": "WWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 7,
      "team": "Eintracht Frankfurt",
-     "p": 11,
-     "w": 4,
+     "p": 12,
+     "w": 5,
      "d": 4,
      "l": 3,
-     "gf": 18,
-     "ga": 22,
-     "pts": 16,
+     "gf": 20,
+     "ga": 23,
+     "pts": 19,
      "tid": 169,
-     "form": "LWDWD"
+     "form": "WDWDW"
     },
     {
      "pos": 8,
      "team": "FC Augsburg",
-     "p": 11,
-     "w": 4,
+     "p": 12,
+     "w": 5,
      "d": 3,
      "l": 4,
-     "gf": 27,
+     "gf": 29,
      "ga": 21,
-     "pts": 15,
+     "pts": 18,
      "tid": 170,
-     "form": "DLLWW"
+     "form": "LLWWW"
     },
     {
      "pos": 9,
+     "team": "Mainz 05",
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 24,
+     "ga": 24,
+     "pts": 16,
+     "tid": 164,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 10,
+     "team": "Hamburger SV",
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 12,
+     "ga": 25,
+     "pts": 16,
+     "tid": 175,
+     "form": "LWLDW"
+    },
+    {
+     "pos": 11,
      "team": "VfB Stuttgart",
      "p": 11,
      "w": 4,
@@ -165,20 +191,20 @@
      "form": "LWWDD"
     },
     {
-     "pos": 10,
+     "pos": 12,
      "team": "1. FC Köln",
-     "p": 11,
+     "p": 12,
      "w": 3,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 16,
-     "ga": 15,
+     "ga": 17,
      "pts": 13,
      "tid": 192,
-     "form": "DDLDW"
+     "form": "DLDWL"
     },
     {
-     "pos": 11,
+     "pos": 13,
      "team": "SC Paderborn",
      "p": 12,
      "w": 3,
@@ -191,20 +217,20 @@
      "form": "DDLWL"
     },
     {
-     "pos": 12,
-     "team": "Mainz 05",
-     "p": 11,
+     "pos": 14,
+     "team": "TSG Hoffenheim",
+     "p": 12,
      "w": 4,
      "d": 1,
-     "l": 6,
-     "gf": 21,
+     "l": 7,
+     "gf": 17,
      "ga": 23,
      "pts": 13,
-     "tid": 164,
-     "form": "LLLLW"
+     "tid": 167,
+     "form": "LWLLD"
     },
     {
-     "pos": 13,
+     "pos": 15,
      "team": "SV Elversberg",
      "p": 11,
      "w": 4,
@@ -215,32 +241,6 @@
      "pts": 13,
      "tid": 1660,
      "form": "LWLLL"
-    },
-    {
-     "pos": 14,
-     "team": "Hamburger SV",
-     "p": 11,
-     "w": 4,
-     "d": 1,
-     "l": 6,
-     "gf": 10,
-     "ga": 24,
-     "pts": 13,
-     "tid": 175,
-     "form": "LLWLD"
-    },
-    {
-     "pos": 15,
-     "team": "TSG Hoffenheim",
-     "p": 11,
-     "w": 4,
-     "d": 0,
-     "l": 7,
-     "gf": 16,
-     "ga": 22,
-     "pts": 12,
-     "tid": 167,
-     "form": "WLWLL"
     },
     {
      "pos": 16,
@@ -258,28 +258,28 @@
     {
      "pos": 17,
      "team": "Union Berlin",
-     "p": 11,
+     "p": 12,
      "w": 1,
      "d": 4,
-     "l": 6,
-     "gf": 9,
-     "ga": 28,
+     "l": 7,
+     "gf": 10,
+     "ga": 30,
      "pts": 7,
      "tid": 182,
-     "form": "DDLLL"
+     "form": "DLLLL"
     },
     {
      "pos": 18,
      "team": "Borussia Mönchengladbach",
-     "p": 11,
+     "p": 12,
      "w": 1,
      "d": 2,
-     "l": 8,
-     "gf": 15,
-     "ga": 29,
+     "l": 9,
+     "gf": 16,
+     "ga": 32,
      "pts": 5,
      "tid": 163,
-     "form": "WDLLD"
+     "form": "DLLDL"
     }
    ],
    "updated": "2026-12-05T00:00:00.000Z"
@@ -322,15 +322,15 @@
     {
      "pos": 1,
      "team": "Hertha BSC",
-     "p": 13,
+     "p": 14,
      "w": 12,
-     "d": 1,
+     "d": 2,
      "l": 0,
-     "gf": 33,
-     "ga": 9,
-     "pts": 37,
+     "gf": 36,
+     "ga": 12,
+     "pts": 38,
      "tid": 159,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 2,
@@ -426,15 +426,15 @@
     {
      "pos": 9,
      "team": "Hannover 96",
-     "p": 13,
+     "p": 14,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 5,
-     "gf": 15,
-     "ga": 19,
-     "pts": 18,
+     "gf": 18,
+     "ga": 22,
+     "pts": 19,
      "tid": 166,
-     "form": "LWDWW"
+     "form": "WDWWD"
     },
     {
      "pos": 10,
@@ -654,6 +654,19 @@
     },
     {
      "pos": 6,
+     "team": "Wehen Wiesbaden",
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 28,
+     "ga": 20,
+     "pts": 23,
+     "tid": 1319,
+     "form": "WWLDD"
+    },
+    {
+     "pos": 7,
      "team": "1. FC Saarbrücken",
      "p": 15,
      "w": 7,
@@ -664,19 +677,6 @@
      "pts": 23,
      "tid": 1639,
      "form": "LWLWL"
-    },
-    {
-     "pos": 7,
-     "team": "Wehen Wiesbaden",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 28,
-     "ga": 20,
-     "pts": 22,
-     "tid": 1319,
-     "form": "WWWLD"
     },
     {
      "pos": 8,
@@ -732,6 +732,19 @@
     },
     {
      "pos": 12,
+     "team": "Fortuna Düsseldorf",
+     "p": 16,
+     "w": 5,
+     "d": 5,
+     "l": 6,
+     "gf": 19,
+     "ga": 21,
+     "pts": 20,
+     "tid": 158,
+     "form": "DLWLD"
+    },
+    {
+     "pos": 13,
      "team": "SV Meppen",
      "p": 16,
      "w": 5,
@@ -742,19 +755,6 @@
      "pts": 19,
      "tid": 1318,
      "form": "DWLDL"
-    },
-    {
-     "pos": 13,
-     "team": "Fortuna Düsseldorf",
-     "p": 15,
-     "w": 5,
-     "d": 4,
-     "l": 6,
-     "gf": 19,
-     "ga": 21,
-     "pts": 19,
-     "tid": 158,
-     "form": "DDLWL"
     },
     {
      "pos": 14,

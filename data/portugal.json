@@ -56,26 +56,26 @@
     {
      "pos": 1,
      "team": "FC Porto",
-     "p": 12,
+     "p": 13,
      "w": 12,
-     "d": 0,
+     "d": 1,
      "l": 0,
-     "gf": 29,
-     "ga": 5,
-     "pts": 36,
+     "gf": 31,
+     "ga": 7,
+     "pts": 37,
      "tid": 212,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 2,
      "team": "Benfica",
-     "p": 12,
-     "w": 10,
+     "p": 13,
+     "w": 11,
      "d": 1,
      "l": 1,
-     "gf": 34,
+     "gf": 38,
      "ga": 10,
-     "pts": 31,
+     "pts": 34,
      "tid": 211,
      "form": "WWWWW"
     },
@@ -95,15 +95,15 @@
     {
      "pos": 4,
      "team": "Santa Clara",
-     "p": 12,
+     "p": 13,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 2,
-     "gf": 18,
-     "ga": 8,
-     "pts": 24,
+     "gf": 20,
+     "ga": 10,
+     "pts": 25,
      "tid": 227,
-     "form": "WLWLW"
+     "form": "LWLWD"
     },
     {
      "pos": 5,
@@ -121,18 +121,31 @@
     {
      "pos": 6,
      "team": "Arouca",
-     "p": 12,
+     "p": 13,
      "w": 6,
      "d": 3,
-     "l": 3,
-     "gf": 13,
-     "ga": 8,
+     "l": 4,
+     "gf": 15,
+     "ga": 11,
      "pts": 21,
      "tid": 240,
-     "form": "WWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 7,
+     "team": "Braga",
+     "p": 13,
+     "w": 6,
+     "d": 3,
+     "l": 4,
+     "gf": 17,
+     "ga": 14,
+     "pts": 21,
+     "tid": 217,
+     "form": "LWWDW"
+    },
+    {
+     "pos": 8,
      "team": "Académico de Viseu",
      "p": 12,
      "w": 6,
@@ -143,19 +156,6 @@
      "pts": 20,
      "tid": 238,
      "form": "WWWLL"
-    },
-    {
-     "pos": 8,
-     "team": "Braga",
-     "p": 12,
-     "w": 5,
-     "d": 3,
-     "l": 4,
-     "gf": 14,
-     "ga": 12,
-     "pts": 18,
-     "tid": 217,
-     "form": "LLWWD"
     },
     {
      "pos": 9,
@@ -199,15 +199,15 @@
     {
      "pos": 12,
      "team": "Nacional",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 1,
-     "l": 7,
+     "l": 8,
      "gf": 13,
-     "ga": 20,
+     "ga": 24,
      "pts": 13,
      "tid": 225,
-     "form": "LWLWW"
+     "form": "WLWWL"
     },
     {
      "pos": 13,

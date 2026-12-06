@@ -70,15 +70,15 @@
     {
      "pos": 3,
      "team": "Inter Milan",
-     "p": 13,
+     "p": 14,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 1,
-     "gf": 36,
-     "ga": 17,
-     "pts": 32,
+     "gf": 40,
+     "ga": 21,
+     "pts": 33,
      "tid": 505,
-     "form": "WLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 4,
@@ -109,15 +109,15 @@
     {
      "pos": 6,
      "team": "Frosinone",
-     "p": 13,
+     "p": 14,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 28,
-     "ga": 20,
-     "pts": 23,
+     "gf": 32,
+     "ga": 24,
+     "pts": 24,
      "tid": 512,
-     "form": "WWLLW"
+     "form": "WLLWD"
     },
     {
      "pos": 7,
@@ -148,15 +148,15 @@
     {
      "pos": 9,
      "team": "Napoli",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 19,
-     "ga": 14,
+     "ga": 15,
      "pts": 19,
      "tid": 492,
-     "form": "WLDWD"
+     "form": "LDWDL"
     },
     {
      "pos": 10,
@@ -226,15 +226,15 @@
     {
      "pos": 15,
      "team": "Lecce",
-     "p": 13,
-     "w": 3,
+     "p": 14,
+     "w": 4,
      "d": 1,
      "l": 9,
-     "gf": 13,
+     "gf": 14,
      "ga": 27,
-     "pts": 10,
+     "pts": 13,
      "tid": 867,
-     "form": "LLDLL"
+     "form": "LDLLW"
     },
     {
      "pos": 16,
@@ -344,6 +344,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Modena",
+     "p": 15,
+     "w": 10,
+     "d": 3,
+     "l": 2,
+     "gf": 29,
+     "ga": 11,
+     "pts": 33,
+     "tid": 899,
+     "form": "WWDWW"
+    },
+    {
+     "pos": 2,
      "team": "Palermo",
      "p": 14,
      "w": 10,
@@ -356,43 +369,30 @@
      "form": "WDLWW"
     },
     {
-     "pos": 2,
-     "team": "Modena",
-     "p": 14,
-     "w": 9,
-     "d": 3,
-     "l": 2,
-     "gf": 26,
-     "ga": 11,
-     "pts": 30,
-     "tid": 899,
-     "form": "DWWDW"
-    },
-    {
      "pos": 3,
      "team": "Mantova",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 3,
-     "gf": 21,
-     "ga": 15,
-     "pts": 25,
+     "gf": 23,
+     "ga": 17,
+     "pts": 26,
      "tid": 1693,
-     "form": "DDLWW"
+     "form": "DLWWD"
     },
     {
      "pos": 4,
      "team": "Ascoli",
-     "p": 14,
+     "p": 15,
      "w": 6,
-     "d": 6,
+     "d": 7,
      "l": 2,
-     "gf": 22,
-     "ga": 14,
-     "pts": 24,
+     "gf": 24,
+     "ga": 16,
+     "pts": 25,
      "tid": 507,
-     "form": "DDDLW"
+     "form": "DDLWD"
     },
     {
      "pos": 5,
@@ -409,6 +409,19 @@
     },
     {
      "pos": 6,
+     "team": "Carrarese",
+     "p": 15,
+     "w": 7,
+     "d": 1,
+     "l": 7,
+     "gf": 16,
+     "ga": 15,
+     "pts": 22,
+     "tid": 1581,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 7,
      "team": "Avellino",
      "p": 14,
      "w": 6,
@@ -421,43 +434,30 @@
      "form": "WDWWL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Cesena",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 7,
-     "l": 2,
+     "l": 3,
      "gf": 20,
-     "ga": 16,
+     "ga": 18,
      "pts": 22,
      "tid": 509,
-     "form": "DWWWD"
-    },
-    {
-     "pos": 8,
-     "team": "Benevento",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 21,
-     "ga": 17,
-     "pts": 19,
-     "tid": 506,
-     "form": "LDLWL"
+     "form": "WWWDL"
     },
     {
      "pos": 9,
-     "team": "Carrarese",
-     "p": 14,
-     "w": 6,
-     "d": 1,
-     "l": 7,
-     "gf": 14,
-     "ga": 15,
+     "team": "Benevento",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 22,
+     "ga": 19,
      "pts": 19,
-     "tid": 1581,
-     "form": "LLWWW"
+     "tid": 506,
+     "form": "DLWLL"
     },
     {
      "pos": 10,
@@ -487,19 +487,6 @@
     },
     {
      "pos": 12,
-     "team": "Hellas Verona",
-     "p": 14,
-     "w": 4,
-     "d": 5,
-     "l": 5,
-     "gf": 22,
-     "ga": 19,
-     "pts": 17,
-     "tid": 504,
-     "form": "WDLLD"
-    },
-    {
-     "pos": 13,
      "team": "Sampdoria",
      "p": 15,
      "w": 5,
@@ -512,17 +499,30 @@
      "form": "WWWLL"
     },
     {
-     "pos": 14,
-     "team": "Padova",
+     "pos": 13,
+     "team": "Hellas Verona",
      "p": 14,
      "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 14,
+     "d": 5,
+     "l": 5,
+     "gf": 22,
      "ga": 19,
-     "pts": 16,
+     "pts": 17,
+     "tid": 504,
+     "form": "WDLLD"
+    },
+    {
+     "pos": 14,
+     "team": "Padova",
+     "p": 15,
+     "w": 4,
+     "d": 5,
+     "l": 6,
+     "gf": 15,
+     "ga": 20,
+     "pts": 17,
      "tid": 870,
-     "form": "DDDLL"
+     "form": "DDLLD"
     },
     {
      "pos": 15,
@@ -539,19 +539,33 @@
     },
     {
      "pos": 16,
-     "team": "Arezzo",
-     "p": 14,
-     "w": 4,
-     "d": 3,
-     "l": 7,
-     "gf": 11,
-     "ga": 24,
+     "team": "Juve Stabia",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 16,
+     "ga": 20,
      "pts": 15,
-     "tid": 876,
-     "form": "DLDLW"
+     "ded": 4,
+     "tid": 863,
+     "form": "WLLLW"
     },
     {
      "pos": 17,
+     "team": "Arezzo",
+     "p": 15,
+     "w": 4,
+     "d": 3,
+     "l": 8,
+     "gf": 11,
+     "ga": 27,
+     "pts": 15,
+     "tid": 876,
+     "form": "LDLWL"
+    },
+    {
+     "pos": 18,
      "team": "Virtus Entella",
      "p": 14,
      "w": 3,
@@ -564,31 +578,17 @@
      "form": "LLLWL"
     },
     {
-     "pos": 18,
-     "team": "Juve Stabia",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 14,
-     "ga": 19,
-     "pts": 12,
-     "ded": 4,
-     "tid": 863,
-     "form": "DWLLL"
-    },
-    {
      "pos": 19,
      "team": "Vicenza",
-     "p": 14,
+     "p": 15,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 7,
-     "gf": 17,
-     "ga": 28,
-     "pts": 11,
+     "gf": 18,
+     "ga": 29,
+     "pts": 12,
      "tid": 1584,
-     "form": "LLDLD"
+     "form": "LDLDD"
     },
     {
      "pos": 20,
@@ -669,6 +669,19 @@
       },
       {
        "pos": 2,
+       "team": "Cittadella",
+       "p": 17,
+       "w": 10,
+       "d": 4,
+       "l": 3,
+       "gf": 23,
+       "ga": 11,
+       "pts": 34,
+       "tid": 510,
+       "form": "DDLDD"
+      },
+      {
+       "pos": 3,
        "team": "Trento",
        "p": 16,
        "w": 9,
@@ -679,19 +692,6 @@
        "pts": 33,
        "tid": 17147,
        "form": "DWWWL"
-      },
-      {
-       "pos": 3,
-       "team": "Cittadella",
-       "p": 16,
-       "w": 10,
-       "d": 3,
-       "l": 3,
-       "gf": 21,
-       "ga": 9,
-       "pts": 33,
-       "tid": 510,
-       "form": "WDDLD"
       },
       {
        "pos": 4,
@@ -825,6 +825,19 @@
       },
       {
        "pos": 14,
+       "team": "Carpi",
+       "p": 17,
+       "w": 3,
+       "d": 8,
+       "l": 6,
+       "gf": 18,
+       "ga": 28,
+       "pts": 17,
+       "tid": 17825,
+       "form": "DDDDD"
+      },
+      {
+       "pos": 15,
        "team": "Novara",
        "p": 16,
        "w": 3,
@@ -837,20 +850,20 @@
        "form": "WLDDD"
       },
       {
-       "pos": 15,
-       "team": "Carpi",
-       "p": 16,
+       "pos": 16,
+       "team": "Desenzano",
+       "p": 17,
        "w": 3,
        "d": 7,
-       "l": 6,
-       "gf": 18,
-       "ga": 28,
+       "l": 7,
+       "gf": 16,
+       "ga": 26,
        "pts": 16,
-       "tid": 17825,
-       "form": "LDDDD"
+       "tid": 17816,
+       "form": "LDLDD"
       },
       {
-       "pos": 16,
+       "pos": 17,
        "team": "Renate",
        "p": 16,
        "w": 3,
@@ -861,19 +874,6 @@
        "pts": 15,
        "tid": 875,
        "form": "WWDLW"
-      },
-      {
-       "pos": 17,
-       "team": "Desenzano",
-       "p": 16,
-       "w": 3,
-       "d": 6,
-       "l": 7,
-       "gf": 16,
-       "ga": 26,
-       "pts": 15,
-       "tid": 17816,
-       "form": "LLDLD"
       },
       {
        "pos": 18,
@@ -904,15 +904,15 @@
       {
        "pos": 20,
        "team": "Dolomiti Bellunesi",
-       "p": 16,
+       "p": 17,
        "w": 2,
-       "d": 5,
+       "d": 6,
        "l": 9,
-       "gf": 11,
-       "ga": 25,
-       "pts": 11,
+       "gf": 13,
+       "ga": 27,
+       "pts": 12,
        "tid": 17820,
-       "form": "LLLDL"
+       "form": "LLDLD"
       }
      ]
     },
@@ -923,31 +923,44 @@
       {
        "pos": 1,
        "team": "Spezia",
-       "p": 16,
+       "p": 17,
        "w": 13,
        "d": 3,
-       "l": 0,
+       "l": 1,
        "gf": 31,
-       "ga": 8,
+       "ga": 9,
        "pts": 42,
        "tid": 515,
-       "form": "WWWDW"
+       "form": "WWDWL"
       },
       {
        "pos": 2,
        "team": "Ravenna",
-       "p": 16,
-       "w": 12,
+       "p": 17,
+       "w": 13,
        "d": 2,
        "l": 2,
-       "gf": 32,
+       "gf": 35,
        "ga": 10,
-       "pts": 38,
+       "pts": 41,
        "tid": 1705,
        "form": "WWWWW"
       },
       {
        "pos": 3,
+       "team": "Pescara",
+       "p": 17,
+       "w": 8,
+       "d": 6,
+       "l": 3,
+       "gf": 25,
+       "ga": 18,
+       "pts": 30,
+       "tid": 525,
+       "form": "WWDDW"
+      },
+      {
+       "pos": 4,
        "team": "Guidonia Montecelio",
        "p": 16,
        "w": 7,
@@ -960,33 +973,33 @@
        "form": "DWDWW"
       },
       {
-       "pos": 4,
-       "team": "Pescara",
-       "p": 16,
+       "pos": 5,
+       "team": "Latina",
+       "p": 17,
        "w": 7,
        "d": 6,
-       "l": 3,
-       "gf": 24,
-       "ga": 18,
-       "pts": 27,
-       "tid": 525,
-       "form": "DWWDD"
-      },
-      {
-       "pos": 5,
-       "team": "Torres",
-       "p": 16,
-       "w": 7,
-       "d": 5,
        "l": 4,
-       "gf": 18,
-       "ga": 16,
-       "pts": 26,
-       "tid": 9534,
-       "form": "DWWDL"
+       "gf": 22,
+       "ga": 15,
+       "pts": 27,
+       "tid": 804,
+       "form": "LWWWW"
       },
       {
        "pos": 6,
+       "team": "Torres",
+       "p": 17,
+       "w": 7,
+       "d": 5,
+       "l": 5,
+       "gf": 18,
+       "ga": 19,
+       "pts": 26,
+       "tid": 9534,
+       "form": "WWDLL"
+      },
+      {
+       "pos": 7,
        "team": "Reggiana",
        "p": 16,
        "w": 7,
@@ -997,19 +1010,6 @@
        "pts": 25,
        "tid": 880,
        "form": "WLDDW"
-      },
-      {
-       "pos": 7,
-       "team": "Latina",
-       "p": 16,
-       "w": 6,
-       "d": 6,
-       "l": 4,
-       "gf": 21,
-       "ga": 15,
-       "pts": 24,
-       "tid": 804,
-       "form": "DLWWW"
       },
       {
        "pos": 8,
@@ -1027,18 +1027,31 @@
       {
        "pos": 9,
        "team": "Perugia",
-       "p": 16,
+       "p": 17,
        "w": 7,
        "d": 2,
-       "l": 7,
+       "l": 8,
        "gf": 23,
-       "ga": 23,
+       "ga": 24,
        "pts": 23,
        "tid": 524,
-       "form": "DLLWW"
+       "form": "LLWWL"
       },
       {
        "pos": 10,
+       "team": "Forlì",
+       "p": 17,
+       "w": 5,
+       "d": 7,
+       "l": 5,
+       "gf": 21,
+       "ga": 22,
+       "pts": 22,
+       "tid": 1688,
+       "form": "WLDWW"
+      },
+      {
+       "pos": 11,
        "team": "Livorno",
        "p": 17,
        "w": 5,
@@ -1051,7 +1064,7 @@
        "form": "DDLLL"
       },
       {
-       "pos": 11,
+       "pos": 12,
        "team": "Atalanta U23",
        "p": 16,
        "w": 6,
@@ -1064,30 +1077,17 @@
        "form": "LWDDL"
       },
       {
-       "pos": 12,
+       "pos": 13,
        "team": "Campobasso",
-       "p": 16,
+       "p": 17,
        "w": 5,
        "d": 5,
-       "l": 6,
+       "l": 7,
        "gf": 22,
-       "ga": 31,
+       "ga": 32,
        "pts": 20,
        "tid": 9510,
-       "form": "WDLDL"
-      },
-      {
-       "pos": 13,
-       "team": "Forlì",
-       "p": 16,
-       "w": 4,
-       "d": 7,
-       "l": 5,
-       "gf": 20,
-       "ga": 22,
-       "pts": 19,
-       "tid": 1688,
-       "form": "LWLDW"
+       "form": "DLDLL"
       },
       {
        "pos": 14,
@@ -1117,6 +1117,19 @@
       },
       {
        "pos": 16,
+       "team": "Gubbio",
+       "p": 17,
+       "w": 5,
+       "d": 2,
+       "l": 10,
+       "gf": 20,
+       "ga": 27,
+       "pts": 17,
+       "tid": 866,
+       "form": "LWLWW"
+      },
+      {
+       "pos": 17,
        "team": "Vado",
        "p": 16,
        "w": 4,
@@ -1129,30 +1142,17 @@
        "form": "DLLLL"
       },
       {
-       "pos": 17,
-       "team": "Gubbio",
-       "p": 16,
-       "w": 4,
-       "d": 2,
-       "l": 10,
-       "gf": 17,
-       "ga": 27,
-       "pts": 14,
-       "tid": 866,
-       "form": "DLWLW"
-      },
-      {
        "pos": 18,
        "team": "Sambenedettese",
-       "p": 16,
+       "p": 17,
        "w": 3,
        "d": 4,
-       "l": 9,
+       "l": 10,
        "gf": 20,
-       "ga": 29,
+       "ga": 32,
        "pts": 13,
        "tid": 871,
-       "form": "LLLLW"
+       "form": "LLLWL"
       },
       {
        "pos": 19,
@@ -1189,28 +1189,28 @@
       {
        "pos": 1,
        "team": "Potenza",
-       "p": 16,
+       "p": 17,
        "w": 12,
-       "d": 2,
+       "d": 3,
        "l": 2,
-       "gf": 43,
-       "ga": 22,
-       "pts": 38,
+       "gf": 44,
+       "ga": 23,
+       "pts": 39,
        "tid": 1710,
-       "form": "WWWLW"
+       "form": "WWLWD"
       },
       {
        "pos": 2,
        "team": "Bari",
-       "p": 16,
+       "p": 17,
        "w": 8,
-       "d": 6,
+       "d": 7,
        "l": 2,
-       "gf": 22,
-       "ga": 12,
-       "pts": 30,
+       "gf": 26,
+       "ga": 16,
+       "pts": 31,
        "tid": 508,
-       "form": "DDWDW"
+       "form": "DWDWD"
       },
       {
        "pos": 3,
@@ -1240,6 +1240,19 @@
       },
       {
        "pos": 5,
+       "team": "Casertana",
+       "p": 17,
+       "w": 6,
+       "d": 7,
+       "l": 4,
+       "gf": 24,
+       "ga": 20,
+       "pts": 25,
+       "tid": 885,
+       "form": "WLDWD"
+      },
+      {
+       "pos": 6,
        "team": "Scafatese",
        "p": 16,
        "w": 6,
@@ -1252,7 +1265,20 @@
        "form": "DWLWD"
       },
       {
-       "pos": 6,
+       "pos": 7,
+       "team": "Inter Milan U23",
+       "p": 17,
+       "w": 7,
+       "d": 4,
+       "l": 6,
+       "gf": 28,
+       "ga": 28,
+       "pts": 25,
+       "tid": 26355,
+       "form": "WWLDD"
+      },
+      {
+       "pos": 8,
        "team": "Catania",
        "p": 16,
        "w": 7,
@@ -1263,32 +1289,6 @@
        "pts": 24,
        "tid": 1580,
        "form": "LWLDD"
-      },
-      {
-       "pos": 7,
-       "team": "Casertana",
-       "p": 16,
-       "w": 6,
-       "d": 6,
-       "l": 4,
-       "gf": 23,
-       "ga": 19,
-       "pts": 24,
-       "tid": 885,
-       "form": "LWLDW"
-      },
-      {
-       "pos": 8,
-       "team": "Inter Milan U23",
-       "p": 16,
-       "w": 7,
-       "d": 3,
-       "l": 6,
-       "gf": 24,
-       "ga": 24,
-       "pts": 24,
-       "tid": 26355,
-       "form": "LWWLD"
       },
       {
        "pos": 9,
@@ -1318,6 +1318,32 @@
       },
       {
        "pos": 11,
+       "team": "Altamura",
+       "p": 17,
+       "w": 6,
+       "d": 5,
+       "l": 6,
+       "gf": 19,
+       "ga": 22,
+       "pts": 23,
+       "tid": 9549,
+       "form": "DLDWW"
+      },
+      {
+       "pos": 12,
+       "team": "Savoia",
+       "p": 17,
+       "w": 5,
+       "d": 6,
+       "l": 6,
+       "gf": 22,
+       "ga": 28,
+       "pts": 21,
+       "tid": 9564,
+       "form": "LWWLW"
+      },
+      {
+       "pos": 13,
        "team": "Cavese",
        "p": 16,
        "w": 5,
@@ -1330,20 +1356,20 @@
        "form": "LDWLD"
       },
       {
-       "pos": 12,
+       "pos": 14,
        "team": "Barletta",
-       "p": 16,
+       "p": 17,
        "w": 4,
        "d": 8,
-       "l": 4,
-       "gf": 17,
-       "ga": 17,
+       "l": 5,
+       "gf": 18,
+       "ga": 19,
        "pts": 20,
        "tid": 19968,
-       "form": "DWWDD"
+       "form": "WWDDL"
       },
       {
-       "pos": 13,
+       "pos": 15,
        "team": "Casarano",
        "p": 16,
        "w": 5,
@@ -1356,20 +1382,7 @@
        "form": "DLWDD"
       },
       {
-       "pos": 14,
-       "team": "Altamura",
-       "p": 16,
-       "w": 5,
-       "d": 5,
-       "l": 6,
-       "gf": 18,
-       "ga": 22,
-       "pts": 20,
-       "tid": 9549,
-       "form": "WDLDW"
-      },
-      {
-       "pos": 15,
+       "pos": 16,
        "team": "Salernitana",
        "p": 16,
        "w": 4,
@@ -1380,19 +1393,6 @@
        "pts": 19,
        "tid": 514,
        "form": "DLWDL"
-      },
-      {
-       "pos": 16,
-       "team": "Savoia",
-       "p": 16,
-       "w": 4,
-       "d": 6,
-       "l": 6,
-       "gf": 20,
-       "ga": 27,
-       "pts": 18,
-       "tid": 9564,
-       "form": "DLWWL"
       },
       {
        "pos": 17,
@@ -1436,16 +1436,16 @@
       {
        "pos": 20,
        "team": "Crotone",
-       "p": 16,
+       "p": 17,
        "w": 1,
        "d": 5,
-       "l": 10,
+       "l": 11,
        "gf": 14,
-       "ga": 25,
+       "ga": 26,
        "pts": 2,
        "ded": 6,
        "tid": 501,
-       "form": "LLLLD"
+       "form": "LLLDL"
       }
      ]
     }

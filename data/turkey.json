@@ -75,6 +75,19 @@
     },
     {
      "pos": 3,
+     "team": "Amed SK",
+     "p": 14,
+     "w": 8,
+     "d": 3,
+     "l": 3,
+     "gf": 31,
+     "ga": 19,
+     "pts": 27,
+     "tid": 3579,
+     "form": "WLLWD"
+    },
+    {
+     "pos": 4,
      "team": "Beşiktaş",
      "p": 13,
      "w": 8,
@@ -87,43 +100,30 @@
      "form": "WDWWD"
     },
     {
-     "pos": 4,
-     "team": "Amed SK",
-     "p": 13,
-     "w": 8,
-     "d": 2,
-     "l": 3,
-     "gf": 30,
-     "ga": 18,
-     "pts": 26,
-     "tid": 3579,
-     "form": "WWLLW"
-    },
-    {
      "pos": 5,
      "team": "Fenerbahçe",
-     "p": 13,
+     "p": 14,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 34,
-     "ga": 12,
-     "pts": 23,
+     "gf": 36,
+     "ga": 14,
+     "pts": 24,
      "tid": 611,
-     "form": "LLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 6,
      "team": "Başakşehir",
-     "p": 13,
+     "p": 14,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 4,
-     "gf": 28,
-     "ga": 20,
-     "pts": 23,
+     "gf": 30,
+     "ga": 22,
+     "pts": 24,
      "tid": 564,
-     "form": "LWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 7,
@@ -232,15 +232,15 @@
     {
      "pos": 15,
      "team": "Alanyaspor",
-     "p": 13,
+     "p": 14,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 11,
-     "ga": 22,
-     "pts": 12,
+     "gf": 12,
+     "ga": 23,
+     "pts": 13,
      "tid": 996,
-     "form": "LLLLL"
+     "form": "LLLLD"
     },
     {
      "pos": 16,
@@ -475,15 +475,15 @@
     {
      "pos": 13,
      "team": "Ümraniyespor",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 7,
-     "l": 4,
+     "l": 5,
      "gf": 20,
-     "ga": 16,
+     "ga": 17,
      "pts": 19,
      "tid": 3577,
-     "form": "WDWDD"
+     "form": "DWDDL"
     },
     {
      "pos": 14,
@@ -554,15 +554,15 @@
     {
      "pos": 19,
      "team": "İstanbulspor",
-     "p": 16,
-     "w": 2,
+     "p": 17,
+     "w": 3,
      "d": 2,
      "l": 12,
-     "gf": 12,
+     "gf": 13,
      "ga": 35,
-     "pts": 8,
+     "pts": 11,
      "tid": 3578,
-     "form": "LLWLL"
+     "form": "LWLLW"
     },
     {
      "pos": 20,
