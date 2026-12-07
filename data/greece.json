@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -144,6 +144,19 @@
     },
     {
      "pos": 9,
+     "team": "Panetolikos",
+     "p": 13,
+     "w": 5,
+     "d": 0,
+     "l": 8,
+     "gf": 11,
+     "ga": 24,
+     "pts": 15,
+     "tid": 949,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 10,
      "team": "Iraklis 1908",
      "p": 13,
      "w": 3,
@@ -154,19 +167,6 @@
      "pts": 13,
      "tid": 17991,
      "form": "DLLWL"
-    },
-    {
-     "pos": 10,
-     "team": "Panetolikos",
-     "p": 12,
-     "w": 4,
-     "d": 0,
-     "l": 8,
-     "gf": 9,
-     "ga": 23,
-     "pts": 12,
-     "tid": 949,
-     "form": "LLLWL"
     },
     {
      "pos": 11,
@@ -184,15 +184,15 @@
     {
      "pos": 12,
      "team": "Atromitos",
-     "p": 11,
+     "p": 12,
      "w": 1,
      "d": 4,
-     "l": 6,
-     "gf": 10,
-     "ga": 17,
+     "l": 7,
+     "gf": 11,
+     "ga": 19,
      "pts": 7,
      "tid": 12260,
-     "form": "LWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 13,
@@ -222,7 +222,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -264,6 +264,19 @@
     },
     {
      "pos": 3,
+     "team": "Kallithea",
+     "p": 14,
+     "w": 7,
+     "d": 5,
+     "l": 2,
+     "gf": 16,
+     "ga": 9,
+     "pts": 26,
+     "tid": 2095,
+     "form": "WDDWD"
+    },
+    {
+     "pos": 4,
      "team": "Ellas Syros",
      "p": 14,
      "w": 7,
@@ -276,7 +289,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Panionios",
      "p": 14,
      "w": 7,
@@ -287,19 +300,6 @@
      "pts": 25,
      "tid": 622,
      "form": "LWDWD"
-    },
-    {
-     "pos": 5,
-     "team": "Kallithea",
-     "p": 13,
-     "w": 7,
-     "d": 4,
-     "l": 2,
-     "gf": 15,
-     "ga": 8,
-     "pts": 25,
-     "tid": 2095,
-     "form": "LWDDW"
     },
     {
      "pos": 6,
@@ -355,6 +355,19 @@
     },
     {
      "pos": 10,
+     "team": "Nestos Chrisoupolis",
+     "p": 14,
+     "w": 4,
+     "d": 3,
+     "l": 7,
+     "gf": 15,
+     "ga": 17,
+     "pts": 15,
+     "tid": 12367,
+     "form": "LDWLW"
+    },
+    {
+     "pos": 11,
      "team": "Anagennisi Karditsas",
      "p": 14,
      "w": 3,
@@ -367,7 +380,7 @@
      "form": "DLDDL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "PAOK II",
      "p": 14,
      "w": 3,
@@ -380,20 +393,20 @@
      "form": "WLLDL"
     },
     {
-     "pos": 12,
-     "team": "Nestos Chrisoupolis",
-     "p": 13,
-     "w": 3,
-     "d": 3,
+     "pos": 13,
+     "team": "Pyrgos 1968",
+     "p": 14,
+     "w": 2,
+     "d": 5,
      "l": 7,
-     "gf": 12,
-     "ga": 17,
-     "pts": 12,
-     "tid": 12367,
-     "form": "LLDWL"
+     "gf": 11,
+     "ga": 19,
+     "pts": 11,
+     "tid": 26587,
+     "form": "LLDLD"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Olympiacos B",
      "p": 14,
      "w": 2,
@@ -406,30 +419,17 @@
      "form": "LLDDW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Apollon Pontou",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 4,
-     "l": 7,
+     "l": 8,
      "gf": 11,
-     "ga": 18,
+     "ga": 21,
      "pts": 10,
      "tid": 2102,
-     "form": "LLDDL"
-    },
-    {
-     "pos": 15,
-     "team": "Pyrgos 1968",
-     "p": 13,
-     "w": 2,
-     "d": 4,
-     "l": 7,
-     "gf": 10,
-     "ga": 18,
-     "pts": 10,
-     "tid": 26587,
-     "form": "DLLDL"
+     "form": "LDDLL"
     },
     {
      "pos": 16,
@@ -445,7 +445,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

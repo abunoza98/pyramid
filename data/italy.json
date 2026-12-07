@@ -4,7 +4,7 @@
  "adjective": "Italian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "Serie D group winners come up",
  "leagues": [
   {
@@ -238,6 +238,19 @@
     },
     {
      "pos": 16,
+     "team": "Venezia",
+     "p": 14,
+     "w": 3,
+     "d": 1,
+     "l": 10,
+     "gf": 10,
+     "ga": 26,
+     "pts": 10,
+     "tid": 517,
+     "form": "LWLDW"
+    },
+    {
+     "pos": 17,
      "team": "Fiorentina",
      "p": 13,
      "w": 2,
@@ -250,20 +263,20 @@
      "form": "DWDLL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Sassuolo",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 3,
-     "l": 8,
-     "gf": 16,
-     "ga": 31,
+     "l": 9,
+     "gf": 17,
+     "ga": 33,
      "pts": 9,
      "tid": 488,
-     "form": "LLLLD"
+     "form": "LLLDL"
     },
     {
-     "pos": 18,
+     "pos": 19,
      "team": "Udinese",
      "p": 14,
      "w": 2,
@@ -276,7 +289,7 @@
      "form": "LLDWL"
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Parma",
      "p": 14,
      "w": 2,
@@ -287,22 +300,9 @@
      "pts": 8,
      "tid": 523,
      "form": "WLLLL"
-    },
-    {
-     "pos": 20,
-     "team": "Venezia",
-     "p": 13,
-     "w": 2,
-     "d": 1,
-     "l": 10,
-     "gf": 8,
-     "ga": 25,
-     "pts": 7,
-     "tid": 517,
-     "form": "LLWLD"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -1184,7 +1184,7 @@
     },
     {
      "name": "Girone C",
-     "updated": "2026-12-06T00:00:00.000Z",
+     "updated": "2026-12-07T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1450,7 +1450,7 @@
      ]
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

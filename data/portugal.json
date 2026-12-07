@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -434,15 +434,15 @@
     {
      "pos": 9,
      "team": "União de Leiria",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 3,
-     "l": 4,
-     "gf": 17,
-     "ga": 15,
+     "l": 5,
+     "gf": 19,
+     "ga": 19,
      "pts": 18,
      "tid": 4662,
-     "form": "DWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 10,
@@ -498,6 +498,19 @@
     },
     {
      "pos": 14,
+     "team": "Chaves",
+     "p": 13,
+     "w": 3,
+     "d": 3,
+     "l": 7,
+     "gf": 16,
+     "ga": 26,
+     "pts": 12,
+     "tid": 223,
+     "form": "LLLDW"
+    },
+    {
+     "pos": 15,
      "team": "Felgueiras 1932",
      "p": 13,
      "w": 1,
@@ -510,7 +523,7 @@
      "form": "LDDDD"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Amarante",
      "p": 12,
      "w": 2,
@@ -523,7 +536,7 @@
      "form": "LWDDL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "FC Porto B",
      "p": 12,
      "w": 2,
@@ -534,19 +547,6 @@
      "pts": 9,
      "tid": 243,
      "form": "DLLDL"
-    },
-    {
-     "pos": 17,
-     "team": "Chaves",
-     "p": 12,
-     "w": 2,
-     "d": 3,
-     "l": 7,
-     "gf": 12,
-     "ga": 24,
-     "pts": 9,
-     "tid": 223,
-     "form": "WLLLD"
     },
     {
      "pos": 18,
@@ -562,7 +562,7 @@
      "form": "LWDLW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

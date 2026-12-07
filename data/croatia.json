@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -118,15 +118,15 @@
     {
      "pos": 6,
      "team": "Rijeka",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 22,
-     "ga": 21,
-     "pts": 21,
+     "gf": 24,
+     "ga": 23,
+     "pts": 22,
      "tid": 561,
-     "form": "DLWLL"
+     "form": "LWLLD"
     },
     {
      "pos": 7,
@@ -157,15 +157,15 @@
     {
      "pos": 9,
      "team": "Lokomotiva",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 9,
-     "gf": 17,
-     "ga": 24,
-     "pts": 14,
+     "gf": 19,
+     "ga": 26,
+     "pts": 15,
      "tid": 1017,
-     "form": "DLLLW"
+     "form": "LLLWD"
     },
     {
      "pos": 10,
@@ -181,7 +181,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "prva-nl",
