@@ -376,6 +376,19 @@
     },
     {
      "pos": 4,
+     "team": "Girona",
+     "p": 17,
+     "w": 9,
+     "d": 3,
+     "l": 5,
+     "gf": 30,
+     "ga": 17,
+     "pts": 30,
+     "tid": 547,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 5,
      "team": "Eibar",
      "p": 16,
      "w": 8,
@@ -388,7 +401,7 @@
      "form": "DDLWD"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Mallorca",
      "p": 16,
      "w": 7,
@@ -399,19 +412,6 @@
      "pts": 28,
      "tid": 798,
      "form": "WDDDW"
-    },
-    {
-     "pos": 6,
-     "team": "Girona",
-     "p": 16,
-     "w": 8,
-     "d": 3,
-     "l": 5,
-     "gf": 28,
-     "ga": 17,
-     "pts": 27,
-     "tid": 547,
-     "form": "LLWWL"
     },
     {
      "pos": 7,
@@ -468,15 +468,15 @@
     {
      "pos": 11,
      "team": "Valladolid",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 4,
-     "l": 6,
+     "l": 7,
      "gf": 26,
-     "ga": 23,
+     "ga": 25,
      "pts": 22,
      "tid": 720,
-     "form": "WWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 12,
