@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-07T00:00:00.000Z",
+ "updated": "2026-12-08T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -424,7 +424,7 @@
      "form": "LLDDW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "druga-nl",
@@ -452,15 +452,15 @@
     {
      "pos": 1,
      "team": "Uskok Klis",
-     "p": 14,
-     "w": 11,
+     "p": 15,
+     "w": 12,
      "d": 1,
      "l": 2,
-     "gf": 33,
+     "gf": 36,
      "ga": 9,
-     "pts": 34,
+     "pts": 37,
      "tid": 8589,
-     "form": "WWWDW"
+     "form": "WWDWW"
     },
     {
      "pos": 2,
@@ -504,15 +504,15 @@
     {
      "pos": 5,
      "team": "Jarun",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 7,
-     "l": 1,
+     "l": 2,
      "gf": 23,
-     "ga": 16,
+     "ga": 19,
      "pts": 22,
      "tid": 8605,
-     "form": "DWWDL"
+     "form": "WWDLL"
     },
     {
      "pos": 6,
@@ -658,7 +658,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   }
  ]
 }

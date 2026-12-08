@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-08T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -183,7 +183,7 @@
      "form": "DLLLW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -271,6 +271,19 @@
     },
     {
      "pos": 5,
+     "team": "Floridsdorfer AC",
+     "p": 15,
+     "w": 7,
+     "d": 2,
+     "l": 6,
+     "gf": 26,
+     "ga": 24,
+     "pts": 23,
+     "tid": 1395,
+     "form": "DLWWW"
+    },
+    {
+     "pos": 6,
      "team": "Wacker Innsbruck",
      "p": 15,
      "w": 7,
@@ -283,20 +296,20 @@
      "form": "LWWLW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Voitsberg",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 3,
-     "l": 5,
-     "gf": 28,
-     "ga": 23,
+     "l": 6,
+     "gf": 30,
+     "ga": 28,
      "pts": 21,
      "tid": 8332,
-     "form": "WLWWW"
+     "form": "LWWWL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "SKU Amstetten",
      "p": 15,
      "w": 5,
@@ -307,19 +320,6 @@
      "pts": 21,
      "tid": 1404,
      "form": "LLDLW"
-    },
-    {
-     "pos": 8,
-     "team": "Floridsdorfer AC",
-     "p": 14,
-     "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 21,
-     "ga": 22,
-     "pts": 20,
-     "tid": 1395,
-     "form": "LDLWW"
     },
     {
      "pos": 9,
@@ -426,7 +426,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   },
   {
    "id": "regionalliga",
