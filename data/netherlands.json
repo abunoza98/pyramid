@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LDLDW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -358,15 +358,15 @@
     {
      "pos": 4,
      "team": "Almere City",
-     "p": 17,
+     "p": 18,
      "w": 10,
      "d": 1,
-     "l": 6,
-     "gf": 37,
-     "ga": 21,
+     "l": 7,
+     "gf": 38,
+     "ga": 24,
      "pts": 31,
      "tid": 419,
-     "form": "WWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 5,
@@ -422,19 +422,6 @@
     },
     {
      "pos": 9,
-     "team": "De Graafschap",
-     "p": 17,
-     "w": 7,
-     "d": 3,
-     "l": 7,
-     "gf": 24,
-     "ga": 30,
-     "pts": 24,
-     "tid": 199,
-     "form": "WLWWW"
-    },
-    {
-     "pos": 10,
      "team": "Jong Ajax",
      "p": 18,
      "w": 6,
@@ -445,6 +432,19 @@
      "pts": 24,
      "tid": 425,
      "form": "WWWDD"
+    },
+    {
+     "pos": 10,
+     "team": "De Graafschap",
+     "p": 18,
+     "w": 7,
+     "d": 3,
+     "l": 8,
+     "gf": 25,
+     "ga": 33,
+     "pts": 24,
+     "tid": 199,
+     "form": "LWWWL"
     },
     {
      "pos": 11,
@@ -462,18 +462,44 @@
     {
      "pos": 12,
      "team": "TOP Oss",
-     "p": 17,
+     "p": 18,
      "w": 7,
      "d": 2,
-     "l": 8,
+     "l": 9,
      "gf": 25,
-     "ga": 24,
+     "ga": 25,
      "pts": 23,
      "tid": 423,
-     "form": "LDWWW"
+     "form": "DWWWL"
     },
     {
      "pos": 13,
+     "team": "Jong AZ",
+     "p": 18,
+     "w": 7,
+     "d": 2,
+     "l": 9,
+     "gf": 37,
+     "ga": 38,
+     "pts": 23,
+     "tid": 418,
+     "form": "LWLLW"
+    },
+    {
+     "pos": 14,
+     "team": "Jong PSV",
+     "p": 18,
+     "w": 6,
+     "d": 5,
+     "l": 7,
+     "gf": 27,
+     "ga": 30,
+     "pts": 23,
+     "tid": 411,
+     "form": "DLWLW"
+    },
+    {
+     "pos": 15,
      "team": "FC Den Bosch",
      "p": 18,
      "w": 6,
@@ -484,32 +510,6 @@
      "pts": 23,
      "tid": 421,
      "form": "DLWLD"
-    },
-    {
-     "pos": 14,
-     "team": "Jong AZ",
-     "p": 17,
-     "w": 6,
-     "d": 2,
-     "l": 9,
-     "gf": 36,
-     "ga": 38,
-     "pts": 20,
-     "tid": 418,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 15,
-     "team": "Jong PSV",
-     "p": 17,
-     "w": 5,
-     "d": 5,
-     "l": 7,
-     "gf": 24,
-     "ga": 29,
-     "pts": 20,
-     "tid": 411,
-     "form": "LDLWL"
     },
     {
      "pos": 16,
@@ -540,44 +540,44 @@
     {
      "pos": 18,
      "team": "Vitesse",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 3,
-     "l": 9,
-     "gf": 20,
-     "ga": 27,
+     "l": 10,
+     "gf": 21,
+     "ga": 29,
      "pts": 18,
      "tid": 200,
-     "form": "DLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 19,
      "team": "FC Dordrecht",
-     "p": 17,
-     "w": 4,
+     "p": 18,
+     "w": 5,
      "d": 3,
      "l": 10,
-     "gf": 22,
-     "ga": 41,
-     "pts": 15,
+     "gf": 24,
+     "ga": 42,
+     "pts": 18,
      "tid": 409,
-     "form": "LDLLW"
+     "form": "DLLWW"
     },
     {
      "pos": 20,
      "team": "Jong Utrecht",
-     "p": 17,
-     "w": 4,
+     "p": 18,
+     "w": 5,
      "d": 2,
      "l": 11,
-     "gf": 27,
-     "ga": 40,
-     "pts": 14,
+     "gf": 30,
+     "ga": 41,
+     "pts": 17,
      "tid": 428,
-     "form": "WDWLL"
+     "form": "DWLLW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",
@@ -836,7 +836,7 @@
      "form": "LDLDL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-05T00:00:00.000Z",
+ "updated": "2026-12-07T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -34,6 +34,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Rangers",
+     "p": 17,
+     "w": 13,
+     "d": 3,
+     "l": 1,
+     "gf": 33,
+     "ga": 14,
+     "pts": 42,
+     "tid": 257,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "Celtic",
      "p": 17,
      "w": 13,
@@ -44,19 +57,6 @@
      "pts": 40,
      "tid": 247,
      "form": "WWLWW"
-    },
-    {
-     "pos": 2,
-     "team": "Rangers",
-     "p": 16,
-     "w": 12,
-     "d": 3,
-     "l": 1,
-     "gf": 31,
-     "ga": 13,
-     "pts": 39,
-     "tid": 257,
-     "form": "WWWWW"
     },
     {
      "pos": 3,
@@ -152,15 +152,15 @@
     {
      "pos": 10,
      "team": "Hibernian",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 2,
-     "l": 9,
-     "gf": 19,
-     "ga": 26,
+     "l": 10,
+     "gf": 20,
+     "ga": 28,
      "pts": 17,
      "tid": 249,
-     "form": "WLWLW"
+     "form": "LWLWL"
     },
     {
      "pos": 11,
@@ -189,7 +189,7 @@
      "form": "LLWLW"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -357,7 +357,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -525,7 +525,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -690,7 +690,7 @@
      "form": "LLWDL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

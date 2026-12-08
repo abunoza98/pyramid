@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-08T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -366,6 +366,19 @@
     },
     {
      "pos": 4,
+     "team": "Reims",
+     "p": 14,
+     "w": 6,
+     "d": 6,
+     "l": 2,
+     "gf": 25,
+     "ga": 16,
+     "pts": 24,
+     "tid": 93,
+     "form": "DWLLW"
+    },
+    {
+     "pos": 5,
      "team": "Metz",
      "p": 14,
      "w": 6,
@@ -376,19 +389,6 @@
      "pts": 23,
      "tid": 112,
      "form": "DLWWW"
-    },
-    {
-     "pos": 5,
-     "team": "Reims",
-     "p": 13,
-     "w": 5,
-     "d": 6,
-     "l": 2,
-     "gf": 24,
-     "ga": 16,
-     "pts": 21,
-     "tid": 93,
-     "form": "WDWLL"
     },
     {
      "pos": 6,
@@ -497,15 +497,15 @@
     {
      "pos": 14,
      "team": "Rodez",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 1,
-     "l": 7,
+     "l": 8,
      "gf": 20,
-     "ga": 24,
+     "ga": 25,
      "pts": 16,
      "tid": 1301,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 15,
@@ -560,7 +560,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -835,7 +835,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-05T00:00:00.000Z"
+   "updated": "2026-12-07T00:00:00.000Z"
   }
  ]
 }

@@ -159,6 +159,19 @@
     },
     {
      "pos": 9,
+     "team": "Alverca",
+     "p": 13,
+     "w": 5,
+     "d": 3,
+     "l": 5,
+     "gf": 20,
+     "ga": 18,
+     "pts": 18,
+     "tid": 4724,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 10,
      "team": "Famalicão",
      "p": 13,
      "w": 4,
@@ -169,19 +182,6 @@
      "pts": 16,
      "tid": 242,
      "form": "WLWLW"
-    },
-    {
-     "pos": 10,
-     "team": "Alverca",
-     "p": 12,
-     "w": 4,
-     "d": 3,
-     "l": 5,
-     "gf": 16,
-     "ga": 16,
-     "pts": 15,
-     "tid": 4724,
-     "form": "WLLDW"
     },
     {
      "pos": 11,
@@ -199,15 +199,15 @@
     {
      "pos": 12,
      "team": "Moreirense",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 2,
-     "l": 6,
-     "gf": 13,
-     "ga": 20,
+     "l": 7,
+     "gf": 15,
+     "ga": 24,
      "pts": 14,
      "tid": 215,
-     "form": "LWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 13,
