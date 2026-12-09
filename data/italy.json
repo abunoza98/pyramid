@@ -4,7 +4,7 @@
  "adjective": "Italian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-08T00:00:00.000Z",
+ "updated": "2026-12-09T00:00:00.000Z",
  "belowNote": "Serie D group winners come up",
  "leagues": [
   {
@@ -302,7 +302,7 @@
      "form": "WLLLL"
     }
    ],
-   "updated": "2026-12-08T00:00:00.000Z"
+   "updated": "2026-12-09T00:00:00.000Z"
   },
   {
    "id": "serie-b",
@@ -358,15 +358,15 @@
     {
      "pos": 2,
      "team": "Modena",
-     "p": 15,
+     "p": 16,
      "w": 10,
      "d": 3,
-     "l": 2,
+     "l": 3,
      "gf": 29,
-     "ga": 11,
+     "ga": 12,
      "pts": 33,
      "tid": 899,
-     "form": "WWDWW"
+     "form": "WDWWL"
     },
     {
      "pos": 3,
@@ -384,15 +384,15 @@
     {
      "pos": 4,
      "team": "Ascoli",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 7,
+     "d": 8,
      "l": 2,
-     "gf": 24,
-     "ga": 16,
-     "pts": 25,
+     "gf": 27,
+     "ga": 19,
+     "pts": 26,
      "tid": 507,
-     "form": "DDLWD"
+     "form": "DLWDD"
     },
     {
      "pos": 5,
@@ -461,6 +461,19 @@
     },
     {
      "pos": 10,
+     "team": "Sampdoria",
+     "p": 16,
+     "w": 6,
+     "d": 2,
+     "l": 8,
+     "gf": 18,
+     "ga": 24,
+     "pts": 20,
+     "tid": 498,
+     "form": "WWLLW"
+    },
+    {
+     "pos": 11,
      "team": "Südtirol",
      "p": 15,
      "w": 4,
@@ -473,7 +486,7 @@
      "form": "DWLLD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Cremonese",
      "p": 15,
      "w": 5,
@@ -486,7 +499,7 @@
      "form": "WLLWD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Hellas Verona",
      "p": 15,
      "w": 4,
@@ -497,19 +510,6 @@
      "pts": 18,
      "tid": 504,
      "form": "DLLDD"
-    },
-    {
-     "pos": 13,
-     "team": "Sampdoria",
-     "p": 15,
-     "w": 5,
-     "d": 2,
-     "l": 8,
-     "gf": 17,
-     "ga": 24,
-     "pts": 17,
-     "tid": 498,
-     "form": "WWWLL"
     },
     {
      "pos": 14,
@@ -540,16 +540,16 @@
     {
      "pos": 16,
      "team": "Juve Stabia",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 6,
-     "gf": 16,
-     "ga": 20,
-     "pts": 15,
+     "gf": 19,
+     "ga": 23,
+     "pts": 16,
      "ded": 4,
      "tid": 863,
-     "form": "WLLLW"
+     "form": "LLLWD"
     },
     {
      "pos": 17,
@@ -652,7 +652,7 @@
    "groups": [
     {
      "name": "Girone A",
-     "updated": "2026-12-07T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -918,7 +918,7 @@
     },
     {
      "name": "Girone B",
-     "updated": "2026-12-07T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1184,7 +1184,7 @@
     },
     {
      "name": "Girone C",
-     "updated": "2026-12-07T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1450,7 +1450,7 @@
      ]
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   }
  ]
 }
