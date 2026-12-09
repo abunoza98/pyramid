@@ -4,7 +4,7 @@
  "adjective": "European",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-08T00:00:00.000Z",
+ "updated": "2026-12-09T00:00:00.000Z",
  "leagues": [
   {
    "id": "champions-league",
@@ -78,18 +78,31 @@
     {
      "pos": 4,
      "team": "Como",
-     "p": 5,
+     "p": 6,
      "w": 4,
-     "d": 0,
+     "d": 1,
      "l": 1,
      "gf": 20,
      "ga": 6,
-     "pts": 12,
+     "pts": 13,
      "tid": 895,
-     "form": "WLWWW"
+     "form": "LWWWD"
     },
     {
      "pos": 5,
+     "team": "Real Betis",
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "pts": 13,
+     "tid": 543,
+     "form": "WWLWD"
+    },
+    {
+     "pos": 6,
      "team": "Liverpool",
      "p": 5,
      "w": 4,
@@ -99,19 +112,6 @@
      "ga": 10,
      "pts": 12,
      "tid": 40,
-     "form": "WWWLW"
-    },
-    {
-     "pos": 6,
-     "team": "Real Betis",
-     "p": 5,
-     "w": 4,
-     "d": 0,
-     "l": 1,
-     "gf": 10,
-     "ga": 6,
-     "pts": 12,
-     "tid": 543,
      "form": "WWWLW"
     },
     {
@@ -272,6 +272,19 @@
     },
     {
      "pos": 19,
+     "team": "Shakhtar Donetsk",
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 7,
+     "ga": 5,
+     "pts": 7,
+     "tid": 550,
+     "form": "WLLLW"
+    },
+    {
+     "pos": 20,
      "team": "VfB Stuttgart",
      "p": 5,
      "w": 2,
@@ -284,7 +297,7 @@
      "form": "WWDLL"
     },
     {
-     "pos": 20,
+     "pos": 21,
      "team": "Atlético Madrid",
      "p": 5,
      "w": 2,
@@ -297,7 +310,7 @@
      "form": "LWDLW"
     },
     {
-     "pos": 21,
+     "pos": 22,
      "team": "Viking",
      "p": 6,
      "w": 2,
@@ -310,7 +323,7 @@
      "form": "DLWLW"
     },
     {
-     "pos": 22,
+     "pos": 23,
      "team": "Napoli",
      "p": 6,
      "w": 2,
@@ -323,7 +336,7 @@
      "form": "LWLDW"
     },
     {
-     "pos": 23,
+     "pos": 24,
      "team": "RB Leipzig",
      "p": 6,
      "w": 2,
@@ -336,7 +349,7 @@
      "form": "WLLWD"
     },
     {
-     "pos": 24,
+     "pos": 25,
      "team": "Bodø/Glimt",
      "p": 5,
      "w": 2,
@@ -349,7 +362,7 @@
      "form": "LWLDW"
     },
     {
-     "pos": 25,
+     "pos": 26,
      "team": "Roma",
      "p": 6,
      "w": 1,
@@ -362,7 +375,7 @@
      "form": "LWLDD"
     },
     {
-     "pos": 26,
+     "pos": 27,
      "team": "LASK",
      "p": 5,
      "w": 2,
@@ -375,7 +388,7 @@
      "form": "LLWWL"
     },
     {
-     "pos": 27,
+     "pos": 28,
      "team": "FC Porto",
      "p": 5,
      "w": 2,
@@ -386,19 +399,6 @@
      "pts": 6,
      "tid": 212,
      "form": "LLLWW"
-    },
-    {
-     "pos": 28,
-     "team": "Shakhtar Donetsk",
-     "p": 5,
-     "w": 1,
-     "d": 1,
-     "l": 3,
-     "gf": 4,
-     "ga": 5,
-     "pts": 4,
-     "tid": 550,
-     "form": "DWLLL"
     },
     {
      "pos": 29,
@@ -494,18 +494,18 @@
     {
      "pos": 36,
      "team": "Slovan Bratislava",
-     "p": 5,
+     "p": 6,
      "w": 0,
      "d": 0,
-     "l": 5,
+     "l": 6,
      "gf": 1,
-     "ga": 19,
+     "ga": 22,
      "pts": 0,
      "tid": 656,
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-08T00:00:00.000Z"
+   "updated": "2026-12-09T00:00:00.000Z"
   },
   {
    "id": "europa-league",
