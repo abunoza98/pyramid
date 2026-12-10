@@ -345,15 +345,15 @@
     {
      "pos": 1,
      "team": "Palermo",
-     "p": 15,
+     "p": 16,
      "w": 10,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 35,
-     "ga": 19,
-     "pts": 34,
+     "gf": 37,
+     "ga": 21,
+     "pts": 35,
      "tid": 522,
-     "form": "DLWWD"
+     "form": "LWWDD"
     },
     {
      "pos": 2,
@@ -410,15 +410,15 @@
     {
      "pos": 6,
      "team": "Avellino",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 5,
-     "l": 4,
+     "l": 5,
      "gf": 23,
-     "ga": 15,
+     "ga": 16,
      "pts": 23,
      "tid": 528,
-     "form": "DWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 7,
@@ -448,19 +448,58 @@
     },
     {
      "pos": 9,
-     "team": "Cesena",
-     "p": 15,
+     "team": "Südtirol",
+     "p": 16,
      "w": 5,
      "d": 7,
-     "l": 3,
-     "gf": 20,
-     "ga": 18,
+     "l": 4,
+     "gf": 18,
+     "ga": 19,
      "pts": 22,
-     "tid": 509,
-     "form": "WWWDL"
+     "tid": 1578,
+     "form": "WLLDW"
     },
     {
      "pos": 10,
+     "team": "Cesena",
+     "p": 16,
+     "w": 5,
+     "d": 7,
+     "l": 4,
+     "gf": 21,
+     "ga": 20,
+     "pts": 22,
+     "tid": 509,
+     "form": "WWDLL"
+    },
+    {
+     "pos": 11,
+     "team": "Hellas Verona",
+     "p": 16,
+     "w": 5,
+     "d": 6,
+     "l": 5,
+     "gf": 25,
+     "ga": 21,
+     "pts": 21,
+     "tid": 504,
+     "form": "LLDDW"
+    },
+    {
+     "pos": 12,
+     "team": "Cremonese",
+     "p": 16,
+     "w": 5,
+     "d": 5,
+     "l": 6,
+     "gf": 19,
+     "ga": 18,
+     "pts": 20,
+     "tid": 520,
+     "form": "LLWDD"
+    },
+    {
+     "pos": 13,
      "team": "Sampdoria",
      "p": 16,
      "w": 6,
@@ -473,46 +512,33 @@
      "form": "WWLLW"
     },
     {
-     "pos": 11,
-     "team": "Südtirol",
-     "p": 15,
-     "w": 4,
-     "d": 7,
-     "l": 4,
-     "gf": 16,
-     "ga": 19,
-     "pts": 19,
-     "tid": 1578,
-     "form": "DWLLD"
-    },
-    {
-     "pos": 12,
-     "team": "Cremonese",
-     "p": 15,
+     "pos": 14,
+     "team": "Catanzaro",
+     "p": 16,
      "w": 5,
      "d": 4,
-     "l": 6,
-     "gf": 17,
-     "ga": 16,
+     "l": 7,
+     "gf": 23,
+     "ga": 28,
      "pts": 19,
-     "tid": 520,
-     "form": "WLLWD"
+     "tid": 1687,
+     "form": "WWWDW"
     },
     {
-     "pos": 13,
-     "team": "Hellas Verona",
-     "p": 15,
-     "w": 4,
-     "d": 6,
-     "l": 5,
-     "gf": 24,
-     "ga": 21,
+     "pos": 15,
+     "team": "Arezzo",
+     "p": 16,
+     "w": 5,
+     "d": 3,
+     "l": 8,
+     "gf": 13,
+     "ga": 28,
      "pts": 18,
-     "tid": 504,
-     "form": "DLLDD"
+     "tid": 876,
+     "form": "DLWLW"
     },
     {
-     "pos": 14,
+     "pos": 16,
      "team": "Padova",
      "p": 16,
      "w": 4,
@@ -525,20 +551,7 @@
      "form": "DLLDL"
     },
     {
-     "pos": 15,
-     "team": "Catanzaro",
-     "p": 15,
-     "w": 4,
-     "d": 4,
-     "l": 7,
-     "gf": 20,
-     "ga": 27,
-     "pts": 16,
-     "tid": 1687,
-     "form": "LWWWD"
-    },
-    {
-     "pos": 16,
+     "pos": 17,
      "team": "Juve Stabia",
      "p": 16,
      "w": 5,
@@ -552,30 +565,17 @@
      "form": "LLLWD"
     },
     {
-     "pos": 17,
-     "team": "Arezzo",
-     "p": 15,
-     "w": 4,
-     "d": 3,
-     "l": 8,
-     "gf": 11,
-     "ga": 27,
-     "pts": 15,
-     "tid": 876,
-     "form": "LDLWL"
-    },
-    {
      "pos": 18,
      "team": "Virtus Entella",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 5,
-     "l": 7,
-     "gf": 14,
-     "ga": 19,
+     "l": 8,
+     "gf": 15,
+     "ga": 22,
      "pts": 14,
      "tid": 527,
-     "form": "LLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 19,
@@ -593,18 +593,18 @@
     {
      "pos": 20,
      "team": "Empoli",
-     "p": 15,
+     "p": 16,
      "w": 2,
      "d": 5,
-     "l": 8,
+     "l": 9,
      "gf": 15,
-     "ga": 28,
+     "ga": 30,
      "pts": 11,
      "tid": 511,
-     "form": "DLLDD"
+     "form": "LLDDL"
     }
    ],
-   "updated": "2026-12-08T00:00:00.000Z"
+   "updated": "2026-12-09T00:00:00.000Z"
   },
   {
    "id": "serie-c",
