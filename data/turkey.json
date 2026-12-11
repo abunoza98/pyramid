@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-07T00:00:00.000Z",
+ "updated": "2026-12-10T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-09T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -448,6 +448,19 @@
     },
     {
      "pos": 11,
+     "team": "Ümraniyespor",
+     "p": 17,
+     "w": 5,
+     "d": 7,
+     "l": 5,
+     "gf": 23,
+     "ga": 19,
+     "pts": 22,
+     "tid": 3577,
+     "form": "WDDLW"
+    },
+    {
+     "pos": 12,
      "team": "Muğlaspor",
      "p": 17,
      "w": 5,
@@ -460,7 +473,7 @@
      "form": "LLLWD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Sarıyer",
      "p": 16,
      "w": 5,
@@ -471,19 +484,6 @@
      "pts": 20,
      "tid": 3605,
      "form": "LLDLW"
-    },
-    {
-     "pos": 13,
-     "team": "Ümraniyespor",
-     "p": 16,
-     "w": 4,
-     "d": 7,
-     "l": 5,
-     "gf": 20,
-     "ga": 17,
-     "pts": 19,
-     "tid": 3577,
-     "form": "DWDDL"
     },
     {
      "pos": 14,
@@ -567,18 +567,18 @@
     {
      "pos": 20,
      "team": "Boluspor",
-     "p": 16,
+     "p": 17,
      "w": 1,
      "d": 2,
-     "l": 13,
-     "gf": 7,
-     "ga": 34,
+     "l": 14,
+     "gf": 9,
+     "ga": 37,
      "pts": 5,
      "tid": 3569,
-     "form": "WLDLL"
+     "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-10T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-12-06T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-12-06T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   },
   {
    "id": "3-lig",
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-07T00:00:00.000Z",
+     "updated": "2026-12-08T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-08T00:00:00.000Z"
   }
  ]
 }

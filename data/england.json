@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-09T00:00:00.000Z",
+ "updated": "2026-12-10T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -729,6 +729,19 @@
     },
     {
      "pos": 5,
+     "team": "Leicester City",
+     "p": 18,
+     "w": 8,
+     "d": 5,
+     "l": 5,
+     "gf": 27,
+     "ga": 23,
+     "pts": 29,
+     "tid": 46,
+     "form": "WDWLW"
+    },
+    {
+     "pos": 6,
      "team": "Bradford City",
      "p": 17,
      "w": 7,
@@ -741,20 +754,20 @@
      "form": "LDWDD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Sheffield Wednesday",
-     "p": 18,
+     "p": 19,
      "w": 7,
      "d": 6,
-     "l": 5,
+     "l": 6,
      "gf": 29,
-     "ga": 21,
+     "ga": 23,
      "pts": 27,
      "tid": 74,
-     "form": "WWDLL"
+     "form": "WDLLL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Cambridge United",
      "p": 17,
      "w": 7,
@@ -767,7 +780,7 @@
      "form": "DLLWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Leyton Orient",
      "p": 16,
      "w": 8,
@@ -778,19 +791,6 @@
      "pts": 26,
      "tid": 1373,
      "form": "LWWWW"
-    },
-    {
-     "pos": 9,
-     "team": "Leicester City",
-     "p": 17,
-     "w": 7,
-     "d": 5,
-     "l": 5,
-     "gf": 25,
-     "ga": 23,
-     "pts": 26,
-     "tid": 46,
-     "form": "DWDWL"
     },
     {
      "pos": 10,
@@ -988,7 +988,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-10T00:00:00.000Z"
   },
   {
    "id": "league-two",

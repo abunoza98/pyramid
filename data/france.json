@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-08T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-08T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -560,7 +560,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-09T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -694,18 +694,31 @@
     {
      "pos": 8,
      "team": "Caen",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 1,
-     "l": 6,
-     "gf": 23,
-     "ga": 20,
+     "l": 7,
+     "gf": 25,
+     "ga": 24,
      "pts": 22,
      "tid": 88,
-     "form": "WDWLL"
+     "form": "DWLLL"
     },
     {
      "pos": 9,
+     "team": "Orléans",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 18,
+     "ga": 19,
+     "pts": 20,
+     "tid": 103,
+     "form": "DDWWW"
+    },
+    {
+     "pos": 10,
      "team": "Le Puy",
      "p": 14,
      "w": 5,
@@ -718,7 +731,7 @@
      "form": "WDDDL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Thionville",
      "p": 14,
      "w": 5,
@@ -731,7 +744,7 @@
      "form": "LDWLW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Quevilly-Rouen",
      "p": 14,
      "w": 5,
@@ -744,7 +757,7 @@
      "form": "WLWWL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Paris 13 Atletico",
      "p": 14,
      "w": 4,
@@ -757,7 +770,7 @@
      "form": "WDLDD"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Bastia",
      "p": 14,
      "w": 5,
@@ -768,19 +781,6 @@
      "pts": 18,
      "tid": 1305,
      "form": "DWLWL"
-    },
-    {
-     "pos": 14,
-     "team": "Orléans",
-     "p": 14,
-     "w": 4,
-     "d": 5,
-     "l": 5,
-     "gf": 14,
-     "ga": 17,
-     "pts": 17,
-     "tid": 103,
-     "form": "LDDWW"
     },
     {
      "pos": 15,
@@ -835,7 +835,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-10T00:00:00.000Z"
   }
  ]
 }
