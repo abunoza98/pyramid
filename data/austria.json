@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-08T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -183,7 +183,7 @@
      "form": "DLLLW"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -233,31 +233,44 @@
     {
      "pos": 2,
      "team": "First Vienna",
-     "p": 15,
-     "w": 11,
+     "p": 16,
+     "w": 12,
      "d": 2,
      "l": 2,
-     "gf": 28,
+     "gf": 30,
      "ga": 18,
-     "pts": 35,
+     "pts": 38,
      "tid": 4990,
-     "form": "LDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 3,
      "team": "Admira Wacker",
-     "p": 15,
+     "p": 16,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 19,
-     "ga": 15,
-     "pts": 26,
+     "gf": 20,
+     "ga": 16,
+     "pts": 27,
      "tid": 1023,
-     "form": "LDWWD"
+     "form": "DWWDD"
     },
     {
      "pos": 4,
+     "team": "Floridsdorfer AC",
+     "p": 16,
+     "w": 7,
+     "d": 3,
+     "l": 6,
+     "gf": 27,
+     "ga": 25,
+     "pts": 24,
+     "tid": 1395,
+     "form": "LWWWD"
+    },
+    {
+     "pos": 5,
      "team": "Austria Wien II",
      "p": 15,
      "w": 7,
@@ -268,19 +281,6 @@
      "pts": 24,
      "tid": 2860,
      "form": "WDLLD"
-    },
-    {
-     "pos": 5,
-     "team": "Floridsdorfer AC",
-     "p": 15,
-     "w": 7,
-     "d": 2,
-     "l": 6,
-     "gf": 26,
-     "ga": 24,
-     "pts": 23,
-     "tid": 1395,
-     "form": "DLWWW"
     },
     {
      "pos": 6,
@@ -297,6 +297,19 @@
     },
     {
      "pos": 7,
+     "team": "SKU Amstetten",
+     "p": 16,
+     "w": 5,
+     "d": 7,
+     "l": 4,
+     "gf": 22,
+     "ga": 22,
+     "pts": 22,
+     "tid": 1404,
+     "form": "LDLWD"
+    },
+    {
+     "pos": 8,
      "team": "Voitsberg",
      "p": 15,
      "w": 6,
@@ -307,19 +320,6 @@
      "pts": 21,
      "tid": 8332,
      "form": "LWWWL"
-    },
-    {
-     "pos": 8,
-     "team": "SKU Amstetten",
-     "p": 15,
-     "w": 5,
-     "d": 6,
-     "l": 4,
-     "gf": 22,
-     "ga": 22,
-     "pts": 21,
-     "tid": 1404,
-     "form": "LLDLW"
     },
     {
      "pos": 9,
@@ -389,28 +389,28 @@
     {
      "pos": 14,
      "team": "SV Kapfenberg",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 9,
      "gf": 18,
      "ga": 29,
-     "pts": 14,
+     "pts": 15,
      "tid": 1401,
-     "form": "DLWWL"
+     "form": "LWWLD"
     },
     {
      "pos": 15,
      "team": "Rapid Wien II",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 2,
-     "l": 10,
+     "l": 11,
      "gf": 16,
-     "ga": 33,
+     "ga": 35,
      "pts": 11,
      "tid": 8247,
-     "form": "LDLLW"
+     "form": "DLLWL"
     },
     {
      "pos": 16,
@@ -426,7 +426,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-08T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "regionalliga",

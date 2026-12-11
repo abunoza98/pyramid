@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "DLLDL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -335,41 +335,41 @@
     {
      "pos": 2,
      "team": "1. FC Magdeburg",
-     "p": 14,
+     "p": 15,
      "w": 9,
-     "d": 2,
+     "d": 3,
      "l": 3,
-     "gf": 32,
-     "ga": 16,
-     "pts": 29,
+     "gf": 33,
+     "ga": 17,
+     "pts": 30,
      "tid": 179,
-     "form": "DWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 3,
      "team": "1. FC Kaiserslautern",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 3,
-     "gf": 15,
-     "ga": 14,
-     "pts": 25,
+     "gf": 17,
+     "ga": 16,
+     "pts": 26,
      "tid": 745,
-     "form": "LWDLW"
+     "form": "WDLWD"
     },
     {
      "pos": 4,
      "team": "1. FC Nürnberg",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 4,
-     "gf": 29,
-     "ga": 21,
-     "pts": 24,
+     "gf": 30,
+     "ga": 22,
+     "pts": 25,
      "tid": 171,
-     "form": "WWLLL"
+     "form": "WLLLD"
     },
     {
      "pos": 5,
@@ -386,6 +386,19 @@
     },
     {
      "pos": 6,
+     "team": "Arminia Bielefeld",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 21,
+     "ga": 20,
+     "pts": 20,
+     "tid": 188,
+     "form": "WLDDD"
+    },
+    {
+     "pos": 7,
      "team": "VfL Bochum",
      "p": 14,
      "w": 6,
@@ -396,19 +409,6 @@
      "pts": 20,
      "tid": 176,
      "form": "WWLWW"
-    },
-    {
-     "pos": 7,
-     "team": "Arminia Bielefeld",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 19,
-     "ga": 18,
-     "pts": 19,
-     "tid": 188,
-     "form": "WWLDD"
     },
     {
      "pos": 8,
@@ -554,7 +554,7 @@
      "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -848,7 +848,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-10T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -75,6 +75,19 @@
     },
     {
      "pos": 3,
+     "team": "Amed SK",
+     "p": 15,
+     "w": 9,
+     "d": 3,
+     "l": 3,
+     "gf": 35,
+     "ga": 19,
+     "pts": 30,
+     "tid": 3579,
+     "form": "LLWDW"
+    },
+    {
+     "pos": 4,
      "team": "Beşiktaş",
      "p": 14,
      "w": 9,
@@ -85,19 +98,6 @@
      "pts": 29,
      "tid": 549,
      "form": "DWWDW"
-    },
-    {
-     "pos": 4,
-     "team": "Amed SK",
-     "p": 14,
-     "w": 8,
-     "d": 3,
-     "l": 3,
-     "gf": 31,
-     "ga": 19,
-     "pts": 27,
-     "tid": 3579,
-     "form": "WLLWD"
     },
     {
      "pos": 5,
@@ -180,15 +180,15 @@
     {
      "pos": 11,
      "team": "Çorum FK",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
+     "l": 9,
      "gf": 23,
-     "ga": 29,
+     "ga": 33,
      "pts": 16,
      "tid": 6343,
-     "form": "WLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 12,
@@ -282,7 +282,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -409,6 +409,19 @@
     },
     {
      "pos": 8,
+     "team": "Antalyaspor",
+     "p": 18,
+     "w": 8,
+     "d": 3,
+     "l": 7,
+     "gf": 27,
+     "ga": 25,
+     "pts": 27,
+     "tid": 1005,
+     "form": "DLWDW"
+    },
+    {
+     "pos": 9,
      "team": "Mardin 1969",
      "p": 16,
      "w": 7,
@@ -419,19 +432,6 @@
      "pts": 25,
      "tid": 6533,
      "form": "WWDLL"
-    },
-    {
-     "pos": 9,
-     "team": "Antalyaspor",
-     "p": 17,
-     "w": 7,
-     "d": 3,
-     "l": 7,
-     "gf": 25,
-     "ga": 24,
-     "pts": 24,
-     "tid": 1005,
-     "form": "DDLWD"
     },
     {
      "pos": 10,
@@ -488,15 +488,15 @@
     {
      "pos": 14,
      "team": "Manisa FK",
-     "p": 17,
+     "p": 18,
      "w": 4,
      "d": 6,
-     "l": 7,
-     "gf": 25,
-     "ga": 26,
+     "l": 8,
+     "gf": 26,
+     "ga": 28,
      "pts": 18,
      "tid": 3597,
-     "form": "WLWDD"
+     "form": "LWDDL"
     },
     {
      "pos": 15,
@@ -578,7 +578,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-10T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "2-lig",
