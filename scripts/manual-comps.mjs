@@ -74,7 +74,9 @@ function build(cfg, def, ed, clubs) {
   for (const f of fixtures) { groupOf[f.id] = f._g; delete f._g; delete f._r; delete f._k; }
 
   // Group tables from the results: 3 for a win, 1 for a draw; with shootouts, the shootout winner gets one more.
-  // Ordered by points, then goal difference, then goals scored (how the 2025 tables were settled).
+  // Ordered by points, then goal difference, then goals scored (how the 2025 tables were settled). An edition
+  // with tiebreak "wins" puts wins before goal difference: the official 2026 tables rank Bayswater (4 wins, +5)
+  // above Oakleigh (3 wins, +6), both on 13 points.
   const groups = Object.entries(ed.groups).map(([letter, names]) => {
     const rows = names.map((n) => ({ team: n, tid: (clubs[n] || {}).tid || undefined, p: 0, w: 0, d: 0, l: 0, gf: 0, ga: 0, pts: 0, form: "" }));
     const row = (n) => rows.find((r) => r.team === n);
@@ -88,7 +90,8 @@ function build(cfg, def, ed, clubs) {
         else { r.d++; r.pts += 1 + (ed.shootoutPoints && f.so === side ? 1 : 0); r.form += "D"; }
       }
     }
-    rows.sort((a, b) => b.pts - a.pts || (b.gf - b.ga) - (a.gf - a.ga) || b.gf - a.gf || a.team.localeCompare(b.team));
+    const byWins = ed.tiebreak === "wins";
+    rows.sort((a, b) => b.pts - a.pts || (byWins ? b.w - a.w : 0) || (b.gf - b.ga) - (a.gf - a.ga) || b.gf - a.gf || a.team.localeCompare(b.team));
     rows.forEach((r, i) => { r.pos = i + 1; r.form = r.form.slice(-5); if (!r.tid) delete r.tid; });
     return { name: `Group ${letter}`, rows };
   });
