@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-11T00:00:00.000Z",
+ "updated": "2026-12-12T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -180,15 +180,15 @@
     {
      "pos": 11,
      "team": "Hamburger SV",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 1,
-     "l": 6,
-     "gf": 12,
-     "ga": 25,
+     "l": 7,
+     "gf": 13,
+     "ga": 28,
      "pts": 16,
      "tid": 175,
-     "form": "LWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 12,
@@ -245,15 +245,15 @@
     {
      "pos": 16,
      "team": "Schalke 04",
-     "p": 12,
-     "w": 1,
+     "p": 13,
+     "w": 2,
      "d": 4,
      "l": 7,
-     "gf": 6,
-     "ga": 20,
-     "pts": 7,
+     "gf": 9,
+     "ga": 21,
+     "pts": 10,
      "tid": 174,
-     "form": "LLDLL"
+     "form": "LDLLW"
     },
     {
      "pos": 17,
@@ -282,7 +282,7 @@
      "form": "DLLDL"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -554,7 +554,7 @@
      "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -590,13 +590,13 @@
     {
      "pos": 1,
      "team": "Viktoria Köln",
-     "p": 16,
-     "w": 12,
+     "p": 17,
+     "w": 13,
      "d": 2,
      "l": 2,
-     "gf": 50,
+     "gf": 51,
      "ga": 21,
-     "pts": 38,
+     "pts": 41,
      "tid": 1620,
      "form": "WWWWW"
     },
@@ -733,15 +733,15 @@
     {
      "pos": 12,
      "team": "Fortuna Düsseldorf",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 5,
-     "l": 6,
+     "l": 7,
      "gf": 19,
-     "ga": 21,
+     "ga": 22,
      "pts": 20,
      "tid": 158,
-     "form": "DLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 13,

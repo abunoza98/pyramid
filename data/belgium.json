@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-06T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -138,15 +138,15 @@
     {
      "pos": 7,
      "team": "Genk",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 24,
-     "ga": 18,
+     "ga": 20,
      "pts": 19,
      "tid": 742,
-     "form": "WLLWD"
+     "form": "LLWDL"
     },
     {
      "pos": 8,
@@ -163,6 +163,19 @@
     },
     {
      "pos": 9,
+     "team": "OH Leuven",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 16,
+     "ga": 20,
+     "pts": 16,
+     "tid": 260,
+     "form": "WWLDW"
+    },
+    {
+     "pos": 10,
      "team": "Cercle Brugge",
      "p": 13,
      "w": 4,
@@ -175,7 +188,7 @@
      "form": "LWWWW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Zulte Waregem",
      "p": 13,
      "w": 4,
@@ -188,7 +201,7 @@
      "form": "LLLDW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Westerlo",
      "p": 13,
      "w": 4,
@@ -201,7 +214,7 @@
      "form": "DLLLL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "SK Beveren",
      "p": 13,
      "w": 4,
@@ -214,7 +227,7 @@
      "form": "DLLWD"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Sint-Truiden",
      "p": 13,
      "w": 3,
@@ -225,19 +238,6 @@
      "pts": 13,
      "tid": 735,
      "form": "LLWDD"
-    },
-    {
-     "pos": 14,
-     "team": "OH Leuven",
-     "p": 13,
-     "w": 3,
-     "d": 4,
-     "l": 6,
-     "gf": 14,
-     "ga": 20,
-     "pts": 13,
-     "tid": 260,
-     "form": "DWWLD"
     },
     {
      "pos": 15,
@@ -292,7 +292,7 @@
      "form": "DLLLD"
     }
    ],
-   "updated": "2026-12-02T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -361,15 +361,15 @@
     {
      "pos": 3,
      "team": "AS Eupen",
-     "p": 12,
-     "w": 7,
+     "p": 13,
+     "w": 8,
      "d": 2,
      "l": 3,
-     "gf": 24,
-     "ga": 16,
-     "pts": 23,
+     "gf": 28,
+     "ga": 18,
+     "pts": 26,
      "tid": 739,
-     "form": "LWDDW"
+     "form": "WDDWW"
     },
     {
      "pos": 4,
@@ -413,28 +413,28 @@
     {
      "pos": 7,
      "team": "Excelsior Virton",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 2,
-     "l": 5,
+     "l": 6,
      "gf": 20,
-     "ga": 18,
+     "ga": 21,
      "pts": 17,
      "tid": 4715,
-     "form": "WLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 8,
      "team": "Gent II",
-     "p": 12,
+     "p": 13,
      "w": 4,
      "d": 3,
-     "l": 5,
-     "gf": 16,
-     "ga": 24,
+     "l": 6,
+     "gf": 18,
+     "ga": 28,
      "pts": 15,
      "tid": 19685,
-     "form": "WDWLL"
+     "form": "DWLLL"
     },
     {
      "pos": 9,
@@ -464,6 +464,19 @@
     },
     {
      "pos": 11,
+     "team": "Liège",
+     "p": 13,
+     "w": 4,
+     "d": 2,
+     "l": 7,
+     "gf": 21,
+     "ga": 28,
+     "pts": 14,
+     "tid": 6220,
+     "form": "LWLWW"
+    },
+    {
+     "pos": 12,
      "team": "Club Brugge II",
      "p": 11,
      "w": 3,
@@ -474,19 +487,6 @@
      "pts": 13,
      "tid": 14130,
      "form": "DLLDW"
-    },
-    {
-     "pos": 12,
-     "team": "Liège",
-     "p": 12,
-     "w": 3,
-     "d": 2,
-     "l": 7,
-     "gf": 18,
-     "ga": 28,
-     "pts": 11,
-     "tid": 6220,
-     "form": "LLWLW"
     },
     {
      "pos": 13,
@@ -528,7 +528,7 @@
      "form": "WWLDL"
     }
    ],
-   "updated": "2026-12-06T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   }
  ]
 }

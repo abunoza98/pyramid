@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-10T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -296,7 +296,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -424,6 +424,19 @@
     },
     {
      "pos": 8,
+     "team": "Bolton Wanderers",
+     "p": 21,
+     "w": 9,
+     "d": 3,
+     "l": 9,
+     "gf": 32,
+     "ga": 37,
+     "pts": 30,
+     "tid": 68,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 9,
      "team": "Sheffield United",
      "p": 20,
      "w": 7,
@@ -436,7 +449,7 @@
      "form": "WDDDD"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Queens Park Rangers",
      "p": 20,
      "w": 7,
@@ -449,20 +462,20 @@
      "form": "WDDLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Wrexham",
-     "p": 20,
+     "p": 21,
      "w": 7,
      "d": 8,
-     "l": 5,
+     "l": 6,
      "gf": 24,
-     "ga": 22,
+     "ga": 23,
      "pts": 29,
      "tid": 1837,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Portsmouth",
      "p": 20,
      "w": 8,
@@ -475,7 +488,7 @@
      "form": "DWLLW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Blackburn Rovers",
      "p": 20,
      "w": 8,
@@ -488,7 +501,7 @@
      "form": "DWWLD"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "West Ham United",
      "p": 20,
      "w": 7,
@@ -501,7 +514,7 @@
      "form": "DLWDL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Norwich City",
      "p": 20,
      "w": 8,
@@ -512,19 +525,6 @@
      "pts": 28,
      "tid": 71,
      "form": "WDDDD"
-    },
-    {
-     "pos": 15,
-     "team": "Bolton Wanderers",
-     "p": 20,
-     "w": 8,
-     "d": 3,
-     "l": 9,
-     "gf": 31,
-     "ga": 37,
-     "pts": 27,
-     "tid": 68,
-     "form": "DLWWW"
     },
     {
      "pos": 16,
@@ -644,7 +644,7 @@
      "form": "DWDDL"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-10T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1727,7 +1727,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-09T00:00:00.000Z",
+     "updated": "2026-12-11T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2045,7 +2045,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-09T00:00:00.000Z",
+     "updated": "2026-12-11T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   }
  ]
 }

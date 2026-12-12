@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-11T00:00:00.000Z",
+ "updated": "2026-12-12T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -185,6 +185,19 @@
     },
     {
      "pos": 11,
+     "team": "Toulouse",
+     "p": 14,
+     "w": 4,
+     "d": 6,
+     "l": 4,
+     "gf": 20,
+     "ga": 20,
+     "pts": 18,
+     "tid": 96,
+     "form": "WDWLD"
+    },
+    {
+     "pos": 12,
      "team": "Lens",
      "p": 13,
      "w": 5,
@@ -195,19 +208,6 @@
      "pts": 17,
      "tid": 116,
      "form": "LLDWL"
-    },
-    {
-     "pos": 12,
-     "team": "Toulouse",
-     "p": 13,
-     "w": 4,
-     "d": 5,
-     "l": 4,
-     "gf": 19,
-     "ga": 19,
-     "pts": 17,
-     "tid": 96,
-     "form": "LWDWL"
     },
     {
      "pos": 13,
@@ -238,15 +238,15 @@
     {
      "pos": 15,
      "team": "Auxerre",
-     "p": 13,
+     "p": 14,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 15,
-     "ga": 28,
-     "pts": 12,
+     "gf": 16,
+     "ga": 29,
+     "pts": 13,
      "tid": 108,
-     "form": "LLDLD"
+     "form": "LDLDD"
     },
     {
      "pos": 16,
@@ -288,7 +288,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -341,15 +341,15 @@
     {
      "pos": 2,
      "team": "Nancy",
-     "p": 14,
+     "p": 15,
      "w": 9,
-     "d": 2,
+     "d": 3,
      "l": 3,
-     "gf": 18,
-     "ga": 9,
-     "pts": 29,
+     "gf": 19,
+     "ga": 10,
+     "pts": 30,
      "tid": 102,
-     "form": "WWWWD"
+     "form": "WWWDD"
     },
     {
      "pos": 3,
@@ -379,6 +379,19 @@
     },
     {
      "pos": 5,
+     "team": "Dunkerque",
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 27,
+     "ga": 23,
+     "pts": 24,
+     "tid": 1304,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 6,
      "team": "Metz",
      "p": 14,
      "w": 6,
@@ -391,20 +404,33 @@
      "form": "DLWWW"
     },
     {
-     "pos": 6,
-     "team": "Dunkerque",
-     "p": 14,
+     "pos": 7,
+     "team": "Dijon",
+     "p": 15,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 5,
-     "gf": 23,
-     "ga": 21,
-     "pts": 21,
-     "tid": 1304,
-     "form": "DLWWW"
+     "gf": 22,
+     "ga": 20,
+     "pts": 22,
+     "tid": 89,
+     "form": "WWLDW"
     },
     {
-     "pos": 7,
+     "pos": 8,
+     "team": "Annecy",
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 23,
+     "ga": 25,
+     "pts": 21,
+     "tid": 3012,
+     "form": "LLWDD"
+    },
+    {
+     "pos": 9,
      "team": "Pau",
      "p": 14,
      "w": 6,
@@ -417,20 +443,7 @@
      "form": "WWLLL"
     },
     {
-     "pos": 8,
-     "team": "Annecy",
-     "p": 14,
-     "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 21,
-     "ga": 23,
-     "pts": 20,
-     "tid": 3012,
-     "form": "WLLWD"
-    },
-    {
-     "pos": 9,
+     "pos": 10,
      "team": "Red Star",
      "p": 14,
      "w": 6,
@@ -443,82 +456,69 @@
      "form": "LLLWL"
     },
     {
-     "pos": 10,
-     "team": "Dijon",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 21,
-     "ga": 20,
-     "pts": 19,
-     "tid": 89,
-     "form": "LWWLD"
-    },
-    {
      "pos": 11,
-     "team": "Guingamp",
-     "p": 14,
-     "w": 5,
-     "d": 2,
-     "l": 7,
-     "gf": 19,
-     "ga": 22,
-     "pts": 17,
-     "tid": 90,
-     "form": "WWLLW"
+     "team": "Boulogne",
+     "p": 15,
+     "w": 4,
+     "d": 7,
+     "l": 4,
+     "gf": 18,
+     "ga": 15,
+     "pts": 19,
+     "tid": 1299,
+     "form": "LWLWW"
     },
     {
      "pos": 12,
-     "team": "Boulogne",
-     "p": 14,
-     "w": 3,
-     "d": 7,
-     "l": 4,
-     "gf": 15,
-     "ga": 13,
-     "pts": 16,
-     "tid": 1299,
-     "form": "DLWLW"
+     "team": "Nantes",
+     "p": 15,
+     "w": 4,
+     "d": 5,
+     "l": 6,
+     "gf": 18,
+     "ga": 21,
+     "pts": 17,
+     "tid": 83,
+     "form": "DWWDD"
     },
     {
      "pos": 13,
-     "team": "Nantes",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 16,
-     "ga": 19,
-     "pts": 16,
-     "tid": 83,
-     "form": "LDWWD"
+     "team": "Guingamp",
+     "p": 15,
+     "w": 5,
+     "d": 2,
+     "l": 8,
+     "gf": 19,
+     "ga": 23,
+     "pts": 17,
+     "tid": 90,
+     "form": "WLLWL"
     },
     {
      "pos": 14,
      "team": "Rodez",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 1,
-     "l": 8,
-     "gf": 20,
-     "ga": 25,
+     "l": 9,
+     "gf": 22,
+     "ga": 28,
      "pts": 16,
      "tid": 1301,
-     "form": "WWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 15,
      "team": "Laval",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 4,
-     "l": 7,
-     "gf": 18,
-     "ga": 26,
+     "l": 8,
+     "gf": 20,
+     "ga": 30,
      "pts": 13,
      "tid": 433,
-     "form": "LWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 16,
@@ -536,15 +536,15 @@
     {
      "pos": 17,
      "team": "Clermont",
-     "p": 14,
+     "p": 15,
      "w": 1,
-     "d": 8,
+     "d": 9,
      "l": 5,
-     "gf": 13,
-     "ga": 22,
-     "pts": 11,
+     "gf": 14,
+     "ga": 23,
+     "pts": 12,
      "tid": 99,
-     "form": "LDWLL"
+     "form": "DWLLD"
     },
     {
      "pos": 18,
@@ -560,7 +560,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-09T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -835,7 +835,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-10T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   }
  ]
 }

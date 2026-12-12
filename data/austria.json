@@ -67,6 +67,19 @@
     },
     {
      "pos": 4,
+     "team": "TSV Hartberg",
+     "p": 16,
+     "w": 7,
+     "d": 3,
+     "l": 6,
+     "gf": 30,
+     "ga": 23,
+     "pts": 24,
+     "tid": 1072,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 5,
      "team": "SV Ried",
      "p": 15,
      "w": 6,
@@ -79,7 +92,7 @@
      "form": "DLWDW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Sturm Graz",
      "p": 15,
      "w": 6,
@@ -90,19 +103,6 @@
      "pts": 22,
      "tid": 637,
      "form": "DLLLW"
-    },
-    {
-     "pos": 6,
-     "team": "TSV Hartberg",
-     "p": 15,
-     "w": 6,
-     "d": 3,
-     "l": 6,
-     "gf": 25,
-     "ga": 23,
-     "pts": 21,
-     "tid": 1072,
-     "form": "WWLDL"
     },
     {
      "pos": 7,
@@ -146,15 +146,15 @@
     {
      "pos": 10,
      "team": "Austria Lustenau",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 2,
-     "l": 9,
+     "l": 10,
      "gf": 19,
-     "ga": 38,
+     "ga": 43,
      "pts": 14,
      "tid": 1399,
-     "form": "LWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 11,
@@ -220,15 +220,15 @@
     {
      "pos": 1,
      "team": "Blau-Weiß Linz",
-     "p": 15,
+     "p": 16,
      "w": 13,
      "d": 1,
-     "l": 1,
-     "gf": 46,
-     "ga": 8,
+     "l": 2,
+     "gf": 47,
+     "ga": 10,
      "pts": 40,
      "tid": 1394,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 2,
@@ -271,6 +271,19 @@
     },
     {
      "pos": 5,
+     "team": "Voitsberg",
+     "p": 16,
+     "w": 7,
+     "d": 3,
+     "l": 6,
+     "gf": 32,
+     "ga": 29,
+     "pts": 24,
+     "tid": 8332,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 6,
      "team": "Austria Wien II",
      "p": 15,
      "w": 7,
@@ -283,7 +296,7 @@
      "form": "WDLLD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Wacker Innsbruck",
      "p": 15,
      "w": 7,
@@ -296,7 +309,7 @@
      "form": "LWWLW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "SKU Amstetten",
      "p": 16,
      "w": 5,
@@ -307,19 +320,6 @@
      "pts": 22,
      "tid": 1404,
      "form": "LDLWD"
-    },
-    {
-     "pos": 8,
-     "team": "Voitsberg",
-     "p": 15,
-     "w": 6,
-     "d": 3,
-     "l": 6,
-     "gf": 30,
-     "ga": 28,
-     "pts": 21,
-     "tid": 8332,
-     "form": "LWWWL"
     },
     {
      "pos": 9,

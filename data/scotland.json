@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-07T00:00:00.000Z",
+ "updated": "2026-12-11T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -189,7 +189,7 @@
      "form": "LLWLW"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -229,15 +229,15 @@
     {
      "pos": 1,
      "team": "Partick Thistle",
-     "p": 17,
-     "w": 10,
+     "p": 18,
+     "w": 11,
      "d": 5,
      "l": 2,
-     "gf": 24,
-     "ga": 10,
-     "pts": 35,
+     "gf": 28,
+     "ga": 11,
+     "pts": 38,
      "tid": 901,
-     "form": "LWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -307,15 +307,15 @@
     {
      "pos": 7,
      "team": "Arbroath",
-     "p": 17,
+     "p": 18,
      "w": 6,
      "d": 2,
-     "l": 9,
-     "gf": 16,
-     "ga": 26,
+     "l": 10,
+     "gf": 17,
+     "ga": 30,
      "pts": 20,
      "tid": 4249,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 8,
@@ -357,7 +357,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -525,7 +525,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -690,7 +690,7 @@
      "form": "LLWDL"
     }
    ],
-   "updated": "2026-12-07T00:00:00.000Z"
+   "updated": "2026-12-11T00:00:00.000Z"
   }
  ]
 }
