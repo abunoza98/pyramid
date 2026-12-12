@@ -1,11 +1,12 @@
 {
-  "_note": "Kept by hand: see 2025.json for the fields. Kick-off times with +11:00 are Melbourne time as listed by austadiums.com; d alone = time not confirmed. Group-stage draws go to a shootout: so = its winner.",
+  "_note": "Kept by hand: see 2025.json for the fields. Kick-off times with +11:00 are Melbourne time as listed by austadiums.com; d alone = time not confirmed. Group-stage draws go to a shootout: so = its winner. tiebreak wins = clubs level on points are ordered by wins before goal difference, as the official tables are.",
   "name": "Australian Championship",
   "season": "2026",
   "year": 2026,
-  "updated": "2026-11-02",
+  "updated": "2026-12-12",
   "rounds": 6,
   "shootoutPoints": true,
+  "tiebreak": "wins",
   "foundation": ["APIA Leichhardt Tigers", "Avondale", "Marconi Stallions", "Preston Lions", "South Melbourne", "Sydney Olympic", "Sydney United", "Wollongong Wolves"],
   "groups": {
     "A": ["South Melbourne", "Sydney United", "Canberra FC", "Sutherland Sharks"],
@@ -13,8 +14,8 @@
     "C": ["Marconi Stallions", "Sydney Olympic", "Oakleigh Cannons", "Bayswater City"],
     "D": ["Preston Lions", "Wollongong Wolves", "South Hobart", "Lions FC"]
   },
-  "notes": [],
-  "sources": ["https://www.austadiums.com/sport/comp/aus-championship/fixture?season=2026", "https://www.betexplorer.com/football/australia/australian-championship/results/", "https://football360.com.au/australian-championship-results-broadmeadow-avondale-jyden-harb-marconi-oakleigh/", "https://greekcitytimes.com/2026/10/24/south-melbourne-bonus-point/", "https://www.austadiums.com/sport/comp/aus-championship/results", "https://www.illawarramercury.com.au/story/9379368/wollongong-wolves-beat-south-hobart-2-0-at-macedonia-park/", "https://australianchampionship.com.au/", "https://www.newcastleherald.com.au/story/9382134/pure-magic-sublime-strike-a-reward-for-hard-work-as-broadmeadow-continues-rise/", "https://www.licorice-allsports.com/post/proteas-set-australia-a-288-run-decider-geelong-storm-into-aflw-top-two-as-sixers-steal-wbbl-thrill", "https://www.tvcentral.com.au/free-to-air/sbs2/tonight-australian-championship-canberra-croatia-south-melbourne-sbs-2-29-october-2026/", "https://australianchampionship.com.au/sites/default/files/2026-09/Australian%20Championship%202026%20-%20Fixtures.pdf", "https://football360.com.au/ali-el-sabeh-cancer-comeback-harbas-goal-sydney-united-sutherland-sharks-australian-championship/", "https://www.livescores.com/football/2026-10-31/", "https://football360.com.au/wests-apia-rout-avondale-homecoming/"],
+  "notes": ["Preston Lions won the second Australian Championship, their first national title, beating South Melbourne 3-1 in the final at AAMI Park."],
+  "sources": ["https://www.austadiums.com/sport/comp/aus-championship/fixture?season=2026", "https://www.betexplorer.com/football/australia/australian-championship/results/", "https://football360.com.au/australian-championship-results-broadmeadow-avondale-jyden-harb-marconi-oakleigh/", "https://greekcitytimes.com/2026/10/24/south-melbourne-bonus-point/", "https://www.austadiums.com/sport/comp/aus-championship/results", "https://www.illawarramercury.com.au/story/9379368/wollongong-wolves-beat-south-hobart-2-0-at-macedonia-park/", "https://australianchampionship.com.au/", "https://www.newcastleherald.com.au/story/9382134/pure-magic-sublime-strike-a-reward-for-hard-work-as-broadmeadow-continues-rise/", "https://www.licorice-allsports.com/post/proteas-set-australia-a-288-run-decider-geelong-storm-into-aflw-top-two-as-sixers-steal-wbbl-thrill", "https://www.tvcentral.com.au/free-to-air/sbs2/tonight-australian-championship-canberra-croatia-south-melbourne-sbs-2-29-october-2026/", "https://australianchampionship.com.au/sites/default/files/2026-09/Australian%20Championship%202026%20-%20Fixtures.pdf", "https://football360.com.au/ali-el-sabeh-cancer-comeback-harbas-goal-sydney-united-sutherland-sharks-australian-championship/", "https://www.livescores.com/football/2026-10-31/", "https://football360.com.au/wests-apia-rout-avondale-homecoming/", "https://australianchampionship.com.au/fixtures", "https://www.betexplorer.com/football/australia/australian-championship/", "https://greekherald.com.au/sports/south-melbourne-secure-bonus-point-in-dramatic-penalty-shootout/", "https://greekherald.com.au/sports/oakleigh-cannons-defeat-sydney-olympic-2-0-in-historic-away-win/", "https://neoskosmos.com/en/2026/11/06/sport/australian-championship-clinical-cannons-sink-sydney-olympic-to-tighten-grip-on-qualification-spot/", "https://www.footballaustralia.com.au/news/traditional-clubs-headline-australian-championship-final-four", "https://australianchampionship.com.au/news/preston-lions-win-first-national-title-pulsating-win-over-south-melbourne", "https://neoskosmos.com/en/2026/12/11/sport/football/south-melbourne-fall-to-preston-lions-in-australian-championship-final/", "https://greekcitytimes.com/2026/11/27/south-melbourne/"],
   "matches": [
     { "g": "D", "d": "2026-10-15", "h": "Preston Lions", "a": "Wollongong Wolves", "s": [0, 0], "so": "a" },
     { "g": "B", "d": "2026-10-16", "h": "Adelaide City", "a": "Avondale", "s": [2, 2], "so": "a" },
@@ -43,13 +44,41 @@
     { "g": "B", "at": "2026-11-01T15:00+11:00", "h": "APIA Leichhardt Tigers", "a": "Avondale", "s": [5, 2], "v": "Lambert Park" },
     { "g": "C", "at": "2026-11-01T15:00+08:00", "h": "Bayswater City", "a": "Oakleigh Cannons", "s": [0, 0], "pen": [2, 4], "so": "a", "v": "Frank Drago Reserve" },
 
-    { "g": "C", "at": "2026-11-05T19:30+11:00", "h": "Sydney Olympic", "a": "Oakleigh Cannons", "v": "Sydney Olympic Park Athletic Centre" },
-    { "g": "A", "at": "2026-11-06T19:30+11:00", "h": "Canberra FC", "a": "Sydney United", "v": "Deakin Stadium" },
-    { "g": "C", "at": "2026-11-07T15:00+11:00", "h": "Marconi Stallions", "a": "Bayswater City", "v": "Marconi Stadium" },
-    { "g": "B", "at": "2026-11-07T15:00+11:00", "h": "APIA Leichhardt Tigers", "a": "Broadmeadow Magic", "v": "Lambert Park" },
-    { "g": "D", "at": "2026-11-07T17:00+11:00", "h": "Wollongong Wolves", "a": "Preston Lions", "v": "Macedonia Park" },
-    { "g": "A", "at": "2026-11-07T19:30+11:00", "h": "South Melbourne", "a": "Sutherland Sharks", "v": "Lakeside Stadium" },
-    { "g": "B", "at": "2026-11-08T15:00+11:00", "h": "Avondale", "a": "Adelaide City", "v": "Avenger Park" },
-    { "g": "D", "at": "2026-11-08T15:00+11:00", "h": "South Hobart", "a": "Lions FC", "v": "D'Arcy Street" }
+    { "g": "C", "at": "2026-11-05T19:30+11:00", "h": "Sydney Olympic", "a": "Oakleigh Cannons", "s": [0, 2], "v": "Sydney Olympic Park Athletic Centre" },
+    { "g": "A", "at": "2026-11-06T19:30+11:00", "h": "Canberra FC", "a": "Sydney United", "s": [2, 1], "v": "Deakin Stadium" },
+    { "g": "C", "at": "2026-11-07T15:00+11:00", "h": "Marconi Stallions", "a": "Bayswater City", "s": [1, 4], "v": "Marconi Stadium" },
+    { "g": "B", "at": "2026-11-07T15:00+11:00", "h": "APIA Leichhardt Tigers", "a": "Broadmeadow Magic", "s": [2, 1], "v": "Lambert Park" },
+    { "g": "D", "at": "2026-11-07T17:00+11:00", "h": "Wollongong Wolves", "a": "Preston Lions", "s": [1, 2], "v": "Macedonia Park" },
+    { "g": "A", "at": "2026-11-07T19:30+11:00", "h": "South Melbourne", "a": "Sutherland Sharks", "s": [0, 0], "pen": [6, 5], "so": "h", "v": "Lakeside Stadium" },
+    { "g": "B", "at": "2026-11-08T15:00+11:00", "h": "Avondale", "a": "Adelaide City", "s": [2, 1], "v": "Avenger Park" },
+    { "g": "D", "at": "2026-11-08T15:00+11:00", "h": "South Hobart", "a": "Lions FC", "s": [2, 4], "v": "D'Arcy Street" },
+
+    { "g": "B", "at": "2026-11-12T19:30+11:00", "h": "APIA Leichhardt Tigers", "a": "Adelaide City", "s": [3, 0], "v": "Lambert Park" },
+    { "g": "C", "at": "2026-11-13T19:30+11:00", "h": "Oakleigh Cannons", "a": "Marconi Stallions", "s": [2, 2], "pen": [5, 6], "so": "a", "v": "Jack Edwards Reserve" },
+    { "g": "D", "at": "2026-11-13T19:30+11:00", "h": "Preston Lions", "a": "Lions FC", "s": [3, 1], "v": "BT Connor Reserve" },
+    { "g": "A", "at": "2026-11-14T15:00+11:00", "h": "Sydney United", "a": "South Melbourne", "s": [1, 0], "v": "Sydney United Sports Centre" },
+    { "g": "D", "at": "2026-11-14T15:00+11:00", "h": "South Hobart", "a": "Wollongong Wolves", "s": [1, 4], "v": "D'Arcy Street" },
+    { "g": "C", "at": "2026-11-14T16:30+08:00", "h": "Bayswater City", "a": "Sydney Olympic", "s": [2, 1], "v": "Frank Drago Reserve" },
+    { "g": "B", "at": "2026-11-15T15:00+11:00", "h": "Broadmeadow Magic", "a": "Avondale", "s": [2, 1], "v": "Magic Park" },
+    { "g": "A", "at": "2026-11-15T15:00+11:00", "h": "Sutherland Sharks", "a": "Canberra FC", "s": [3, 0], "v": "Seymour Shaw Stadium" },
+
+    { "g": "D", "at": "2026-11-19T18:30+10:00", "h": "Lions FC", "a": "Wollongong Wolves", "s": [1, 1], "pen": [4, 3], "so": "h", "v": "Luxury Paints Stadium" },
+    { "g": "D", "at": "2026-11-19T19:30+11:00", "h": "Preston Lions", "a": "South Hobart", "s": [6, 0], "v": "BT Connor Reserve" },
+    { "g": "A", "at": "2026-11-20T19:30+11:00", "h": "South Melbourne", "a": "Canberra FC", "s": [5, 2], "v": "Lakeside Stadium" },
+    { "g": "A", "at": "2026-11-20T19:30+11:00", "h": "Sydney United", "a": "Sutherland Sharks", "s": [2, 0], "v": "Sydney United Sports Centre" },
+    { "g": "C", "at": "2026-11-21T15:00+11:00", "h": "Oakleigh Cannons", "a": "Bayswater City", "s": [4, 2], "v": "Jack Edwards Reserve" },
+    { "g": "C", "at": "2026-11-21T15:00+11:00", "h": "Marconi Stallions", "a": "Sydney Olympic", "s": [2, 1], "v": "Marconi Stadium" },
+    { "g": "B", "at": "2026-11-22T14:30+10:30", "h": "Adelaide City", "a": "Broadmeadow Magic", "s": [1, 5], "v": "Adelaide City Park" },
+    { "g": "B", "at": "2026-11-22T15:00+11:00", "h": "Avondale", "a": "APIA Leichhardt Tigers", "s": [2, 1], "v": "Avenger Park" },
+
+    { "stage": "qf", "at": "2026-11-26T19:30+11:00", "h": "South Melbourne", "a": "Oakleigh Cannons", "s": [3, 3], "aet": true, "pen": [4, 2], "v": "Lakeside Stadium" },
+    { "stage": "qf", "at": "2026-11-27T19:30+11:00", "h": "Broadmeadow Magic", "a": "Lions FC", "s": [1, 0], "v": "Magic Park" },
+    { "stage": "qf", "at": "2026-11-28T15:00+11:00", "h": "Preston Lions", "a": "APIA Leichhardt Tigers", "s": [2, 1], "v": "BT Connor Reserve" },
+    { "stage": "qf", "at": "2026-11-28T16:30+08:00", "h": "Bayswater City", "a": "Sydney United", "s": [0, 3], "v": "Frank Drago Reserve" },
+
+    { "stage": "sf", "at": "2026-12-04T19:30+11:00", "h": "Preston Lions", "a": "Sydney United", "s": [1, 0], "v": "BT Connor Reserve" },
+    { "stage": "sf", "at": "2026-12-05T15:00+11:00", "h": "Broadmeadow Magic", "a": "South Melbourne", "s": [1, 4], "v": "Magic Park" },
+
+    { "stage": "final", "at": "2026-12-11T19:30+11:00", "h": "Preston Lions", "a": "South Melbourne", "s": [3, 1], "v": "AAMI Park" }
   ]
 }

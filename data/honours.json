@@ -15,9 +15,17 @@
   },
   "australia/australian-championship": {
     "name": "Australian Championship",
-    "through": 2025,
+    "through": 2026,
     "source": "https://en.wikipedia.org/wiki/Australian_Championship",
     "titles": [
+      {
+        "n": "Preston Lions",
+        "tid": 19705,
+        "v": 1,
+        "years": [
+          "2026"
+        ]
+      },
       {
         "n": "South Melbourne",
         "tid": 3811,
