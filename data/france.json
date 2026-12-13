@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -56,13 +56,13 @@
     {
      "pos": 1,
      "team": "Paris Saint-Germain",
-     "p": 13,
-     "w": 10,
+     "p": 14,
+     "w": 11,
      "d": 2,
      "l": 1,
-     "gf": 29,
+     "gf": 31,
      "ga": 12,
-     "pts": 32,
+     "pts": 35,
      "tid": 85,
      "form": "WWWWW"
     },
@@ -82,15 +82,15 @@
     {
      "pos": 3,
      "team": "Paris FC",
-     "p": 13,
+     "p": 14,
      "w": 7,
      "d": 3,
-     "l": 3,
+     "l": 4,
      "gf": 21,
-     "ga": 11,
+     "ga": 13,
      "pts": 24,
      "tid": 114,
-     "form": "WWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 4,
@@ -134,31 +134,44 @@
     {
      "pos": 7,
      "team": "Brest",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 23,
-     "ga": 16,
+     "ga": 17,
      "pts": 21,
      "tid": 106,
-     "form": "WWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 8,
-     "team": "Nice",
-     "p": 13,
+     "team": "Lens",
+     "p": 14,
      "w": 6,
      "d": 2,
-     "l": 5,
-     "gf": 21,
-     "ga": 17,
+     "l": 6,
+     "gf": 25,
+     "ga": 20,
      "pts": 20,
-     "tid": 84,
-     "form": "WWLWL"
+     "tid": 116,
+     "form": "LDWLW"
     },
     {
      "pos": 9,
+     "team": "Nice",
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 22,
+     "ga": 19,
+     "pts": 20,
+     "tid": 84,
+     "form": "WLWLL"
+    },
+    {
+     "pos": 10,
      "team": "Rennes",
      "p": 13,
      "w": 6,
@@ -171,7 +184,7 @@
      "form": "LLDLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Lorient",
      "p": 13,
      "w": 5,
@@ -184,7 +197,7 @@
      "form": "LWDLW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Toulouse",
      "p": 14,
      "w": 4,
@@ -197,46 +210,46 @@
      "form": "WDWLD"
     },
     {
-     "pos": 12,
-     "team": "Lens",
-     "p": 13,
-     "w": 5,
-     "d": 2,
-     "l": 6,
-     "gf": 23,
-     "ga": 19,
-     "pts": 17,
-     "tid": 116,
-     "form": "LLDWL"
-    },
-    {
      "pos": 13,
      "team": "Le Mans",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 6,
-     "l": 4,
+     "l": 5,
      "gf": 17,
-     "ga": 22,
+     "ga": 24,
      "pts": 15,
      "tid": 1298,
-     "form": "LDWWD"
+     "form": "DWWDL"
     },
     {
      "pos": 14,
-     "team": "Strasbourg",
-     "p": 13,
+     "team": "Troyes",
+     "p": 14,
      "w": 4,
-     "d": 1,
+     "d": 2,
      "l": 8,
-     "gf": 21,
-     "ga": 26,
-     "pts": 13,
-     "tid": 95,
-     "form": "WLLWL"
+     "gf": 13,
+     "ga": 24,
+     "pts": 14,
+     "tid": 110,
+     "form": "LWLLW"
     },
     {
      "pos": 15,
+     "team": "Strasbourg",
+     "p": 14,
+     "w": 4,
+     "d": 1,
+     "l": 9,
+     "gf": 21,
+     "ga": 27,
+     "pts": 13,
+     "tid": 95,
+     "form": "LLWLL"
+    },
+    {
+     "pos": 16,
      "team": "Auxerre",
      "p": 14,
      "w": 3,
@@ -249,46 +262,33 @@
      "form": "LDLDD"
     },
     {
-     "pos": 16,
-     "team": "Troyes",
-     "p": 13,
-     "w": 3,
-     "d": 2,
-     "l": 8,
-     "gf": 12,
-     "ga": 24,
-     "pts": 11,
-     "tid": 110,
-     "form": "WLWLL"
-    },
-    {
      "pos": 17,
      "team": "Angers",
-     "p": 13,
-     "w": 2,
+     "p": 14,
+     "w": 3,
      "d": 2,
      "l": 9,
-     "gf": 12,
+     "gf": 13,
      "ga": 30,
-     "pts": 8,
+     "pts": 11,
      "tid": 77,
-     "form": "LLLLL"
+     "form": "LLLLW"
     },
     {
      "pos": 18,
      "team": "Le Havre",
-     "p": 13,
-     "w": 1,
+     "p": 14,
+     "w": 2,
      "d": 2,
      "l": 10,
-     "gf": 12,
+     "gf": 14,
      "ga": 28,
-     "pts": 5,
+     "pts": 8,
      "tid": 111,
-     "form": "LLLLW"
+     "form": "LLLWW"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -328,15 +328,15 @@
     {
      "pos": 1,
      "team": "Saint-Étienne",
-     "p": 14,
+     "p": 15,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 2,
-     "gf": 26,
-     "ga": 11,
-     "pts": 32,
+     "gf": 29,
+     "ga": 14,
+     "pts": 33,
      "tid": 1063,
-     "form": "WLWWD"
+     "form": "LWWDD"
     },
     {
      "pos": 2,
@@ -353,6 +353,19 @@
     },
     {
      "pos": 3,
+     "team": "Reims",
+     "p": 15,
+     "w": 7,
+     "d": 6,
+     "l": 2,
+     "gf": 27,
+     "ga": 17,
+     "pts": 27,
+     "tid": 93,
+     "form": "WLLWW"
+    },
+    {
+     "pos": 4,
      "team": "Montpellier",
      "p": 14,
      "w": 7,
@@ -363,19 +376,6 @@
      "pts": 25,
      "tid": 82,
      "form": "WWLLD"
-    },
-    {
-     "pos": 4,
-     "team": "Reims",
-     "p": 14,
-     "w": 6,
-     "d": 6,
-     "l": 2,
-     "gf": 25,
-     "ga": 16,
-     "pts": 24,
-     "tid": 93,
-     "form": "DWLLW"
     },
     {
      "pos": 5,
@@ -393,18 +393,31 @@
     {
      "pos": 6,
      "team": "Metz",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 5,
-     "l": 3,
-     "gf": 25,
-     "ga": 20,
+     "l": 4,
+     "gf": 26,
+     "ga": 22,
      "pts": 23,
      "tid": 112,
-     "form": "DLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 7,
+     "team": "Red Star",
+     "p": 15,
+     "w": 7,
+     "d": 2,
+     "l": 6,
+     "gf": 19,
+     "ga": 21,
+     "pts": 23,
+     "tid": 104,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 8,
      "team": "Dijon",
      "p": 15,
      "w": 6,
@@ -417,7 +430,20 @@
      "form": "WWLDW"
     },
     {
-     "pos": 8,
+     "pos": 9,
+     "team": "Pau",
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 23,
+     "ga": 22,
+     "pts": 21,
+     "tid": 1297,
+     "form": "WLLLD"
+    },
+    {
+     "pos": 10,
      "team": "Annecy",
      "p": 15,
      "w": 6,
@@ -428,32 +454,6 @@
      "pts": 21,
      "tid": 3012,
      "form": "LLWDD"
-    },
-    {
-     "pos": 9,
-     "team": "Pau",
-     "p": 14,
-     "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 20,
-     "ga": 19,
-     "pts": 20,
-     "tid": 1297,
-     "form": "WWLLL"
-    },
-    {
-     "pos": 10,
-     "team": "Red Star",
-     "p": 14,
-     "w": 6,
-     "d": 2,
-     "l": 6,
-     "gf": 18,
-     "ga": 21,
-     "pts": 20,
-     "tid": 104,
-     "form": "LLLWL"
     },
     {
      "pos": 11,
@@ -549,18 +549,18 @@
     {
      "pos": 18,
      "team": "Grenoble",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 2,
-     "l": 9,
+     "l": 10,
      "gf": 14,
-     "ga": 25,
+     "ga": 26,
      "pts": 11,
      "tid": 101,
-     "form": "LLWLL"
+     "form": "LWLLL"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -603,93 +603,93 @@
     {
      "pos": 1,
      "team": "La Roche",
-     "p": 14,
+     "p": 15,
      "w": 10,
      "d": 3,
-     "l": 1,
+     "l": 2,
      "gf": 24,
-     "ga": 12,
+     "ga": 15,
      "pts": 33,
      "tid": 9915,
-     "form": "LWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 2,
      "team": "Amiens",
-     "p": 14,
-     "w": 7,
+     "p": 15,
+     "w": 8,
      "d": 5,
      "l": 2,
-     "gf": 20,
-     "ga": 7,
-     "pts": 26,
+     "gf": 23,
+     "ga": 8,
+     "pts": 29,
      "tid": 87,
-     "form": "DDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 3,
      "team": "Rouen",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 2,
      "l": 4,
-     "gf": 23,
+     "gf": 24,
      "ga": 13,
-     "pts": 26,
+     "pts": 29,
      "tid": 3221,
-     "form": "LWWLL"
+     "form": "WWLLW"
     },
     {
      "pos": 4,
      "team": "Versailles",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 2,
      "l": 4,
-     "gf": 24,
+     "gf": 25,
      "ga": 16,
-     "pts": 26,
+     "pts": 29,
      "tid": 3131,
-     "form": "WWLWD"
+     "form": "WLWDW"
     },
     {
      "pos": 5,
-     "team": "Concarneau",
-     "p": 14,
+     "team": "Cannes",
+     "p": 15,
      "w": 6,
-     "d": 5,
-     "l": 3,
-     "gf": 18,
-     "ga": 13,
-     "pts": 23,
-     "tid": 1300,
-     "form": "DLWLW"
+     "d": 7,
+     "l": 2,
+     "gf": 19,
+     "ga": 9,
+     "pts": 25,
+     "tid": 9932,
+     "form": "WLDWW"
     },
     {
      "pos": 6,
-     "team": "Cannes",
-     "p": 14,
-     "w": 5,
-     "d": 7,
-     "l": 2,
-     "gf": 17,
-     "ga": 8,
-     "pts": 22,
-     "tid": 9932,
-     "form": "LWLDW"
+     "team": "Fleury",
+     "p": 15,
+     "w": 7,
+     "d": 4,
+     "l": 4,
+     "gf": 24,
+     "ga": 17,
+     "pts": 25,
+     "tid": 3179,
+     "form": "DLWWW"
     },
     {
      "pos": 7,
-     "team": "Fleury",
-     "p": 14,
+     "team": "Concarneau",
+     "p": 15,
      "w": 6,
-     "d": 4,
+     "d": 5,
      "l": 4,
-     "gf": 21,
-     "ga": 17,
-     "pts": 22,
-     "tid": 3179,
-     "form": "WDLWW"
+     "gf": 18,
+     "ga": 14,
+     "pts": 23,
+     "tid": 1300,
+     "form": "LWLWL"
     },
     {
      "pos": 8,
@@ -706,6 +706,19 @@
     },
     {
      "pos": 9,
+     "team": "Quevilly-Rouen",
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 16,
+     "ga": 18,
+     "pts": 20,
+     "tid": 431,
+     "form": "LWWLD"
+    },
+    {
+     "pos": 10,
      "team": "Orléans",
      "p": 15,
      "w": 5,
@@ -718,124 +731,111 @@
      "form": "DDWWW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Le Puy",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 15,
-     "ga": 13,
+     "ga": 14,
      "pts": 19,
      "tid": 3069,
-     "form": "WDDDL"
-    },
-    {
-     "pos": 11,
-     "team": "Thionville",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 18,
-     "ga": 18,
-     "pts": 19,
-     "tid": 22039,
-     "form": "LDWLW"
+     "form": "DDDLL"
     },
     {
      "pos": 12,
-     "team": "Quevilly-Rouen",
-     "p": 14,
+     "team": "Thionville",
+     "p": 15,
      "w": 5,
      "d": 4,
-     "l": 5,
-     "gf": 15,
-     "ga": 17,
+     "l": 6,
+     "gf": 19,
+     "ga": 21,
      "pts": 19,
-     "tid": 431,
-     "form": "WLWWL"
+     "tid": 22039,
+     "form": "DWLWL"
     },
     {
      "pos": 13,
-     "team": "Paris 13 Atletico",
-     "p": 14,
-     "w": 4,
-     "d": 6,
-     "l": 4,
-     "gf": 13,
-     "ga": 14,
-     "pts": 18,
-     "tid": 9238,
-     "form": "WDLDD"
+     "team": "Bastia",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 17,
+     "ga": 20,
+     "pts": 19,
+     "tid": 1305,
+     "form": "WLWLD"
     },
     {
      "pos": 14,
-     "team": "Bastia",
-     "p": 14,
-     "w": 5,
-     "d": 3,
-     "l": 6,
-     "gf": 16,
-     "ga": 19,
+     "team": "Paris 13 Atletico",
+     "p": 15,
+     "w": 4,
+     "d": 6,
+     "l": 5,
+     "gf": 14,
+     "ga": 17,
      "pts": 18,
-     "tid": 1305,
-     "form": "DWLWL"
+     "tid": 9238,
+     "form": "DLDDL"
     },
     {
      "pos": 15,
      "team": "Valenciennes",
-     "p": 14,
+     "p": 15,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 16,
-     "ga": 21,
-     "pts": 13,
+     "gf": 17,
+     "ga": 22,
+     "pts": 14,
      "tid": 105,
-     "form": "DLDLW"
+     "form": "LDLWD"
     },
     {
      "pos": 16,
-     "team": "Aubagne",
-     "p": 14,
-     "w": 2,
+     "team": "Villefranche",
+     "p": 15,
+     "w": 3,
      "d": 2,
      "l": 10,
-     "gf": 6,
-     "ga": 20,
-     "pts": 8,
-     "tid": 9930,
-     "form": "LLLDL"
+     "gf": 15,
+     "ga": 34,
+     "pts": 11,
+     "tid": 1302,
+     "form": "DLLLW"
     },
     {
      "pos": 17,
-     "team": "Villefranche",
-     "p": 14,
+     "team": "Aubagne",
+     "p": 15,
      "w": 2,
-     "d": 2,
+     "d": 3,
      "l": 10,
-     "gf": 12,
-     "ga": 33,
-     "pts": 8,
-     "tid": 1302,
-     "form": "WDLLL"
+     "gf": 7,
+     "ga": 21,
+     "pts": 9,
+     "tid": 9930,
+     "form": "LLDLD"
     },
     {
      "pos": 18,
      "team": "Bourg-Péronnas",
-     "p": 14,
+     "p": 15,
      "w": 1,
      "d": 3,
-     "l": 10,
-     "gf": 7,
-     "ga": 24,
+     "l": 11,
+     "gf": 8,
+     "ga": 26,
      "pts": 6,
      "tid": 430,
-     "form": "LLDLL"
+     "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   }
  ]
 }

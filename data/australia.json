@@ -132,6 +132,19 @@
     },
     {
      "pos": 8,
+     "team": "Melbourne Victory",
+     "p": 7,
+     "w": 1,
+     "d": 5,
+     "l": 1,
+     "gf": 10,
+     "ga": 10,
+     "pts": 8,
+     "tid": 944,
+     "form": "DDDDW"
+    },
+    {
+     "pos": 9,
      "team": "Perth Glory",
      "p": 7,
      "w": 2,
@@ -142,19 +155,6 @@
      "pts": 7,
      "tid": 940,
      "form": "WWDLL"
-    },
-    {
-     "pos": 9,
-     "team": "Melbourne Victory",
-     "p": 6,
-     "w": 0,
-     "d": 5,
-     "l": 1,
-     "gf": 8,
-     "ga": 9,
-     "pts": 5,
-     "tid": 944,
-     "form": "DDDDD"
     },
     {
      "pos": 10,
@@ -172,15 +172,15 @@
     {
      "pos": 11,
      "team": "Newcastle Jets",
-     "p": 4,
+     "p": 5,
      "w": 0,
      "d": 2,
-     "l": 2,
-     "gf": 4,
-     "ga": 8,
+     "l": 3,
+     "gf": 5,
+     "ga": 10,
      "pts": 2,
      "tid": 946,
-     "form": "DDLL"
+     "form": "DDLLL"
     },
     {
      "pos": 12,

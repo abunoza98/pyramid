@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-11T00:00:00.000Z",
+ "updated": "2026-12-12T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -82,28 +82,28 @@
     {
      "pos": 3,
      "team": "Sporting CP",
-     "p": 13,
-     "w": 8,
+     "p": 14,
+     "w": 9,
      "d": 3,
      "l": 2,
-     "gf": 27,
+     "gf": 31,
      "ga": 15,
-     "pts": 27,
+     "pts": 30,
      "tid": 228,
-     "form": "LWWLW"
+     "form": "WWLWW"
     },
     {
      "pos": 4,
      "team": "Santa Clara",
-     "p": 13,
+     "p": 14,
      "w": 7,
      "d": 4,
-     "l": 2,
+     "l": 3,
      "gf": 20,
-     "ga": 10,
+     "ga": 12,
      "pts": 25,
      "tid": 227,
-     "form": "LWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 5,
@@ -120,19 +120,6 @@
     },
     {
      "pos": 6,
-     "team": "Gil Vicente",
-     "p": 13,
-     "w": 6,
-     "d": 3,
-     "l": 4,
-     "gf": 14,
-     "ga": 10,
-     "pts": 21,
-     "tid": 762,
-     "form": "LDWWL"
-    },
-    {
-     "pos": 7,
      "team": "Braga",
      "p": 13,
      "w": 6,
@@ -143,6 +130,19 @@
      "pts": 21,
      "tid": 217,
      "form": "LWWDW"
+    },
+    {
+     "pos": 7,
+     "team": "Gil Vicente",
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 14,
+     "ga": 14,
+     "pts": 21,
+     "tid": 762,
+     "form": "DWWLL"
     },
     {
      "pos": 8,
@@ -224,6 +224,19 @@
     },
     {
      "pos": 14,
+     "team": "Rio Ave",
+     "p": 14,
+     "w": 3,
+     "d": 3,
+     "l": 8,
+     "gf": 13,
+     "ga": 27,
+     "pts": 12,
+     "tid": 226,
+     "form": "LLDDW"
+    },
+    {
+     "pos": 15,
      "team": "Vitória de Guimarães",
      "p": 13,
      "w": 2,
@@ -236,7 +249,7 @@
      "form": "WDLDD"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Casa Pia",
      "p": 13,
      "w": 2,
@@ -249,27 +262,14 @@
      "form": "WLDDD"
     },
     {
-     "pos": 16,
-     "team": "Rio Ave",
-     "p": 13,
-     "w": 2,
-     "d": 3,
-     "l": 8,
-     "gf": 11,
-     "ga": 26,
-     "pts": 9,
-     "tid": 226,
-     "form": "LLLDD"
-    },
-    {
      "pos": 17,
      "team": "Marítimo",
-     "p": 12,
+     "p": 13,
      "w": 2,
      "d": 2,
-     "l": 8,
-     "gf": 12,
-     "ga": 26,
+     "l": 9,
+     "gf": 13,
+     "ga": 28,
      "pts": 8,
      "tid": 214,
      "form": "LLLLL"
@@ -277,18 +277,18 @@
     {
      "pos": 18,
      "team": "Estoril",
-     "p": 12,
-     "w": 0,
+     "p": 13,
+     "w": 1,
      "d": 3,
      "l": 9,
-     "gf": 6,
+     "gf": 8,
      "ga": 23,
-     "pts": 3,
+     "pts": 6,
      "tid": 230,
-     "form": "LLLLD"
+     "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -330,15 +330,15 @@
     {
      "pos": 1,
      "team": "Lusitânia Lourosa",
-     "p": 13,
-     "w": 7,
+     "p": 14,
+     "w": 8,
      "d": 5,
      "l": 1,
-     "gf": 21,
+     "gf": 25,
      "ga": 13,
-     "pts": 26,
+     "pts": 29,
      "tid": 6358,
-     "form": "DLWWD"
+     "form": "LWWDW"
     },
     {
      "pos": 2,
@@ -355,6 +355,19 @@
     },
     {
      "pos": 3,
+     "team": "Penafiel",
+     "p": 14,
+     "w": 7,
+     "d": 4,
+     "l": 3,
+     "gf": 25,
+     "ga": 14,
+     "pts": 25,
+     "tid": 235,
+     "form": "WLDDD"
+    },
+    {
+     "pos": 4,
      "team": "Benfica B",
      "p": 13,
      "w": 7,
@@ -365,19 +378,6 @@
      "pts": 25,
      "tid": 229,
      "form": "WWDWD"
-    },
-    {
-     "pos": 4,
-     "team": "Penafiel",
-     "p": 13,
-     "w": 7,
-     "d": 3,
-     "l": 3,
-     "gf": 24,
-     "ga": 13,
-     "pts": 24,
-     "tid": 235,
-     "form": "WWLDD"
     },
     {
      "pos": 5,
@@ -395,15 +395,15 @@
     {
      "pos": 6,
      "team": "Tondela",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 17,
-     "ga": 13,
+     "ga": 17,
      "pts": 21,
      "tid": 218,
-     "form": "WDWDD"
+     "form": "DWDDL"
     },
     {
      "pos": 7,
@@ -420,6 +420,19 @@
     },
     {
      "pos": 8,
+     "team": "União de Leiria",
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 19,
+     "pts": 19,
+     "tid": 4662,
+     "form": "WLDLD"
+    },
+    {
+     "pos": 9,
      "team": "Portimonense",
      "p": 13,
      "w": 5,
@@ -430,19 +443,6 @@
      "pts": 19,
      "tid": 216,
      "form": "DWDWD"
-    },
-    {
-     "pos": 9,
-     "team": "União de Leiria",
-     "p": 13,
-     "w": 5,
-     "d": 3,
-     "l": 5,
-     "gf": 19,
-     "ga": 19,
-     "pts": 18,
-     "tid": 4662,
-     "form": "WWLDL"
     },
     {
      "pos": 10,
@@ -459,6 +459,19 @@
     },
     {
      "pos": 11,
+     "team": "Leixões",
+     "p": 14,
+     "w": 4,
+     "d": 4,
+     "l": 6,
+     "gf": 19,
+     "ga": 22,
+     "pts": 16,
+     "tid": 244,
+     "form": "DWDLD"
+    },
+    {
+     "pos": 12,
      "team": "AVS",
      "p": 13,
      "w": 3,
@@ -469,19 +482,6 @@
      "pts": 15,
      "tid": 21595,
      "form": "LDDLD"
-    },
-    {
-     "pos": 12,
-     "team": "Leixões",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 18,
-     "ga": 21,
-     "pts": 15,
-     "tid": 244,
-     "form": "LDWDL"
     },
     {
      "pos": 13,
@@ -537,6 +537,19 @@
     },
     {
      "pos": 17,
+     "team": "Feirense",
+     "p": 14,
+     "w": 2,
+     "d": 4,
+     "l": 8,
+     "gf": 7,
+     "ga": 15,
+     "pts": 10,
+     "tid": 213,
+     "form": "WDLWD"
+    },
+    {
+     "pos": 18,
      "team": "FC Porto B",
      "p": 12,
      "w": 2,
@@ -547,22 +560,9 @@
      "pts": 9,
      "tid": 243,
      "form": "DLLDL"
-    },
-    {
-     "pos": 18,
-     "team": "Feirense",
-     "p": 13,
-     "w": 2,
-     "d": 3,
-     "l": 8,
-     "gf": 7,
-     "ga": 15,
-     "pts": 9,
-     "tid": 213,
-     "form": "LWDLW"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   }
  ]
 }

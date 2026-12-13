@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-11T00:00:00.000Z",
+ "updated": "2026-12-12T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -29,15 +29,15 @@
     {
      "pos": 1,
      "team": "Rapid Wien",
-     "p": 15,
-     "w": 13,
+     "p": 16,
+     "w": 14,
      "d": 0,
      "l": 2,
-     "gf": 45,
+     "gf": 49,
      "ga": 12,
-     "pts": 39,
+     "pts": 42,
      "tid": 781,
-     "form": "WWWWL"
+     "form": "WWWLW"
     },
     {
      "pos": 2,
@@ -81,15 +81,15 @@
     {
      "pos": 5,
      "team": "SV Ried",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 5,
-     "l": 4,
+     "l": 5,
      "gf": 27,
-     "ga": 25,
+     "ga": 29,
      "pts": 23,
      "tid": 1028,
-     "form": "DLWDW"
+     "form": "LWDWL"
     },
     {
      "pos": 6,
@@ -106,29 +106,29 @@
     },
     {
      "pos": 7,
-     "team": "WSG Tirol",
-     "p": 15,
-     "w": 4,
-     "d": 4,
-     "l": 7,
+     "team": "Rheindorf Altach",
+     "p": 16,
+     "w": 6,
+     "d": 1,
+     "l": 9,
      "gf": 19,
-     "ga": 24,
-     "pts": 16,
-     "tid": 1398,
-     "form": "LDLWL"
+     "ga": 28,
+     "pts": 19,
+     "tid": 618,
+     "form": "LWWLW"
     },
     {
      "pos": 8,
-     "team": "Rheindorf Altach",
-     "p": 15,
-     "w": 5,
-     "d": 1,
-     "l": 9,
-     "gf": 16,
-     "ga": 28,
+     "team": "WSG Tirol",
+     "p": 16,
+     "w": 4,
+     "d": 4,
+     "l": 8,
+     "gf": 19,
+     "ga": 27,
      "pts": 16,
-     "tid": 618,
-     "form": "DLWWL"
+     "tid": 1398,
+     "form": "DLWLL"
     },
     {
      "pos": 9,
@@ -183,7 +183,7 @@
      "form": "DLLLW"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -258,6 +258,19 @@
     },
     {
      "pos": 4,
+     "team": "Austria Wien II",
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 23,
+     "ga": 21,
+     "pts": 25,
+     "tid": 2860,
+     "form": "DLLDD"
+    },
+    {
+     "pos": 5,
      "team": "Floridsdorfer AC",
      "p": 16,
      "w": 7,
@@ -270,7 +283,20 @@
      "form": "LWWWD"
     },
     {
-     "pos": 5,
+     "pos": 6,
+     "team": "Wacker Innsbruck",
+     "p": 16,
+     "w": 7,
+     "d": 3,
+     "l": 6,
+     "gf": 23,
+     "ga": 17,
+     "pts": 24,
+     "tid": 1073,
+     "form": "WWLWD"
+    },
+    {
+     "pos": 7,
      "team": "Voitsberg",
      "p": 16,
      "w": 7,
@@ -283,33 +309,20 @@
      "form": "WWWLW"
     },
     {
-     "pos": 6,
-     "team": "Austria Wien II",
-     "p": 15,
-     "w": 7,
-     "d": 3,
-     "l": 5,
-     "gf": 23,
-     "ga": 21,
-     "pts": 24,
-     "tid": 2860,
-     "form": "WDLLD"
-    },
-    {
-     "pos": 7,
-     "team": "Wacker Innsbruck",
-     "p": 15,
+     "pos": 8,
+     "team": "FC Liefering",
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
-     "gf": 23,
-     "ga": 17,
+     "l": 7,
+     "gf": 32,
+     "ga": 31,
      "pts": 23,
-     "tid": 1073,
-     "form": "LWWLW"
+     "tid": 1400,
+     "form": "WLLLW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "SKU Amstetten",
      "p": 16,
      "w": 5,
@@ -322,56 +335,43 @@
      "form": "LDLWD"
     },
     {
-     "pos": 9,
-     "team": "FC Liefering",
-     "p": 15,
-     "w": 6,
-     "d": 2,
-     "l": 7,
-     "gf": 27,
-     "ga": 30,
-     "pts": 20,
-     "tid": 1400,
-     "form": "WWLLL"
-    },
-    {
      "pos": 10,
-     "team": "Schwarz-Weiß Bregenz",
-     "p": 15,
-     "w": 5,
-     "d": 4,
-     "l": 6,
-     "gf": 18,
-     "ga": 22,
-     "pts": 19,
-     "tid": 8259,
-     "form": "WDLWL"
+     "team": "Sturm Graz II",
+     "p": 16,
+     "w": 6,
+     "d": 3,
+     "l": 7,
+     "gf": 29,
+     "ga": 29,
+     "pts": 21,
+     "tid": 8251,
+     "form": "WDLWW"
     },
     {
      "pos": 11,
-     "team": "Austria Salzburg",
-     "p": 15,
-     "w": 6,
-     "d": 1,
-     "l": 8,
-     "gf": 23,
-     "ga": 24,
+     "team": "Schwarz-Weiß Bregenz",
+     "p": 16,
+     "w": 5,
+     "d": 4,
+     "l": 7,
+     "gf": 19,
+     "ga": 27,
      "pts": 19,
-     "tid": 5000,
-     "form": "WLLLL"
+     "tid": 8259,
+     "form": "DLWLL"
     },
     {
      "pos": 12,
-     "team": "Sturm Graz II",
-     "p": 15,
-     "w": 5,
-     "d": 3,
-     "l": 7,
-     "gf": 28,
-     "ga": 29,
-     "pts": 18,
-     "tid": 8251,
-     "form": "WWDLW"
+     "team": "Austria Salzburg",
+     "p": 16,
+     "w": 6,
+     "d": 1,
+     "l": 9,
+     "gf": 23,
+     "ga": 25,
+     "pts": 19,
+     "tid": 5000,
+     "form": "LLLLL"
     },
     {
      "pos": 13,
@@ -426,7 +426,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "regionalliga",
