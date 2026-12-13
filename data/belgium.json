@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -85,15 +85,15 @@
     {
      "pos": 3,
      "team": "Charleroi",
-     "p": 13,
+     "p": 14,
      "w": 9,
      "d": 2,
-     "l": 2,
+     "l": 3,
      "gf": 28,
-     "ga": 15,
+     "ga": 18,
      "pts": 29,
      "tid": 736,
-     "form": "LWWDD"
+     "form": "WWDDL"
     },
     {
      "pos": 4,
@@ -111,16 +111,16 @@
     {
      "pos": 5,
      "team": "Anderlecht",
-     "p": 13,
-     "w": 8,
+     "p": 14,
+     "w": 9,
      "d": 2,
      "l": 3,
-     "gf": 16,
+     "gf": 19,
      "ga": 12,
-     "pts": 25,
+     "pts": 28,
      "ded": 1,
      "tid": 554,
-     "form": "LWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 6,
@@ -292,7 +292,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -528,7 +528,7 @@
      "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   }
  ]
 }

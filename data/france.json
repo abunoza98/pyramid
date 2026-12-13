@@ -121,18 +121,31 @@
     {
      "pos": 6,
      "team": "Lille",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 4,
-     "l": 3,
+     "l": 4,
      "gf": 16,
-     "ga": 11,
+     "ga": 13,
      "pts": 22,
      "tid": 79,
-     "form": "WWLLD"
+     "form": "WLLDL"
     },
     {
      "pos": 7,
+     "team": "Lorient",
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 14,
+     "ga": 11,
+     "pts": 22,
+     "tid": 97,
+     "form": "WDLWW"
+    },
+    {
+     "pos": 8,
      "team": "Brest",
      "p": 14,
      "w": 6,
@@ -145,7 +158,7 @@
      "form": "WWWLL"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Lens",
      "p": 14,
      "w": 6,
@@ -158,7 +171,7 @@
      "form": "LDWLW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Nice",
      "p": 14,
      "w": 6,
@@ -171,7 +184,7 @@
      "form": "WLWLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Rennes",
      "p": 13,
      "w": 6,
@@ -182,19 +195,6 @@
      "pts": 20,
      "tid": 94,
      "form": "LLDLW"
-    },
-    {
-     "pos": 11,
-     "team": "Lorient",
-     "p": 13,
-     "w": 5,
-     "d": 4,
-     "l": 4,
-     "gf": 12,
-     "ga": 11,
-     "pts": 19,
-     "tid": 97,
-     "form": "LWDLW"
     },
     {
      "pos": 12,

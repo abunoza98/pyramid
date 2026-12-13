@@ -222,7 +222,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -265,44 +265,57 @@
     {
      "pos": 3,
      "team": "Kallithea",
-     "p": 14,
-     "w": 7,
+     "p": 15,
+     "w": 8,
      "d": 5,
      "l": 2,
-     "gf": 16,
+     "gf": 18,
      "ga": 9,
-     "pts": 26,
+     "pts": 29,
      "tid": 2095,
-     "form": "WDDWD"
+     "form": "DDWDW"
     },
     {
      "pos": 4,
-     "team": "Ellas Syros",
-     "p": 14,
-     "w": 7,
+     "team": "Panionios",
+     "p": 15,
+     "w": 8,
      "d": 4,
      "l": 3,
-     "gf": 22,
+     "gf": 20,
      "ga": 11,
-     "pts": 25,
-     "tid": 22244,
-     "form": "WWLWW"
+     "pts": 28,
+     "tid": 622,
+     "form": "WDWDW"
     },
     {
      "pos": 5,
-     "team": "Panionios",
-     "p": 14,
+     "team": "Larisa",
+     "p": 15,
      "w": 7,
-     "d": 4,
-     "l": 3,
-     "gf": 18,
+     "d": 6,
+     "l": 2,
+     "gf": 19,
      "ga": 11,
-     "pts": 25,
-     "tid": 622,
-     "form": "LWDWD"
+     "pts": 27,
+     "tid": 953,
+     "form": "DWLDW"
     },
     {
      "pos": 6,
+     "team": "Ellas Syros",
+     "p": 15,
+     "w": 7,
+     "d": 4,
+     "l": 4,
+     "gf": 22,
+     "ga": 13,
+     "pts": 25,
+     "tid": 22244,
+     "form": "WLWWL"
+    },
+    {
+     "pos": 7,
      "team": "Niki Volos",
      "p": 15,
      "w": 7,
@@ -315,20 +328,20 @@
      "form": "WWLDD"
     },
     {
-     "pos": 7,
-     "team": "Larisa",
-     "p": 14,
-     "w": 6,
+     "pos": 8,
+     "team": "Panthrakikos",
+     "p": 15,
+     "w": 5,
      "d": 6,
-     "l": 2,
-     "gf": 18,
-     "ga": 11,
-     "pts": 24,
-     "tid": 953,
-     "form": "WDWLD"
+     "l": 4,
+     "gf": 17,
+     "ga": 16,
+     "pts": 21,
+     "tid": 2090,
+     "form": "LDWWD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Asteras Tripolis II",
      "p": 15,
      "w": 5,
@@ -339,19 +352,6 @@
      "pts": 20,
      "tid": 25017,
      "form": "WLWLD"
-    },
-    {
-     "pos": 9,
-     "team": "Panthrakikos",
-     "p": 14,
-     "w": 5,
-     "d": 5,
-     "l": 4,
-     "gf": 17,
-     "ga": 16,
-     "pts": 20,
-     "tid": 2090,
-     "form": "LLDWW"
     },
     {
      "pos": 10,
@@ -381,68 +381,68 @@
     },
     {
      "pos": 12,
-     "team": "PAOK II",
-     "p": 14,
+     "team": "Olympiacos B",
+     "p": 15,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 12,
-     "ga": 22,
-     "pts": 13,
-     "tid": 18018,
-     "form": "WLLDL"
+     "gf": 20,
+     "ga": 27,
+     "pts": 14,
+     "tid": 18017,
+     "form": "LDDWW"
     },
     {
      "pos": 13,
-     "team": "Pyrgos 1968",
-     "p": 14,
-     "w": 2,
-     "d": 5,
-     "l": 7,
-     "gf": 11,
-     "ga": 19,
-     "pts": 11,
-     "tid": 26587,
-     "form": "LLDLD"
+     "team": "PAOK II",
+     "p": 15,
+     "w": 3,
+     "d": 4,
+     "l": 8,
+     "gf": 12,
+     "ga": 24,
+     "pts": 13,
+     "tid": 18018,
+     "form": "LLDLL"
     },
     {
      "pos": 14,
-     "team": "Olympiacos B",
-     "p": 14,
+     "team": "Pyrgos 1968",
+     "p": 15,
      "w": 2,
      "d": 5,
-     "l": 7,
-     "gf": 15,
-     "ga": 25,
+     "l": 8,
+     "gf": 13,
+     "ga": 24,
      "pts": 11,
-     "tid": 18017,
-     "form": "LLDDW"
+     "tid": 26587,
+     "form": "LDLDL"
     },
     {
      "pos": 15,
      "team": "Apollon Pontou",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 4,
-     "l": 8,
+     "l": 9,
      "gf": 11,
-     "ga": 21,
+     "ga": 22,
      "pts": 10,
      "tid": 2102,
-     "form": "LDDLL"
+     "form": "DDLLL"
     },
     {
      "pos": 16,
      "team": "Zakynthos",
-     "p": 14,
+     "p": 15,
      "w": 0,
-     "d": 4,
+     "d": 5,
      "l": 10,
      "gf": 9,
      "ga": 33,
-     "pts": 4,
+     "pts": 5,
      "tid": 6326,
-     "form": "LLLLL"
+     "form": "LLLLD"
     }
    ],
    "updated": "2026-12-13T00:00:00.000Z"

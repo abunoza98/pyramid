@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -38,15 +38,15 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "p": 14,
-     "w": 9,
+     "p": 15,
+     "w": 10,
      "d": 4,
      "l": 1,
-     "gf": 21,
-     "ga": 11,
-     "pts": 31,
+     "gf": 25,
+     "ga": 12,
+     "pts": 34,
      "tid": 42,
-     "form": "WDDDD"
+     "form": "DDDDW"
     },
     {
      "pos": 2,
@@ -63,6 +63,19 @@
     },
     {
      "pos": 3,
+     "team": "Brighton & Hove Albion",
+     "p": 15,
+     "w": 8,
+     "d": 3,
+     "l": 4,
+     "gf": 28,
+     "ga": 11,
+     "pts": 27,
+     "tid": 51,
+     "form": "LLDDW"
+    },
+    {
+     "pos": 4,
      "team": "Liverpool",
      "p": 15,
      "w": 7,
@@ -75,7 +88,7 @@
      "form": "WDWLD"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Brentford",
      "p": 15,
      "w": 6,
@@ -86,19 +99,6 @@
      "pts": 25,
      "tid": 55,
      "form": "WWDDW"
-    },
-    {
-     "pos": 5,
-     "team": "Brighton & Hove Albion",
-     "p": 14,
-     "w": 7,
-     "d": 3,
-     "l": 4,
-     "gf": 26,
-     "ga": 10,
-     "pts": 24,
-     "tid": 51,
-     "form": "WLLDD"
     },
     {
      "pos": 6,
@@ -128,19 +128,6 @@
     },
     {
      "pos": 8,
-     "team": "AFC Bournemouth",
-     "p": 14,
-     "w": 6,
-     "d": 4,
-     "l": 4,
-     "gf": 20,
-     "ga": 17,
-     "pts": 22,
-     "tid": 35,
-     "form": "WWWDL"
-    },
-    {
-     "pos": 9,
      "team": "Newcastle United",
      "p": 15,
      "w": 6,
@@ -151,6 +138,19 @@
      "pts": 22,
      "tid": 34,
      "form": "DWWLW"
+    },
+    {
+     "pos": 9,
+     "team": "AFC Bournemouth",
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 21,
+     "ga": 21,
+     "pts": 22,
+     "tid": 35,
+     "form": "WWDLL"
     },
     {
      "pos": 10,
@@ -194,18 +194,31 @@
     {
      "pos": 13,
      "team": "Everton",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 6,
-     "l": 4,
-     "gf": 16,
-     "ga": 19,
+     "l": 5,
+     "gf": 17,
+     "ga": 21,
      "pts": 18,
      "tid": 45,
-     "form": "WLDLD"
+     "form": "LDLDL"
     },
     {
      "pos": 14,
+     "team": "Nottingham Forest",
+     "p": 15,
+     "w": 3,
+     "d": 6,
+     "l": 6,
+     "gf": 15,
+     "ga": 20,
+     "pts": 15,
+     "tid": 65,
+     "form": "LWDDD"
+    },
+    {
+     "pos": 15,
      "team": "Coventry City",
      "p": 14,
      "w": 5,
@@ -216,19 +229,6 @@
      "pts": 15,
      "tid": 1346,
      "form": "LWLWL"
-    },
-    {
-     "pos": 15,
-     "team": "Nottingham Forest",
-     "p": 14,
-     "w": 3,
-     "d": 5,
-     "l": 6,
-     "gf": 13,
-     "ga": 18,
-     "pts": 14,
-     "tid": 65,
-     "form": "WLWDD"
     },
     {
      "pos": 16,
@@ -246,15 +246,15 @@
     {
      "pos": 17,
      "team": "Sunderland",
-     "p": 14,
+     "p": 15,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 8,
-     "gf": 10,
-     "ga": 21,
-     "pts": 12,
+     "gf": 12,
+     "ga": 23,
+     "pts": 13,
      "tid": 746,
-     "form": "WDLLW"
+     "form": "DLLWD"
     },
     {
      "pos": 18,
@@ -296,7 +296,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -476,6 +476,19 @@
     },
     {
      "pos": 12,
+     "team": "Norwich City",
+     "p": 21,
+     "w": 8,
+     "d": 5,
+     "l": 8,
+     "gf": 41,
+     "ga": 32,
+     "pts": 29,
+     "tid": 71,
+     "form": "DDDDD"
+    },
+    {
+     "pos": 13,
      "team": "Wrexham",
      "p": 21,
      "w": 7,
@@ -488,7 +501,7 @@
      "form": "DWDWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Portsmouth",
      "p": 21,
      "w": 8,
@@ -501,7 +514,7 @@
      "form": "WLLWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Blackburn Rovers",
      "p": 21,
      "w": 8,
@@ -512,19 +525,6 @@
      "pts": 29,
      "tid": 67,
      "form": "WWLDL"
-    },
-    {
-     "pos": 15,
-     "team": "Norwich City",
-     "p": 20,
-     "w": 8,
-     "d": 4,
-     "l": 8,
-     "gf": 39,
-     "ga": 30,
-     "pts": 28,
-     "tid": 71,
-     "form": "WDDDD"
     },
     {
      "pos": 16,
@@ -568,15 +568,15 @@
     {
      "pos": 19,
      "team": "Lincoln City",
-     "p": 20,
+     "p": 21,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 11,
-     "gf": 19,
-     "ga": 34,
-     "pts": 19,
+     "gf": 21,
+     "ga": 36,
+     "pts": 20,
      "tid": 1379,
-     "form": "LLDLW"
+     "form": "LDLWD"
     },
     {
      "pos": 20,
@@ -644,7 +644,7 @@
      "form": "WDDLL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-11T00:00:00.000Z"
+   "updated": "2026-12-12T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",

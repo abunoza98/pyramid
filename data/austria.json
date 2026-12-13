@@ -4,7 +4,7 @@
  "adjective": "Austrian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "Landesliga champions come up",
  "leagues": [
   {
@@ -42,15 +42,15 @@
     {
      "pos": 2,
      "team": "Red Bull Salzburg",
-     "p": 15,
+     "p": 16,
      "w": 10,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 40,
-     "ga": 12,
-     "pts": 34,
+     "gf": 42,
+     "ga": 14,
+     "pts": 35,
      "tid": 571,
-     "form": "WWLDW"
+     "form": "WLDWD"
     },
     {
      "pos": 3,
@@ -67,6 +67,19 @@
     },
     {
      "pos": 4,
+     "team": "Sturm Graz",
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 27,
+     "ga": 21,
+     "pts": 25,
+     "tid": 637,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 5,
      "team": "TSV Hartberg",
      "p": 16,
      "w": 7,
@@ -79,7 +92,7 @@
      "form": "WLDLW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "SV Ried",
      "p": 16,
      "w": 6,
@@ -90,19 +103,6 @@
      "pts": 23,
      "tid": 1028,
      "form": "LWDWL"
-    },
-    {
-     "pos": 6,
-     "team": "Sturm Graz",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 24,
-     "ga": 20,
-     "pts": 22,
-     "tid": 637,
-     "form": "DLLLW"
     },
     {
      "pos": 7,
@@ -159,31 +159,31 @@
     {
      "pos": 11,
      "team": "Grazer AK",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 4,
-     "l": 8,
-     "gf": 13,
-     "ga": 36,
+     "l": 9,
+     "gf": 14,
+     "ga": 39,
      "pts": 13,
      "tid": 4256,
-     "form": "LLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 12,
      "team": "Wolfsberger AC",
-     "p": 15,
+     "p": 16,
      "w": 2,
-     "d": 3,
+     "d": 4,
      "l": 10,
-     "gf": 15,
-     "ga": 33,
-     "pts": 9,
+     "gf": 17,
+     "ga": 35,
+     "pts": 10,
      "tid": 1025,
-     "form": "DLLLW"
+     "form": "LLLWD"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "2-liga",
@@ -426,7 +426,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "regionalliga",

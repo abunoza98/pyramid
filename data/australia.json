@@ -4,7 +4,7 @@
  "adjective": "Australian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "Below the NPL, each state has its own divisions",
  "systemNote": "There's no promotion or relegation between the A-League and the state leagues. Within each state, clubs move between its NPL and its second division.",
  "leagues": [
@@ -41,6 +41,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Wellington Phoenix",
+     "p": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "gf": 16,
+     "ga": 5,
+     "pts": 16,
+     "tid": 942,
+     "form": "WDLWW"
+    },
+    {
+     "pos": 2,
      "team": "Macarthur FC",
      "p": 7,
      "w": 4,
@@ -51,19 +64,6 @@
      "pts": 14,
      "tid": 15550,
      "form": "DLWWW"
-    },
-    {
-     "pos": 2,
-     "team": "Wellington Phoenix",
-     "p": 6,
-     "w": 4,
-     "d": 1,
-     "l": 1,
-     "gf": 10,
-     "ga": 4,
-     "pts": 13,
-     "tid": 942,
-     "form": "WWDLW"
     },
     {
      "pos": 3,
@@ -80,19 +80,6 @@
     },
     {
      "pos": 4,
-     "team": "Western Sydney Wanderers",
-     "p": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "gf": 11,
-     "ga": 6,
-     "pts": 11,
-     "tid": 939,
-     "form": "WDLWW"
-    },
-    {
-     "pos": 5,
      "team": "Brisbane Roar",
      "p": 5,
      "w": 3,
@@ -103,6 +90,19 @@
      "pts": 11,
      "tid": 947,
      "form": "WDWDW"
+    },
+    {
+     "pos": 5,
+     "team": "Western Sydney Wanderers",
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 12,
+     "pts": 11,
+     "tid": 939,
+     "form": "DLWWL"
     },
     {
      "pos": 6,
@@ -196,7 +196,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "npl",

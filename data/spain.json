@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-12T00:00:00.000Z",
+ "updated": "2026-12-13T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -70,15 +70,15 @@
     {
      "pos": 3,
      "team": "Atlético Madrid",
-     "p": 16,
+     "p": 17,
      "w": 11,
-     "d": 1,
+     "d": 2,
      "l": 4,
-     "gf": 35,
-     "ga": 20,
-     "pts": 34,
+     "gf": 37,
+     "ga": 22,
+     "pts": 35,
      "tid": 530,
-     "form": "LWWLL"
+     "form": "WWLLD"
     },
     {
      "pos": 4,
@@ -226,15 +226,15 @@
     {
      "pos": 15,
      "team": "Valencia",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 13,
-     "ga": 21,
-     "pts": 16,
+     "gf": 15,
+     "ga": 23,
+     "pts": 17,
      "tid": 532,
-     "form": "WLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 16,
@@ -302,7 +302,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -415,6 +415,19 @@
     },
     {
      "pos": 7,
+     "team": "Eibar",
+     "p": 18,
+     "w": 8,
+     "d": 5,
+     "l": 5,
+     "gf": 26,
+     "ga": 19,
+     "pts": 29,
+     "tid": 545,
+     "form": "LWDLD"
+    },
+    {
+     "pos": 8,
      "team": "Mallorca",
      "p": 17,
      "w": 7,
@@ -425,19 +438,6 @@
      "pts": 28,
      "tid": 798,
      "form": "DDDWL"
-    },
-    {
-     "pos": 8,
-     "team": "Eibar",
-     "p": 17,
-     "w": 8,
-     "d": 4,
-     "l": 5,
-     "gf": 26,
-     "ga": 19,
-     "pts": 28,
-     "tid": 545,
-     "form": "DLWDL"
     },
     {
      "pos": 9,
@@ -468,15 +468,15 @@
     {
      "pos": 11,
      "team": "Sporting Gijón",
-     "p": 17,
+     "p": 18,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 7,
      "gf": 16,
      "ga": 20,
-     "pts": 24,
+     "pts": 25,
      "tid": 731,
-     "form": "LDLLD"
+     "form": "DLLDD"
     },
     {
      "pos": 12,
@@ -622,7 +622,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-12T00:00:00.000Z",
+     "updated": "2026-12-13T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -687,15 +687,15 @@
       {
        "pos": 3,
        "team": "Bilbao Athletic",
-       "p": 15,
-       "w": 7,
+       "p": 16,
+       "w": 8,
        "d": 4,
        "l": 4,
-       "gf": 22,
+       "gf": 24,
        "ga": 16,
-       "pts": 25,
+       "pts": 28,
        "tid": 9579,
-       "form": "LDWWW"
+       "form": "DWWWW"
       },
       {
        "pos": 4,
@@ -765,15 +765,15 @@
       {
        "pos": 9,
        "team": "Racing Ferrol",
-       "p": 15,
+       "p": 16,
        "w": 6,
-       "d": 4,
+       "d": 5,
        "l": 5,
-       "gf": 14,
-       "ga": 15,
-       "pts": 22,
+       "gf": 15,
+       "ga": 16,
+       "pts": 23,
        "tid": 9409,
-       "form": "LDWDL"
+       "form": "DWDLD"
       },
       {
        "pos": 10,
@@ -842,6 +842,19 @@
       },
       {
        "pos": 15,
+       "team": "Cacereño",
+       "p": 16,
+       "w": 5,
+       "d": 4,
+       "l": 7,
+       "gf": 13,
+       "ga": 18,
+       "pts": 19,
+       "tid": 9384,
+       "form": "WLLLD"
+      },
+      {
+       "pos": 16,
        "team": "Coria",
        "p": 16,
        "w": 4,
@@ -852,19 +865,6 @@
        "pts": 18,
        "tid": 9827,
        "form": "WDLDD"
-      },
-      {
-       "pos": 16,
-       "team": "Cacereño",
-       "p": 15,
-       "w": 5,
-       "d": 3,
-       "l": 7,
-       "gf": 12,
-       "ga": 17,
-       "pts": 18,
-       "tid": 9384,
-       "form": "LWLLL"
       },
       {
        "pos": 17,
@@ -908,21 +908,21 @@
       {
        "pos": 20,
        "team": "UD Ourense",
-       "p": 15,
+       "p": 16,
        "w": 2,
        "d": 3,
-       "l": 10,
+       "l": 11,
        "gf": 8,
-       "ga": 25,
+       "ga": 27,
        "pts": 9,
        "tid": 9617,
-       "form": "LLLLD"
+       "form": "LLLDL"
       }
      ]
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-12T00:00:00.000Z",
+     "updated": "2026-12-13T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-13T00:00:00.000Z"
   }
  ]
 }
