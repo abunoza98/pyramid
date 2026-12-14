@@ -55,15 +55,15 @@
     {
      "pos": 3,
      "team": "LASK",
-     "p": 15,
-     "w": 10,
+     "p": 16,
+     "w": 11,
      "d": 2,
      "l": 3,
-     "gf": 34,
-     "ga": 17,
-     "pts": 32,
+     "gf": 38,
+     "ga": 18,
+     "pts": 35,
      "tid": 1026,
-     "form": "WWWDW"
+     "form": "WWDWW"
     },
     {
      "pos": 4,
@@ -133,15 +133,15 @@
     {
      "pos": 9,
      "team": "Austria Wien",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 2,
-     "l": 9,
-     "gf": 16,
-     "ga": 25,
+     "l": 10,
+     "gf": 17,
+     "ga": 29,
      "pts": 14,
      "tid": 601,
-     "form": "LDWWL"
+     "form": "DWWLL"
     },
     {
      "pos": 10,
@@ -376,15 +376,15 @@
     {
      "pos": 13,
      "team": "SKN St. Pölten",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "gf": 14,
-     "ga": 20,
+     "ga": 21,
      "pts": 18,
      "tid": 1027,
-     "form": "WDLWL"
+     "form": "DLWLL"
     },
     {
      "pos": 14,
@@ -415,15 +415,15 @@
     {
      "pos": 16,
      "team": "WSPG Wels",
-     "p": 15,
-     "w": 2,
+     "p": 16,
+     "w": 3,
      "d": 2,
      "l": 11,
-     "gf": 16,
+     "gf": 17,
      "ga": 37,
-     "pts": 8,
+     "pts": 11,
      "tid": 22213,
-     "form": "LLLLL"
+     "form": "LLLLW"
     }
    ],
    "updated": "2026-12-13T00:00:00.000Z"

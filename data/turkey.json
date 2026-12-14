@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -63,15 +63,15 @@
     {
      "pos": 2,
      "team": "Trabzonspor",
-     "p": 14,
+     "p": 15,
      "w": 11,
      "d": 1,
-     "l": 2,
-     "gf": 31,
-     "ga": 8,
+     "l": 3,
+     "gf": 32,
+     "ga": 11,
      "pts": 34,
      "tid": 998,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 3,
@@ -101,6 +101,19 @@
     },
     {
      "pos": 5,
+     "team": "Fenerbahçe",
+     "p": 15,
+     "w": 8,
+     "d": 3,
+     "l": 4,
+     "gf": 39,
+     "ga": 15,
+     "pts": 27,
+     "tid": 611,
+     "form": "WDWDW"
+    },
+    {
+     "pos": 6,
      "team": "Kasımpaşa",
      "p": 15,
      "w": 7,
@@ -113,7 +126,7 @@
      "form": "WWLDW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Kocaelispor",
      "p": 15,
      "w": 8,
@@ -124,19 +137,6 @@
      "pts": 27,
      "tid": 7411,
      "form": "WDWDW"
-    },
-    {
-     "pos": 7,
-     "team": "Fenerbahçe",
-     "p": 14,
-     "w": 7,
-     "d": 3,
-     "l": 4,
-     "gf": 36,
-     "ga": 14,
-     "pts": 24,
-     "tid": 611,
-     "form": "LWDWD"
     },
     {
      "pos": 8,
@@ -319,15 +319,15 @@
     {
      "pos": 1,
      "team": "Bursaspor",
-     "p": 17,
-     "w": 12,
+     "p": 18,
+     "w": 13,
      "d": 3,
      "l": 2,
-     "gf": 37,
+     "gf": 39,
      "ga": 14,
-     "pts": 39,
+     "pts": 42,
      "tid": 1003,
-     "form": "WDWDW"
+     "form": "DWDWW"
     },
     {
      "pos": 2,
@@ -475,15 +475,15 @@
     {
      "pos": 13,
      "team": "Sarıyer",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 5,
-     "l": 6,
+     "l": 7,
      "gf": 17,
-     "ga": 22,
+     "ga": 24,
      "pts": 20,
      "tid": 3605,
-     "form": "LLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 14,
@@ -1111,7 +1111,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-13T00:00:00.000Z",
+     "updated": "2026-12-14T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-13T00:00:00.000Z",
+     "updated": "2026-12-14T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-13T00:00:00.000Z",
+     "updated": "2026-12-14T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   }
  ]
 }

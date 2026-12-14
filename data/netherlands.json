@@ -68,6 +68,19 @@
     },
     {
      "pos": 2,
+     "team": "Ajax",
+     "p": 16,
+     "w": 10,
+     "d": 5,
+     "l": 1,
+     "gf": 42,
+     "ga": 17,
+     "pts": 35,
+     "tid": 194,
+     "form": "DWDWW"
+    },
+    {
+     "pos": 3,
      "team": "Heerenveen",
      "p": 16,
      "w": 10,
@@ -78,19 +91,6 @@
      "pts": 33,
      "tid": 210,
      "form": "WWWWW"
-    },
-    {
-     "pos": 3,
-     "team": "Ajax",
-     "p": 15,
-     "w": 9,
-     "d": 5,
-     "l": 1,
-     "gf": 40,
-     "ga": 16,
-     "pts": 32,
-     "tid": 194,
-     "form": "WDWDW"
     },
     {
      "pos": 4,
@@ -108,15 +108,15 @@
     {
      "pos": 5,
      "team": "AZ Alkmaar",
-     "p": 15,
+     "p": 16,
      "w": 8,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 31,
-     "ga": 20,
+     "ga": 21,
      "pts": 27,
      "tid": 201,
-     "form": "LWWDL"
+     "form": "WWDLL"
     },
     {
      "pos": 6,
@@ -172,6 +172,19 @@
     },
     {
      "pos": 10,
+     "team": "NEC Nijmegen",
+     "p": 16,
+     "w": 5,
+     "d": 5,
+     "l": 6,
+     "gf": 25,
+     "ga": 26,
+     "pts": 20,
+     "tid": 413,
+     "form": "WLLWW"
+    },
+    {
+     "pos": 11,
      "team": "Go Ahead Eagles",
      "p": 16,
      "w": 5,
@@ -184,20 +197,20 @@
      "form": "WLLWL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Cambuur",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 4,
-     "l": 6,
-     "gf": 31,
-     "ga": 33,
+     "l": 7,
+     "gf": 32,
+     "ga": 35,
      "pts": 19,
      "tid": 420,
-     "form": "WLWDL"
+     "form": "LWDLL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Utrecht",
      "p": 16,
      "w": 5,
@@ -208,19 +221,6 @@
      "pts": 18,
      "tid": 207,
      "form": "LLWLW"
-    },
-    {
-     "pos": 13,
-     "team": "NEC Nijmegen",
-     "p": 15,
-     "w": 4,
-     "d": 5,
-     "l": 6,
-     "gf": 24,
-     "ga": 26,
-     "pts": 17,
-     "tid": 413,
-     "form": "LWLLW"
     },
     {
      "pos": 14,

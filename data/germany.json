@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -62,6 +62,19 @@
     },
     {
      "pos": 2,
+     "team": "Bayer Leverkusen",
+     "p": 13,
+     "w": 9,
+     "d": 1,
+     "l": 3,
+     "gf": 32,
+     "ga": 19,
+     "pts": 28,
+     "tid": 168,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 3,
      "team": "SC Freiburg",
      "p": 13,
      "w": 8,
@@ -74,30 +87,17 @@
      "form": "WWDDW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Bayern Munich",
-     "p": 12,
+     "p": 13,
      "w": 7,
      "d": 5,
-     "l": 0,
-     "gf": 31,
-     "ga": 10,
+     "l": 1,
+     "gf": 32,
+     "ga": 13,
      "pts": 26,
      "tid": 157,
-     "form": "DWDDW"
-    },
-    {
-     "pos": 4,
-     "team": "Bayer Leverkusen",
-     "p": 12,
-     "w": 8,
-     "d": 1,
-     "l": 3,
-     "gf": 29,
-     "ga": 19,
-     "pts": 25,
-     "tid": 168,
-     "form": "LWWWW"
+     "form": "WDDWL"
     },
     {
      "pos": 5,
@@ -128,15 +128,15 @@
     {
      "pos": 7,
      "team": "Werder Bremen",
-     "p": 12,
+     "p": 13,
      "w": 5,
      "d": 4,
-     "l": 3,
+     "l": 4,
      "gf": 25,
-     "ga": 20,
+     "ga": 23,
      "pts": 19,
      "tid": 162,
-     "form": "WLWDL"
+     "form": "LWDLL"
     },
     {
      "pos": 8,
@@ -205,6 +205,19 @@
     },
     {
      "pos": 13,
+     "team": "TSG Hoffenheim",
+     "p": 13,
+     "w": 5,
+     "d": 1,
+     "l": 7,
+     "gf": 20,
+     "ga": 24,
+     "pts": 16,
+     "tid": 167,
+     "form": "WLLDW"
+    },
+    {
+     "pos": 14,
      "team": "Hamburger SV",
      "p": 13,
      "w": 5,
@@ -217,7 +230,7 @@
      "form": "WLDWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "SC Paderborn",
      "p": 13,
      "w": 3,
@@ -228,19 +241,6 @@
      "pts": 13,
      "tid": 185,
      "form": "DLWLL"
-    },
-    {
-     "pos": 15,
-     "team": "TSG Hoffenheim",
-     "p": 12,
-     "w": 4,
-     "d": 1,
-     "l": 7,
-     "gf": 17,
-     "ga": 23,
-     "pts": 13,
-     "tid": 167,
-     "form": "LWLLD"
     },
     {
      "pos": 16,
@@ -282,7 +282,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -554,7 +554,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -667,6 +667,19 @@
     },
     {
      "pos": 7,
+     "team": "Hansa Rostock",
+     "p": 17,
+     "w": 7,
+     "d": 5,
+     "l": 5,
+     "gf": 27,
+     "ga": 26,
+     "pts": 26,
+     "tid": 1321,
+     "form": "WLWWD"
+    },
+    {
+     "pos": 8,
      "team": "TSG Hoffenheim II",
      "p": 17,
      "w": 8,
@@ -679,20 +692,20 @@
      "form": "WWLWL"
     },
     {
-     "pos": 8,
-     "team": "Hansa Rostock",
-     "p": 16,
+     "pos": 9,
+     "team": "FC Ingolstadt",
+     "p": 17,
      "w": 7,
      "d": 4,
-     "l": 5,
-     "gf": 26,
-     "ga": 25,
+     "l": 6,
+     "gf": 23,
+     "ga": 27,
      "pts": 25,
-     "tid": 1321,
-     "form": "LWLWW"
+     "tid": 184,
+     "form": "WLDLW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Waldhof Mannheim",
      "p": 17,
      "w": 7,
@@ -705,7 +718,7 @@
      "form": "WLDLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "VfB Stuttgart II",
      "p": 17,
      "w": 6,
@@ -716,19 +729,6 @@
      "pts": 22,
      "tid": 12867,
      "form": "WWDLL"
-    },
-    {
-     "pos": 11,
-     "team": "FC Ingolstadt",
-     "p": 16,
-     "w": 6,
-     "d": 4,
-     "l": 6,
-     "gf": 21,
-     "ga": 27,
-     "pts": 22,
-     "tid": 184,
-     "form": "DWLDL"
     },
     {
      "pos": 12,
@@ -784,6 +784,19 @@
     },
     {
      "pos": 16,
+     "team": "SC Verl",
+     "p": 17,
+     "w": 4,
+     "d": 5,
+     "l": 8,
+     "gf": 20,
+     "ga": 32,
+     "pts": 17,
+     "tid": 4265,
+     "form": "LLDWD"
+    },
+    {
+     "pos": 17,
      "team": "Würzburger Kickers",
      "p": 17,
      "w": 5,
@@ -794,19 +807,6 @@
      "pts": 17,
      "tid": 784,
      "form": "LLWLL"
-    },
-    {
-     "pos": 17,
-     "team": "SC Verl",
-     "p": 16,
-     "w": 4,
-     "d": 4,
-     "l": 8,
-     "gf": 19,
-     "ga": 31,
-     "pts": 16,
-     "tid": 4265,
-     "form": "LLLDW"
     },
     {
      "pos": 18,
@@ -824,15 +824,15 @@
     {
      "pos": 19,
      "team": "Fortuna Köln",
-     "p": 16,
+     "p": 17,
      "w": 3,
      "d": 4,
-     "l": 9,
+     "l": 10,
      "gf": 14,
-     "ga": 23,
+     "ga": 25,
      "pts": 13,
      "tid": 1326,
-     "form": "LLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 20,

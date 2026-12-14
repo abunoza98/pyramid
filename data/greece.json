@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -41,54 +41,54 @@
     {
      "pos": 1,
      "team": "Panathinaikos",
-     "p": 13,
-     "w": 12,
+     "p": 14,
+     "w": 13,
      "d": 0,
      "l": 1,
-     "gf": 30,
-     "ga": 5,
-     "pts": 36,
+     "gf": 32,
+     "ga": 6,
+     "pts": 39,
      "tid": 617,
      "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "Olympiacos",
-     "p": 12,
-     "w": 9,
+     "p": 13,
+     "w": 10,
      "d": 2,
      "l": 1,
-     "gf": 24,
-     "ga": 7,
-     "pts": 29,
+     "gf": 26,
+     "ga": 8,
+     "pts": 32,
      "tid": 553,
-     "form": "WWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 3,
      "team": "AEK Athens",
-     "p": 11,
-     "w": 8,
+     "p": 12,
+     "w": 9,
      "d": 2,
      "l": 1,
-     "gf": 27,
+     "gf": 31,
      "ga": 8,
-     "pts": 26,
+     "pts": 29,
      "tid": 575,
-     "form": "WLWWW"
+     "form": "LWWWW"
     },
     {
      "pos": 4,
      "team": "PAOK",
-     "p": 13,
+     "p": 14,
      "w": 8,
      "d": 1,
-     "l": 4,
-     "gf": 27,
-     "ga": 16,
+     "l": 5,
+     "gf": 28,
+     "ga": 18,
      "pts": 25,
      "tid": 619,
-     "form": "WDWLW"
+     "form": "DWLWL"
     },
     {
      "pos": 5,
@@ -197,29 +197,29 @@
     {
      "pos": 13,
      "team": "Atromitos",
-     "p": 12,
+     "p": 13,
      "w": 1,
      "d": 4,
-     "l": 7,
-     "gf": 11,
-     "ga": 19,
+     "l": 8,
+     "gf": 12,
+     "ga": 21,
      "pts": 7,
      "tid": 12260,
-     "form": "WDDLL"
+     "form": "DDLLL"
     },
     {
      "pos": 14,
      "team": "Volos",
-     "p": 13,
+     "p": 14,
      "w": 0,
      "d": 4,
-     "l": 9,
+     "l": 10,
      "gf": 7,
-     "ga": 22,
+     "ga": 26,
      "pts": 1,
      "ded": 3,
      "tid": 2110,
-     "form": "LLLDL"
+     "form": "LLDLL"
     }
    ],
    "updated": "2026-12-13T00:00:00.000Z"
@@ -445,7 +445,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   }
  ]
 }
