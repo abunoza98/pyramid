@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -69,13 +69,13 @@
     {
      "pos": 2,
      "team": "Benfica",
-     "p": 13,
-     "w": 11,
+     "p": 14,
+     "w": 12,
      "d": 1,
      "l": 1,
-     "gf": 38,
-     "ga": 10,
-     "pts": 34,
+     "gf": 41,
+     "ga": 12,
+     "pts": 37,
      "tid": 211,
      "form": "WWWWW"
     },
@@ -121,15 +121,15 @@
     {
      "pos": 6,
      "team": "Braga",
-     "p": 13,
+     "p": 14,
      "w": 6,
      "d": 3,
-     "l": 4,
-     "gf": 17,
-     "ga": 14,
+     "l": 5,
+     "gf": 19,
+     "ga": 17,
      "pts": 21,
      "tid": 217,
-     "form": "LWWDW"
+     "form": "WWDWL"
     },
     {
      "pos": 7,
@@ -288,7 +288,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -342,6 +342,19 @@
     },
     {
      "pos": 2,
+     "team": "Benfica B",
+     "p": 14,
+     "w": 8,
+     "d": 4,
+     "l": 2,
+     "gf": 21,
+     "ga": 12,
+     "pts": 28,
+     "tid": 229,
+     "form": "WDWDW"
+    },
+    {
+     "pos": 3,
      "team": "Sporting CP B",
      "p": 14,
      "w": 8,
@@ -354,7 +367,7 @@
      "form": "DWDLL"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Penafiel",
      "p": 14,
      "w": 7,
@@ -365,19 +378,6 @@
      "pts": 25,
      "tid": 235,
      "form": "WLDDD"
-    },
-    {
-     "pos": 4,
-     "team": "Benfica B",
-     "p": 13,
-     "w": 7,
-     "d": 4,
-     "l": 2,
-     "gf": 18,
-     "ga": 10,
-     "pts": 25,
-     "tid": 229,
-     "form": "WWDWD"
     },
     {
      "pos": 5,
@@ -460,15 +460,15 @@
     {
      "pos": 11,
      "team": "Vizela",
-     "p": 13,
+     "p": 14,
      "w": 4,
      "d": 4,
-     "l": 5,
-     "gf": 15,
-     "ga": 16,
+     "l": 6,
+     "gf": 17,
+     "ga": 19,
      "pts": 16,
      "tid": 810,
-     "form": "WDDLL"
+     "form": "DDLLL"
     },
     {
      "pos": 12,
@@ -486,15 +486,15 @@
     {
      "pos": 13,
      "team": "Torreense",
-     "p": 12,
+     "p": 13,
      "w": 3,
-     "d": 5,
+     "d": 6,
      "l": 4,
-     "gf": 13,
-     "ga": 15,
-     "pts": 14,
+     "gf": 14,
+     "ga": 16,
+     "pts": 15,
      "tid": 4799,
-     "form": "WDLDW"
+     "form": "DLDWD"
     },
     {
      "pos": 14,
@@ -511,6 +511,19 @@
     },
     {
      "pos": 15,
+     "team": "Felgueiras 1932",
+     "p": 14,
+     "w": 1,
+     "d": 9,
+     "l": 4,
+     "gf": 17,
+     "ga": 20,
+     "pts": 12,
+     "tid": 4744,
+     "form": "DDDDD"
+    },
+    {
+     "pos": 16,
      "team": "Chaves",
      "p": 13,
      "w": 3,
@@ -521,19 +534,6 @@
      "pts": 12,
      "tid": 223,
      "form": "LLLDW"
-    },
-    {
-     "pos": 16,
-     "team": "Felgueiras 1932",
-     "p": 13,
-     "w": 1,
-     "d": 8,
-     "l": 4,
-     "gf": 16,
-     "ga": 19,
-     "pts": 11,
-     "tid": 4744,
-     "form": "LDDDD"
     },
     {
      "pos": 17,
@@ -562,7 +562,7 @@
      "form": "DLLDL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   }
  ]
 }

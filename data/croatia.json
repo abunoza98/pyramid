@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -53,13 +53,13 @@
     {
      "pos": 1,
      "team": "Dinamo Zagreb",
-     "p": 16,
-     "w": 12,
+     "p": 17,
+     "w": 13,
      "d": 1,
      "l": 3,
-     "gf": 43,
+     "gf": 47,
      "ga": 18,
-     "pts": 37,
+     "pts": 40,
      "tid": 620,
      "form": "WWWWW"
     },
@@ -157,15 +157,15 @@
     {
      "pos": 9,
      "team": "Lokomotiva",
-     "p": 16,
+     "p": 17,
      "w": 4,
      "d": 3,
-     "l": 9,
+     "l": 10,
      "gf": 19,
-     "ga": 26,
+     "ga": 30,
      "pts": 15,
      "tid": 1017,
-     "form": "LLLWD"
+     "form": "LLWDL"
     },
     {
      "pos": 10,
@@ -181,7 +181,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "prva-nl",

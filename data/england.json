@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -102,6 +102,19 @@
     },
     {
      "pos": 6,
+     "team": "Hull City",
+     "p": 15,
+     "w": 6,
+     "d": 6,
+     "l": 3,
+     "gf": 21,
+     "ga": 14,
+     "pts": 24,
+     "tid": 64,
+     "form": "WWDWW"
+    },
+    {
+     "pos": 7,
      "team": "Leeds United",
      "p": 15,
      "w": 6,
@@ -114,7 +127,7 @@
      "form": "WWLWD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Chelsea",
      "p": 15,
      "w": 7,
@@ -127,7 +140,7 @@
      "form": "LLWWD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Aston Villa",
      "p": 15,
      "w": 5,
@@ -140,7 +153,7 @@
      "form": "DDWDW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Newcastle United",
      "p": 15,
      "w": 6,
@@ -153,7 +166,7 @@
      "form": "DWWLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "AFC Bournemouth",
      "p": 15,
      "w": 6,
@@ -166,30 +179,17 @@
      "form": "WWDLL"
     },
     {
-     "pos": 11,
-     "team": "Hull City",
-     "p": 14,
-     "w": 5,
-     "d": 6,
-     "l": 3,
-     "gf": 19,
-     "ga": 14,
-     "pts": 21,
-     "tid": 64,
-     "form": "LWWDW"
-    },
-    {
      "pos": 12,
      "team": "Tottenham Hotspur",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 5,
-     "l": 4,
+     "l": 5,
      "gf": 16,
-     "ga": 13,
+     "ga": 15,
      "pts": 20,
      "tid": 47,
-     "form": "LWWDD"
+     "form": "WWDDL"
     },
     {
      "pos": 13,
@@ -296,7 +296,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -644,7 +644,7 @@
      "form": "WDDLL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1332,7 +1332,7 @@
      "form": "LDWLL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1727,7 +1727,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-13T00:00:00.000Z",
+     "updated": "2026-12-14T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   }
  ]
 }

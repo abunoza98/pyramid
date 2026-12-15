@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-14T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "DLDWD"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -396,19 +396,32 @@
     },
     {
      "pos": 7,
-     "team": "Emmen",
-     "p": 18,
+     "team": "FC Volendam",
+     "p": 19,
      "w": 9,
      "d": 1,
-     "l": 8,
-     "gf": 32,
-     "ga": 39,
+     "l": 9,
+     "gf": 40,
+     "ga": 33,
      "pts": 28,
-     "tid": 208,
-     "form": "LLLLW"
+     "tid": 416,
+     "form": "LLWLW"
     },
     {
      "pos": 8,
+     "team": "Emmen",
+     "p": 19,
+     "w": 9,
+     "d": 1,
+     "l": 9,
+     "gf": 34,
+     "ga": 42,
+     "pts": 28,
+     "tid": 208,
+     "form": "LLLWL"
+    },
+    {
+     "pos": 9,
      "team": "Jong Ajax",
      "p": 19,
      "w": 7,
@@ -421,7 +434,7 @@
      "form": "WWDDW"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "De Graafschap",
      "p": 19,
      "w": 8,
@@ -434,7 +447,7 @@
      "form": "WWWLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "TOP Oss",
      "p": 19,
      "w": 8,
@@ -447,7 +460,7 @@
      "form": "WWWLW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "MVV",
      "p": 19,
      "w": 8,
@@ -458,19 +471,6 @@
      "pts": 26,
      "tid": 412,
      "form": "WLWLL"
-    },
-    {
-     "pos": 12,
-     "team": "FC Volendam",
-     "p": 18,
-     "w": 8,
-     "d": 1,
-     "l": 9,
-     "gf": 36,
-     "ga": 33,
-     "pts": 25,
-     "tid": 416,
-     "form": "WLLWL"
     },
     {
      "pos": 13,
@@ -526,29 +526,29 @@
     },
     {
      "pos": 17,
-     "team": "FC Eindhoven",
-     "p": 18,
+     "team": "Helmond Sport",
+     "p": 19,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 10,
-     "gf": 24,
-     "ga": 36,
-     "pts": 20,
-     "tid": 422,
-     "form": "LWWWL"
+     "gf": 37,
+     "ga": 45,
+     "pts": 21,
+     "tid": 424,
+     "form": "LWWLW"
     },
     {
      "pos": 18,
-     "team": "Helmond Sport",
-     "p": 18,
-     "w": 5,
-     "d": 3,
-     "l": 10,
-     "gf": 34,
-     "ga": 43,
-     "pts": 18,
-     "tid": 424,
-     "form": "LLWWL"
+     "team": "FC Eindhoven",
+     "p": 19,
+     "w": 6,
+     "d": 2,
+     "l": 11,
+     "gf": 24,
+     "ga": 40,
+     "pts": 20,
+     "tid": 422,
+     "form": "WWWLL"
     },
     {
      "pos": 19,
@@ -577,7 +577,7 @@
      "form": "WLLWL"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",
@@ -836,7 +836,7 @@
      "form": "DLDLW"
     }
    ],
-   "updated": "2026-12-12T00:00:00.000Z"
+   "updated": "2026-12-14T00:00:00.000Z"
   }
  ]
 }
