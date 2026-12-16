@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-16T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -53,6 +53,19 @@
     },
     {
      "pos": 2,
+     "team": "AEK Athens",
+     "p": 13,
+     "w": 10,
+     "d": 2,
+     "l": 1,
+     "gf": 34,
+     "ga": 8,
+     "pts": 32,
+     "tid": 575,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 3,
      "team": "Olympiacos",
      "p": 13,
      "w": 10,
@@ -63,19 +76,6 @@
      "pts": 32,
      "tid": 553,
      "form": "WDWWW"
-    },
-    {
-     "pos": 3,
-     "team": "AEK Athens",
-     "p": 12,
-     "w": 9,
-     "d": 2,
-     "l": 1,
-     "gf": 31,
-     "ga": 8,
-     "pts": 29,
-     "tid": 575,
-     "form": "LWWWW"
     },
     {
      "pos": 4,
@@ -197,15 +197,15 @@
     {
      "pos": 13,
      "team": "Atromitos",
-     "p": 13,
+     "p": 14,
      "w": 1,
      "d": 4,
-     "l": 8,
+     "l": 9,
      "gf": 12,
-     "ga": 21,
+     "ga": 24,
      "pts": 7,
      "tid": 12260,
-     "form": "DDLLL"
+     "form": "DLLLL"
     },
     {
      "pos": 14,
@@ -222,7 +222,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -445,7 +445,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }
