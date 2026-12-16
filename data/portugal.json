@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-15T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -524,19 +524,32 @@
     },
     {
      "pos": 16,
-     "team": "Chaves",
+     "team": "FC Porto B",
      "p": 13,
      "w": 3,
      "d": 3,
      "l": 7,
-     "gf": 16,
-     "ga": 26,
+     "gf": 14,
+     "ga": 24,
      "pts": 12,
-     "tid": 223,
-     "form": "LLLDW"
+     "tid": 243,
+     "form": "LLDLW"
     },
     {
      "pos": 17,
+     "team": "Chaves",
+     "p": 14,
+     "w": 3,
+     "d": 3,
+     "l": 8,
+     "gf": 16,
+     "ga": 27,
+     "pts": 12,
+     "tid": 223,
+     "form": "LLDWL"
+    },
+    {
+     "pos": 18,
      "team": "Feirense",
      "p": 14,
      "w": 2,
@@ -547,22 +560,9 @@
      "pts": 10,
      "tid": 213,
      "form": "WDLWD"
-    },
-    {
-     "pos": 18,
-     "team": "FC Porto B",
-     "p": 12,
-     "w": 2,
-     "d": 3,
-     "l": 7,
-     "gf": 13,
-     "ga": 24,
-     "pts": 9,
-     "tid": 243,
-     "form": "DLLDL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }

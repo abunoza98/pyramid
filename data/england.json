@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-15T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -691,15 +691,15 @@
     {
      "pos": 2,
      "team": "Oxford United",
-     "p": 18,
+     "p": 19,
      "w": 10,
      "d": 7,
-     "l": 1,
+     "l": 2,
      "gf": 34,
-     "ga": 19,
+     "ga": 20,
      "pts": 37,
      "tid": 1338,
-     "form": "WDWDW"
+     "form": "DWDWL"
     },
     {
      "pos": 3,
@@ -769,15 +769,15 @@
     {
      "pos": 8,
      "team": "Milton Keynes Dons",
-     "p": 18,
+     "p": 19,
      "w": 6,
-     "d": 9,
+     "d": 10,
      "l": 3,
-     "gf": 34,
-     "ga": 25,
-     "pts": 27,
+     "gf": 35,
+     "ga": 26,
+     "pts": 28,
      "tid": 1348,
-     "form": "WDDDW"
+     "form": "DDDWD"
     },
     {
      "pos": 9,
@@ -859,6 +859,19 @@
     },
     {
      "pos": 15,
+     "team": "Notts County",
+     "p": 17,
+     "w": 5,
+     "d": 7,
+     "l": 5,
+     "gf": 19,
+     "ga": 17,
+     "pts": 22,
+     "tid": 1376,
+     "form": "LDDWW"
+    },
+    {
+     "pos": 16,
      "team": "Wigan Athletic",
      "p": 19,
      "w": 6,
@@ -871,7 +884,7 @@
      "form": "WWDDW"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Burton Albion",
      "p": 19,
      "w": 5,
@@ -884,7 +897,7 @@
      "form": "LLWDL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Mansfield Town",
      "p": 17,
      "w": 5,
@@ -897,7 +910,20 @@
      "form": "DDLLL"
     },
     {
-     "pos": 18,
+     "pos": 19,
+     "team": "Doncaster Rovers",
+     "p": 18,
+     "w": 5,
+     "d": 5,
+     "l": 8,
+     "gf": 22,
+     "ga": 29,
+     "pts": 20,
+     "tid": 1354,
+     "form": "DLWDW"
+    },
+    {
+     "pos": 20,
      "team": "AFC Wimbledon",
      "p": 18,
      "w": 5,
@@ -910,43 +936,17 @@
      "form": "WLWDL"
     },
     {
-     "pos": 19,
-     "team": "Notts County",
-     "p": 16,
-     "w": 4,
-     "d": 7,
-     "l": 5,
-     "gf": 15,
-     "ga": 16,
-     "pts": 19,
-     "tid": 1376,
-     "form": "WLDDW"
-    },
-    {
-     "pos": 20,
-     "team": "Doncaster Rovers",
-     "p": 17,
-     "w": 4,
-     "d": 5,
-     "l": 8,
-     "gf": 21,
-     "ga": 29,
-     "pts": 17,
-     "tid": 1354,
-     "form": "LDLWD"
-    },
-    {
      "pos": 21,
      "team": "Peterborough United",
-     "p": 18,
+     "p": 19,
      "w": 3,
      "d": 6,
-     "l": 9,
-     "gf": 16,
-     "ga": 28,
+     "l": 10,
+     "gf": 17,
+     "ga": 32,
      "pts": 15,
      "tid": 1350,
-     "form": "WLLDD"
+     "form": "LLDDL"
     },
     {
      "pos": 22,
@@ -977,18 +977,18 @@
     {
      "pos": 24,
      "team": "Barnsley",
-     "p": 18,
+     "p": 19,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 11,
-     "gf": 16,
-     "ga": 33,
-     "pts": 11,
+     "gf": 17,
+     "ga": 34,
+     "pts": 12,
      "tid": 747,
-     "form": "LLLDD"
+     "form": "LLDDD"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1100,15 +1100,15 @@
     {
      "pos": 7,
      "team": "Port Vale",
-     "p": 18,
+     "p": 19,
      "w": 8,
      "d": 4,
-     "l": 6,
-     "gf": 25,
-     "ga": 23,
+     "l": 7,
+     "gf": 26,
+     "ga": 25,
      "pts": 28,
      "tid": 1351,
-     "form": "LDWWW"
+     "form": "DWWWL"
     },
     {
      "pos": 8,
@@ -1216,6 +1216,19 @@
     },
     {
      "pos": 16,
+     "team": "Colchester United",
+     "p": 19,
+     "w": 5,
+     "d": 6,
+     "l": 8,
+     "gf": 20,
+     "ga": 26,
+     "pts": 21,
+     "tid": 1361,
+     "form": "LWLLW"
+    },
+    {
+     "pos": 17,
      "team": "Rochdale",
      "p": 19,
      "w": 6,
@@ -1228,7 +1241,7 @@
      "form": "LLWWL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Shrewsbury Town",
      "p": 19,
      "w": 6,
@@ -1241,7 +1254,7 @@
      "form": "WLLLL"
     },
     {
-     "pos": 18,
+     "pos": 19,
      "team": "Oldham Athletic",
      "p": 19,
      "w": 5,
@@ -1254,7 +1267,7 @@
      "form": "LDLDW"
     },
     {
-     "pos": 19,
+     "pos": 20,
      "team": "Bristol Rovers",
      "p": 19,
      "w": 6,
@@ -1267,7 +1280,7 @@
      "form": "LWLDL"
     },
     {
-     "pos": 20,
+     "pos": 21,
      "team": "Northampton Town",
      "p": 19,
      "w": 4,
@@ -1280,7 +1293,7 @@
      "form": "WDLLL"
     },
     {
-     "pos": 21,
+     "pos": 22,
      "team": "Swindon Town",
      "p": 19,
      "w": 5,
@@ -1291,19 +1304,6 @@
      "pts": 19,
      "tid": 1353,
      "form": "LLLLL"
-    },
-    {
-     "pos": 22,
-     "team": "Colchester United",
-     "p": 18,
-     "w": 4,
-     "d": 6,
-     "l": 8,
-     "gf": 18,
-     "ga": 25,
-     "pts": 18,
-     "tid": 1361,
-     "form": "WLWLL"
     },
     {
      "pos": 23,
@@ -1332,7 +1332,7 @@
      "form": "LDWLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -2045,7 +2045,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-12T00:00:00.000Z",
+     "updated": "2026-12-15T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }

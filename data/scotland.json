@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-15T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -242,15 +242,15 @@
     {
      "pos": 2,
      "team": "Dunfermline",
-     "p": 17,
-     "w": 8,
+     "p": 18,
+     "w": 9,
      "d": 8,
      "l": 1,
-     "gf": 23,
+     "gf": 24,
      "ga": 8,
-     "pts": 32,
+     "pts": 35,
      "tid": 1388,
-     "form": "WDWDW"
+     "form": "DWDWW"
     },
     {
      "pos": 3,
@@ -333,15 +333,15 @@
     {
      "pos": 9,
      "team": "Greenock Morton",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 1,
-     "l": 10,
+     "l": 11,
      "gf": 20,
-     "ga": 29,
+     "ga": 30,
      "pts": 16,
      "tid": 1383,
-     "form": "WWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 10,
@@ -357,7 +357,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -423,15 +423,15 @@
     {
      "pos": 3,
      "team": "East Kilbride",
-     "p": 17,
-     "w": 8,
+     "p": 18,
+     "w": 9,
      "d": 4,
      "l": 5,
-     "gf": 31,
-     "ga": 21,
-     "pts": 28,
+     "gf": 33,
+     "ga": 22,
+     "pts": 31,
      "tid": 6765,
-     "form": "WWLDW"
+     "form": "WLDWW"
     },
     {
      "pos": 4,
@@ -462,15 +462,15 @@
     {
      "pos": 6,
      "team": "Cove Rangers",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 4,
-     "l": 8,
-     "gf": 22,
-     "ga": 25,
+     "l": 9,
+     "gf": 23,
+     "ga": 27,
      "pts": 19,
      "tid": 6763,
-     "form": "WWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 7,
@@ -525,7 +525,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -613,15 +613,15 @@
     {
      "pos": 5,
      "team": "Spartans",
-     "p": 16,
-     "w": 6,
+     "p": 17,
+     "w": 7,
      "d": 3,
      "l": 7,
-     "gf": 33,
-     "ga": 30,
-     "pts": 21,
+     "gf": 36,
+     "ga": 32,
+     "pts": 24,
      "tid": 6781,
-     "form": "WLLLW"
+     "form": "LLLWW"
     },
     {
      "pos": 6,
@@ -653,15 +653,15 @@
     {
      "pos": 8,
      "team": "Dumbarton",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 2,
-     "l": 9,
-     "gf": 17,
-     "ga": 29,
+     "l": 10,
+     "gf": 19,
+     "ga": 32,
      "pts": 17,
      "tid": 1382,
-     "form": "LWLLD"
+     "form": "WLLDL"
     },
     {
      "pos": 9,
@@ -690,7 +690,7 @@
      "form": "LWDLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }
