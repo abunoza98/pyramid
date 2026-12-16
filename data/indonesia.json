@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2026-12-16T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -35,6 +35,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Persija",
+     "p": 15,
+     "w": 10,
+     "d": 2,
+     "l": 3,
+     "gf": 29,
+     "ga": 11,
+     "pts": 32,
+     "tid": 10134,
+     "form": "WDLWW"
+    },
+    {
+     "pos": 2,
      "team": "Dewa United",
      "p": 14,
      "w": 9,
@@ -45,19 +58,6 @@
      "pts": 30,
      "tid": 17902,
      "form": "LWDWW"
-    },
-    {
-     "pos": 2,
-     "team": "Persija",
-     "p": 14,
-     "w": 9,
-     "d": 2,
-     "l": 3,
-     "gf": 28,
-     "ga": 11,
-     "pts": 29,
-     "tid": 10134,
-     "form": "DWDLW"
     },
     {
      "pos": 3,
@@ -88,15 +88,15 @@
     {
      "pos": 5,
      "team": "Madura United",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 21,
-     "ga": 15,
+     "ga": 16,
      "pts": 24,
      "tid": 2444,
-     "form": "LDDWL"
+     "form": "DDWLL"
     },
     {
      "pos": 6,
@@ -270,7 +270,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   }
  ]
 }
