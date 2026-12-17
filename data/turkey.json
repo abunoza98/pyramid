@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-17T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -435,6 +435,19 @@
     },
     {
      "pos": 10,
+     "team": "Mardin 1969",
+     "p": 18,
+     "w": 7,
+     "d": 5,
+     "l": 6,
+     "gf": 21,
+     "ga": 20,
+     "pts": 26,
+     "tid": 6533,
+     "form": "DLLLD"
+    },
+    {
+     "pos": 11,
      "team": "Ümraniyespor",
      "p": 18,
      "w": 6,
@@ -445,19 +458,6 @@
      "pts": 25,
      "tid": 3577,
      "form": "DDLWW"
-    },
-    {
-     "pos": 11,
-     "team": "Mardin 1969",
-     "p": 17,
-     "w": 7,
-     "d": 4,
-     "l": 6,
-     "gf": 20,
-     "ga": 19,
-     "pts": 25,
-     "tid": 6533,
-     "form": "WDLLL"
     },
     {
      "pos": 12,
@@ -475,15 +475,15 @@
     {
      "pos": 13,
      "team": "Sarıyer",
-     "p": 17,
+     "p": 18,
      "w": 5,
-     "d": 5,
+     "d": 6,
      "l": 7,
-     "gf": 17,
-     "ga": 24,
-     "pts": 20,
+     "gf": 18,
+     "ga": 25,
+     "pts": 21,
      "tid": 3605,
-     "form": "LDLWL"
+     "form": "DLWLD"
     },
     {
      "pos": 14,
@@ -578,7 +578,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-15T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-15T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "3-lig",
