@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-13T00:00:00.000Z",
+ "updated": "2026-12-16T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -292,7 +292,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -335,13 +335,13 @@
     {
      "pos": 1,
      "team": "Beerschot VA",
-     "p": 13,
-     "w": 12,
+     "p": 14,
+     "w": 13,
      "d": 0,
      "l": 1,
-     "gf": 36,
+     "gf": 40,
      "ga": 12,
-     "pts": 36,
+     "pts": 39,
      "tid": 263,
      "form": "WWWWW"
     },
@@ -478,15 +478,15 @@
     {
      "pos": 12,
      "team": "Club Brugge II",
-     "p": 12,
+     "p": 13,
      "w": 3,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 18,
-     "ga": 25,
+     "ga": 29,
      "pts": 13,
      "tid": 14130,
-     "form": "LLDWL"
+     "form": "LDWLL"
     },
     {
      "pos": 13,
@@ -528,7 +528,7 @@
      "form": "WLDLL"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   }
  ]
 }
