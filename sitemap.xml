@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://footballpyramids.com/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2026-12-15</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/</loc><lastmod>2026-12-14</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/</loc><lastmod>2026-12-14</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/france/</loc><lastmod>2026-12-15</lastmod><changefreq>hourly</changefreq></url>
@@ -22,9 +22,9 @@
   <url><loc>https://footballpyramids.com/indonesia/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/</loc><lastmod>2026-11-21</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/mexico/</loc><lastmod>2026-12-13</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/europe/</loc><lastmod>2026-12-10</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/europe/champions-league/</loc><lastmod>2026-12-10</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/europe/europa-league/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/europe/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/europe/champions-league/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/europe/europa-league/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/europe/conference-league/</loc><lastmod>2026-12-17</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/contact/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/privacy/</loc><changefreq>hourly</changefreq></url>
@@ -96,17 +96,17 @@
   <url><loc>https://footballpyramids.com/england/club/bromley/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/blackpool/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/barnsley/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/barnet/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/salford-city/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/barnet/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/chesterfield/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/tranmere-rovers/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/walsall/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/grimsby-town/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/port-vale/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/crewe-alexandra/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/york-city/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/fleetwood-town/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/exeter-city/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/crewe-alexandra/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/gillingham/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/cheltenham-town/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/newport-county/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
@@ -1709,7 +1709,7 @@
   <url><loc>https://footballpyramids.com/australia/australian-championship/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/us-open-cup/</loc><lastmod>2026-11-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/mls-cup-playoffs/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/races/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/races/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/france/races/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq></url>

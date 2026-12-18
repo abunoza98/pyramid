@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2026-12-17T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -296,7 +296,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -644,7 +644,7 @@
      "form": "WDDLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1021,6 +1021,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Salford City",
+     "p": 20,
+     "w": 11,
+     "d": 4,
+     "l": 5,
+     "gf": 31,
+     "ga": 22,
+     "pts": 37,
+     "tid": 1844,
+     "form": "DLLWD"
+    },
+    {
+     "pos": 2,
      "team": "Barnet",
      "p": 18,
      "w": 10,
@@ -1031,19 +1044,6 @@
      "pts": 36,
      "tid": 1369,
      "form": "WDLWW"
-    },
-    {
-     "pos": 2,
-     "team": "Salford City",
-     "p": 19,
-     "w": 11,
-     "d": 3,
-     "l": 5,
-     "gf": 30,
-     "ga": 21,
-     "pts": 36,
-     "tid": 1844,
-     "form": "DDLLW"
     },
     {
      "pos": 3,
@@ -1112,6 +1112,19 @@
     },
     {
      "pos": 8,
+     "team": "Crewe Alexandra",
+     "p": 20,
+     "w": 6,
+     "d": 10,
+     "l": 4,
+     "gf": 29,
+     "ga": 30,
+     "pts": 28,
+     "tid": 1363,
+     "form": "DLWLD"
+    },
+    {
+     "pos": 9,
      "team": "York City",
      "p": 19,
      "w": 7,
@@ -1124,7 +1137,7 @@
      "form": "WDLWL"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Fleetwood Town",
      "p": 19,
      "w": 7,
@@ -1137,7 +1150,7 @@
      "form": "WLDWW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Exeter City",
      "p": 19,
      "w": 7,
@@ -1148,19 +1161,6 @@
      "pts": 27,
      "tid": 1364,
      "form": "WDDLW"
-    },
-    {
-     "pos": 11,
-     "team": "Crewe Alexandra",
-     "p": 19,
-     "w": 6,
-     "d": 9,
-     "l": 4,
-     "gf": 28,
-     "ga": 29,
-     "pts": 27,
-     "tid": 1363,
-     "form": "DDLWL"
     },
     {
      "pos": 12,
@@ -1332,7 +1332,7 @@
      "form": "LDWLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -2045,7 +2045,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-15T00:00:00.000Z",
+     "updated": "2026-12-16T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   }
  ]
 }
