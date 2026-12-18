@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-17T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -75,6 +75,19 @@
     },
     {
      "pos": 3,
+     "team": "Amed SK",
+     "p": 16,
+     "w": 10,
+     "d": 3,
+     "l": 3,
+     "gf": 38,
+     "ga": 19,
+     "pts": 33,
+     "tid": 3579,
+     "form": "LWDWW"
+    },
+    {
+     "pos": 4,
      "team": "Beşiktaş",
      "p": 15,
      "w": 10,
@@ -87,43 +100,30 @@
      "form": "WWDWW"
     },
     {
-     "pos": 4,
-     "team": "Amed SK",
-     "p": 15,
-     "w": 9,
-     "d": 3,
-     "l": 3,
-     "gf": 35,
-     "ga": 19,
-     "pts": 30,
-     "tid": 3579,
-     "form": "LLWDW"
-    },
-    {
      "pos": 5,
      "team": "Fenerbahçe",
-     "p": 15,
+     "p": 16,
      "w": 8,
-     "d": 3,
+     "d": 4,
      "l": 4,
      "gf": 39,
      "ga": 15,
-     "pts": 27,
+     "pts": 28,
      "tid": 611,
-     "form": "WDWDW"
+     "form": "DWDWD"
     },
     {
      "pos": 6,
      "team": "Kasımpaşa",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 6,
+     "d": 7,
      "l": 2,
      "gf": 23,
      "ga": 16,
-     "pts": 27,
+     "pts": 28,
      "tid": 1004,
-     "form": "WWLDW"
+     "form": "WLDWD"
     },
     {
      "pos": 7,
@@ -167,15 +167,15 @@
     {
      "pos": 10,
      "team": "Göztepe",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 27,
-     "ga": 22,
+     "ga": 25,
      "pts": 22,
      "tid": 994,
-     "form": "LWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 11,
@@ -282,7 +282,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -319,15 +319,15 @@
     {
      "pos": 1,
      "team": "Bursaspor",
-     "p": 18,
-     "w": 13,
+     "p": 19,
+     "w": 14,
      "d": 3,
      "l": 2,
-     "gf": 39,
+     "gf": 41,
      "ga": 14,
-     "pts": 42,
+     "pts": 45,
      "tid": 1003,
-     "form": "DWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 2,
@@ -449,15 +449,15 @@
     {
      "pos": 11,
      "team": "Ümraniyespor",
-     "p": 18,
+     "p": 19,
      "w": 6,
      "d": 7,
-     "l": 5,
+     "l": 6,
      "gf": 25,
-     "ga": 19,
+     "ga": 21,
      "pts": 25,
      "tid": 3577,
-     "form": "DDLWW"
+     "form": "DLWWL"
     },
     {
      "pos": 12,
@@ -578,7 +578,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-17T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "2-lig",

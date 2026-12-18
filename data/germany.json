@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -62,6 +62,19 @@
     },
     {
      "pos": 2,
+     "team": "Bayern Munich",
+     "p": 14,
+     "w": 8,
+     "d": 5,
+     "l": 1,
+     "gf": 34,
+     "ga": 13,
+     "pts": 29,
+     "tid": 157,
+     "form": "DDWLW"
+    },
+    {
+     "pos": 3,
      "team": "Bayer Leverkusen",
      "p": 13,
      "w": 9,
@@ -74,7 +87,7 @@
      "form": "WWWWW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "SC Freiburg",
      "p": 13,
      "w": 8,
@@ -85,19 +98,6 @@
      "pts": 27,
      "tid": 160,
      "form": "WWDDW"
-    },
-    {
-     "pos": 4,
-     "team": "Bayern Munich",
-     "p": 13,
-     "w": 7,
-     "d": 5,
-     "l": 1,
-     "gf": 32,
-     "ga": 13,
-     "pts": 26,
-     "tid": 157,
-     "form": "WDDWL"
     },
     {
      "pos": 5,
@@ -128,15 +128,15 @@
     {
      "pos": 7,
      "team": "Werder Bremen",
-     "p": 13,
+     "p": 14,
      "w": 5,
      "d": 4,
-     "l": 4,
+     "l": 5,
      "gf": 25,
-     "ga": 23,
+     "ga": 25,
      "pts": 19,
      "tid": 162,
-     "form": "LWDLL"
+     "form": "WDLLL"
     },
     {
      "pos": 8,
@@ -282,7 +282,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -360,6 +360,19 @@
     },
     {
      "pos": 4,
+     "team": "1. FC Nürnberg",
+     "p": 16,
+     "w": 7,
+     "d": 5,
+     "l": 4,
+     "gf": 32,
+     "ga": 24,
+     "pts": 26,
+     "tid": 171,
+     "form": "LLLDD"
+    },
+    {
+     "pos": 5,
      "team": "1. FC Kaiserslautern",
      "p": 15,
      "w": 7,
@@ -370,19 +383,6 @@
      "pts": 26,
      "tid": 745,
      "form": "WDLWD"
-    },
-    {
-     "pos": 5,
-     "team": "1. FC Nürnberg",
-     "p": 15,
-     "w": 7,
-     "d": 4,
-     "l": 4,
-     "gf": 30,
-     "ga": 22,
-     "pts": 25,
-     "tid": 171,
-     "form": "WLLLD"
     },
     {
      "pos": 6,
@@ -478,18 +478,31 @@
     {
      "pos": 13,
      "team": "Holstein Kiel",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 5,
-     "l": 6,
+     "l": 7,
      "gf": 19,
-     "ga": 17,
+     "ga": 18,
      "pts": 17,
      "tid": 191,
-     "form": "LLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 14,
+     "team": "Energie Cottbus",
+     "p": 16,
+     "w": 4,
+     "d": 5,
+     "l": 7,
+     "gf": 22,
+     "ga": 30,
+     "pts": 17,
+     "tid": 1320,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 15,
      "team": "Darmstadt 98",
      "p": 15,
      "w": 4,
@@ -502,30 +515,17 @@
      "form": "LWLWD"
     },
     {
-     "pos": 15,
-     "team": "Energie Cottbus",
-     "p": 15,
-     "w": 3,
-     "d": 5,
-     "l": 7,
-     "gf": 21,
-     "ga": 30,
-     "pts": 14,
-     "tid": 1320,
-     "form": "DLLWL"
-    },
-    {
      "pos": 16,
      "team": "VfL Osnabrück",
-     "p": 15,
+     "p": 16,
      "w": 3,
-     "d": 4,
+     "d": 5,
      "l": 8,
-     "gf": 15,
-     "ga": 21,
-     "pts": 13,
+     "gf": 17,
+     "ga": 23,
+     "pts": 14,
      "tid": 1324,
-     "form": "LDLLD"
+     "form": "DLLDD"
     },
     {
      "pos": 17,
@@ -554,7 +554,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -590,13 +590,13 @@
     {
      "pos": 1,
      "team": "Viktoria Köln",
-     "p": 17,
-     "w": 13,
+     "p": 18,
+     "w": 14,
      "d": 2,
      "l": 2,
-     "gf": 51,
+     "gf": 52,
      "ga": 21,
-     "pts": 41,
+     "pts": 44,
      "tid": 1620,
      "form": "WWWWW"
     },
@@ -707,15 +707,15 @@
     {
      "pos": 10,
      "team": "Waldhof Mannheim",
-     "p": 17,
+     "p": 18,
      "w": 7,
      "d": 2,
-     "l": 8,
+     "l": 9,
      "gf": 26,
-     "ga": 27,
+     "ga": 28,
      "pts": 23,
      "tid": 4268,
-     "form": "WLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 11,
@@ -848,7 +848,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-13T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   }
  ]
 }

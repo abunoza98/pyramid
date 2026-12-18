@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -189,7 +189,7 @@
      "form": "LWLWL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-16T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -294,15 +294,15 @@
     {
      "pos": 6,
      "team": "Raith Rovers",
-     "p": 18,
+     "p": 19,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 24,
-     "ga": 20,
-     "pts": 25,
+     "gf": 25,
+     "ga": 21,
+     "pts": 26,
      "tid": 1385,
-     "form": "DLLLL"
+     "form": "LLLLD"
     },
     {
      "pos": 7,
@@ -346,18 +346,18 @@
     {
      "pos": 10,
      "team": "Queen's Park",
-     "p": 18,
+     "p": 19,
      "w": 2,
-     "d": 1,
+     "d": 2,
      "l": 15,
-     "gf": 10,
-     "ga": 35,
-     "pts": 7,
+     "gf": 11,
+     "ga": 36,
+     "pts": 8,
      "tid": 6778,
-     "form": "LLLLL"
+     "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -525,7 +525,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -690,7 +690,7 @@
      "form": "LWDLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   }
  ]
 }

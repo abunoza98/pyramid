@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-17T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -296,7 +296,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -358,6 +358,19 @@
     },
     {
      "pos": 3,
+     "team": "West Bromwich Albion",
+     "p": 22,
+     "w": 12,
+     "d": 6,
+     "l": 4,
+     "gf": 34,
+     "ga": 20,
+     "pts": 42,
+     "tid": 60,
+     "form": "WWDLW"
+    },
+    {
+     "pos": 4,
      "team": "Stoke City",
      "p": 21,
      "w": 13,
@@ -368,19 +381,6 @@
      "pts": 41,
      "tid": 75,
      "form": "WLWLW"
-    },
-    {
-     "pos": 4,
-     "team": "West Bromwich Albion",
-     "p": 21,
-     "w": 11,
-     "d": 6,
-     "l": 4,
-     "gf": 32,
-     "ga": 20,
-     "pts": 39,
-     "tid": 60,
-     "form": "WWWDL"
     },
     {
      "pos": 5,
@@ -425,15 +425,15 @@
     {
      "pos": 8,
      "team": "Sheffield United",
-     "p": 21,
+     "p": 22,
      "w": 8,
      "d": 8,
-     "l": 5,
+     "l": 6,
      "gf": 33,
-     "ga": 24,
+     "ga": 26,
      "pts": 32,
      "tid": 62,
-     "form": "DDDDW"
+     "form": "DDDWL"
     },
     {
      "pos": 9,
@@ -644,7 +644,7 @@
      "form": "WDDLL"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -742,6 +742,19 @@
     },
     {
      "pos": 6,
+     "team": "Cambridge United",
+     "p": 19,
+     "w": 8,
+     "d": 6,
+     "l": 5,
+     "gf": 28,
+     "ga": 29,
+     "pts": 30,
+     "tid": 1370,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 7,
      "team": "Leicester City",
      "p": 18,
      "w": 8,
@@ -754,7 +767,7 @@
      "form": "WDWLW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Reading",
      "p": 19,
      "w": 8,
@@ -767,7 +780,7 @@
      "form": "LLWLW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Milton Keynes Dons",
      "p": 19,
      "w": 6,
@@ -780,7 +793,7 @@
      "form": "DDDWD"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Sheffield Wednesday",
      "p": 19,
      "w": 7,
@@ -791,19 +804,6 @@
      "pts": 27,
      "tid": 74,
      "form": "WDLLL"
-    },
-    {
-     "pos": 10,
-     "team": "Cambridge United",
-     "p": 18,
-     "w": 7,
-     "d": 6,
-     "l": 5,
-     "gf": 27,
-     "ga": 29,
-     "pts": 27,
-     "tid": 1370,
-     "form": "LLWWL"
     },
     {
      "pos": 11,
@@ -847,15 +847,15 @@
     {
      "pos": 14,
      "team": "Stevenage",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 7,
-     "l": 5,
+     "l": 6,
      "gf": 19,
-     "ga": 15,
+     "ga": 16,
      "pts": 22,
      "tid": 1368,
-     "form": "WDDLD"
+     "form": "DDLDL"
     },
     {
      "pos": 15,
@@ -988,7 +988,7 @@
      "form": "LLDDD"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1388,15 +1388,15 @@
     {
      "pos": 2,
      "team": "Southend United",
-     "p": 22,
+     "p": 23,
      "w": 12,
      "d": 6,
-     "l": 4,
-     "gf": 50,
-     "ga": 35,
+     "l": 5,
+     "gf": 51,
+     "ga": 37,
      "pts": 42,
      "tid": 1341,
-     "form": "LWWDW"
+     "form": "WWDWL"
     },
     {
      "pos": 3,
@@ -1413,6 +1413,19 @@
     },
     {
      "pos": 4,
+     "team": "AFC Fylde",
+     "p": 22,
+     "w": 12,
+     "d": 3,
+     "l": 7,
+     "gf": 41,
+     "ga": 35,
+     "pts": 39,
+     "tid": 1839,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 5,
      "team": "Carlisle United",
      "p": 21,
      "w": 11,
@@ -1425,7 +1438,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Barrow",
      "p": 20,
      "w": 11,
@@ -1438,7 +1451,7 @@
      "form": "WLWWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Yeovil Town",
      "p": 21,
      "w": 10,
@@ -1451,7 +1464,7 @@
      "form": "DWWLD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Worthing",
      "p": 22,
      "w": 10,
@@ -1462,19 +1475,6 @@
      "pts": 36,
      "tid": 7761,
      "form": "WLDWL"
-    },
-    {
-     "pos": 8,
-     "team": "AFC Fylde",
-     "p": 21,
-     "w": 11,
-     "d": 3,
-     "l": 7,
-     "gf": 39,
-     "ga": 34,
-     "pts": 36,
-     "tid": 1839,
-     "form": "WDLLW"
     },
     {
      "pos": 9,
@@ -1685,7 +1685,7 @@
      "form": "LWLWD"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -2045,7 +2045,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-16T00:00:00.000Z",
+     "updated": "2026-12-17T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   }
  ]
 }

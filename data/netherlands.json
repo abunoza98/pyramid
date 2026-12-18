@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -237,6 +237,19 @@
     },
     {
      "pos": 15,
+     "team": "Telstar",
+     "p": 17,
+     "w": 3,
+     "d": 5,
+     "l": 9,
+     "gf": 23,
+     "ga": 34,
+     "pts": 14,
+     "tid": 427,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 16,
      "team": "Sparta Rotterdam",
      "p": 15,
      "w": 3,
@@ -247,19 +260,6 @@
      "pts": 13,
      "tid": 426,
      "form": "WLLDL"
-    },
-    {
-     "pos": 16,
-     "team": "Telstar",
-     "p": 16,
-     "w": 2,
-     "d": 5,
-     "l": 9,
-     "gf": 21,
-     "ga": 34,
-     "pts": 11,
-     "tid": 427,
-     "form": "DLLDL"
     },
     {
      "pos": 17,
@@ -277,18 +277,18 @@
     {
      "pos": 18,
      "team": "Willem II",
-     "p": 16,
+     "p": 17,
      "w": 1,
      "d": 5,
-     "l": 10,
+     "l": 11,
      "gf": 14,
-     "ga": 43,
+     "ga": 45,
      "pts": 8,
      "tid": 195,
-     "form": "DLDWD"
+     "form": "LDWDL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -319,28 +319,28 @@
     {
      "pos": 1,
      "team": "Heracles",
-     "p": 19,
-     "w": 15,
+     "p": 20,
+     "w": 16,
      "d": 3,
      "l": 1,
-     "gf": 63,
+     "gf": 66,
      "ga": 21,
-     "pts": 48,
+     "pts": 51,
      "tid": 206,
-     "form": "WWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 2,
      "team": "NAC Breda",
-     "p": 19,
-     "w": 11,
+     "p": 20,
+     "w": 12,
      "d": 4,
      "l": 4,
-     "gf": 41,
+     "gf": 43,
      "ga": 27,
-     "pts": 37,
+     "pts": 40,
      "tid": 203,
-     "form": "WWWLW"
+     "form": "WWLWW"
     },
     {
      "pos": 3,
@@ -370,149 +370,175 @@
     },
     {
      "pos": 5,
-     "team": "Roda JC",
-     "p": 19,
-     "w": 9,
-     "d": 4,
-     "l": 6,
-     "gf": 25,
-     "ga": 22,
-     "pts": 31,
-     "tid": 414,
-     "form": "WLLLW"
+     "team": "RKC Waalwijk",
+     "p": 20,
+     "w": 8,
+     "d": 8,
+     "l": 4,
+     "gf": 44,
+     "ga": 25,
+     "pts": 32,
+     "tid": 417,
+     "form": "LWWWW"
     },
     {
      "pos": 6,
-     "team": "RKC Waalwijk",
-     "p": 19,
-     "w": 7,
-     "d": 8,
-     "l": 4,
-     "gf": 38,
+     "team": "Roda JC",
+     "p": 20,
+     "w": 9,
+     "d": 4,
+     "l": 7,
+     "gf": 25,
      "ga": 24,
-     "pts": 29,
-     "tid": 417,
-     "form": "WLWWW"
+     "pts": 31,
+     "tid": 414,
+     "form": "LLLWL"
     },
     {
      "pos": 7,
      "team": "FC Volendam",
-     "p": 19,
+     "p": 20,
      "w": 9,
-     "d": 1,
+     "d": 2,
      "l": 9,
-     "gf": 40,
-     "ga": 33,
-     "pts": 28,
+     "gf": 41,
+     "ga": 34,
+     "pts": 29,
      "tid": 416,
-     "form": "LLWLW"
+     "form": "LWLWD"
     },
     {
      "pos": 8,
-     "team": "Emmen",
-     "p": 19,
+     "team": "TOP Oss",
+     "p": 20,
      "w": 9,
-     "d": 1,
+     "d": 2,
      "l": 9,
-     "gf": 34,
-     "ga": 42,
-     "pts": 28,
-     "tid": 208,
-     "form": "LLLWL"
+     "gf": 33,
+     "ga": 26,
+     "pts": 29,
+     "tid": 423,
+     "form": "WWLWW"
     },
     {
      "pos": 9,
-     "team": "Jong Ajax",
-     "p": 19,
-     "w": 7,
-     "d": 6,
-     "l": 6,
-     "gf": 37,
-     "ga": 38,
-     "pts": 27,
-     "tid": 425,
-     "form": "WWDDW"
+     "team": "Emmen",
+     "p": 20,
+     "w": 9,
+     "d": 2,
+     "l": 9,
+     "gf": 35,
+     "ga": 43,
+     "pts": 29,
+     "tid": 208,
+     "form": "LLWLD"
     },
     {
      "pos": 10,
-     "team": "De Graafschap",
-     "p": 19,
-     "w": 8,
-     "d": 3,
-     "l": 8,
-     "gf": 27,
-     "ga": 33,
+     "team": "Jong Ajax",
+     "p": 20,
+     "w": 7,
+     "d": 6,
+     "l": 7,
+     "gf": 38,
+     "ga": 44,
      "pts": 27,
-     "tid": 199,
-     "form": "WWWLW"
+     "tid": 425,
+     "form": "WDDWL"
     },
     {
      "pos": 11,
-     "team": "TOP Oss",
-     "p": 19,
+     "team": "De Graafschap",
+     "p": 20,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 9,
      "gf": 27,
-     "ga": 25,
-     "pts": 26,
-     "tid": 423,
-     "form": "WWWLW"
+     "ga": 36,
+     "pts": 27,
+     "tid": 199,
+     "form": "WWLWL"
     },
     {
      "pos": 12,
      "team": "MVV",
-     "p": 19,
+     "p": 20,
      "w": 8,
      "d": 2,
-     "l": 9,
-     "gf": 25,
-     "ga": 41,
+     "l": 10,
+     "gf": 26,
+     "ga": 47,
      "pts": 26,
      "tid": 412,
-     "form": "WLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 13,
-     "team": "Jong AZ",
-     "p": 19,
+     "team": "Helmond Sport",
+     "p": 20,
      "w": 7,
-     "d": 2,
+     "d": 3,
      "l": 10,
      "gf": 38,
-     "ga": 40,
-     "pts": 23,
-     "tid": 418,
-     "form": "WLLWL"
+     "ga": 45,
+     "pts": 24,
+     "tid": 424,
+     "form": "WWLWW"
     },
     {
      "pos": 14,
-     "team": "Jong PSV",
-     "p": 19,
+     "team": "FC Den Bosch",
+     "p": 20,
      "w": 6,
-     "d": 5,
+     "d": 6,
      "l": 8,
-     "gf": 28,
-     "ga": 34,
-     "pts": 23,
-     "tid": 411,
-     "form": "LWLWL"
+     "gf": 31,
+     "ga": 39,
+     "pts": 24,
+     "tid": 421,
+     "form": "WLDLD"
     },
     {
      "pos": 15,
-     "team": "FC Den Bosch",
-     "p": 19,
-     "w": 6,
-     "d": 5,
-     "l": 8,
-     "gf": 29,
-     "ga": 37,
+     "team": "Jong AZ",
+     "p": 20,
+     "w": 7,
+     "d": 2,
+     "l": 11,
+     "gf": 38,
+     "ga": 41,
      "pts": 23,
-     "tid": 421,
-     "form": "LWLDL"
+     "tid": 418,
+     "form": "LLWLL"
     },
     {
      "pos": 16,
+     "team": "Jong PSV",
+     "p": 20,
+     "w": 6,
+     "d": 5,
+     "l": 9,
+     "gf": 29,
+     "ga": 36,
+     "pts": 23,
+     "tid": 411,
+     "form": "WLWLL"
+    },
+    {
+     "pos": 17,
+     "team": "FC Eindhoven",
+     "p": 20,
+     "w": 7,
+     "d": 2,
+     "l": 11,
+     "gf": 26,
+     "ga": 41,
+     "pts": 23,
+     "tid": 422,
+     "form": "WWLLW"
+    },
+    {
+     "pos": 18,
      "team": "Vitesse",
      "p": 19,
      "w": 6,
@@ -525,43 +551,17 @@
      "form": "LLLLW"
     },
     {
-     "pos": 17,
-     "team": "Helmond Sport",
-     "p": 19,
-     "w": 6,
-     "d": 3,
-     "l": 10,
-     "gf": 37,
-     "ga": 45,
-     "pts": 21,
-     "tid": 424,
-     "form": "LWWLW"
-    },
-    {
-     "pos": 18,
-     "team": "FC Eindhoven",
-     "p": 19,
-     "w": 6,
-     "d": 2,
-     "l": 11,
-     "gf": 24,
-     "ga": 40,
-     "pts": 20,
-     "tid": 422,
-     "form": "WWWLL"
-    },
-    {
      "pos": 19,
      "team": "FC Dordrecht",
-     "p": 19,
+     "p": 20,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 11,
-     "gf": 24,
-     "ga": 44,
-     "pts": 18,
+     "gf": 26,
+     "ga": 46,
+     "pts": 19,
      "tid": 409,
-     "form": "LLWWL"
+     "form": "LWWLD"
     },
     {
      "pos": 20,
@@ -577,7 +577,7 @@
      "form": "WLLWL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",
@@ -836,7 +836,7 @@
      "form": "DLDLW"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }

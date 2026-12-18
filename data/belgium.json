@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-16T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -190,18 +190,31 @@
     {
      "pos": 11,
      "team": "OH Leuven",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 4,
-     "l": 6,
+     "l": 7,
      "gf": 16,
-     "ga": 20,
+     "ga": 21,
      "pts": 16,
      "tid": 260,
-     "form": "WWLDW"
+     "form": "WLDWL"
     },
     {
      "pos": 12,
+     "team": "Antwerp",
+     "p": 15,
+     "w": 4,
+     "d": 4,
+     "l": 7,
+     "gf": 23,
+     "ga": 29,
+     "pts": 16,
+     "tid": 740,
+     "form": "DDLDW"
+    },
+    {
+     "pos": 13,
      "team": "Cercle Brugge",
      "p": 14,
      "w": 4,
@@ -214,7 +227,7 @@
      "form": "WWWWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Westerlo",
      "p": 14,
      "w": 4,
@@ -227,7 +240,7 @@
      "form": "LLLLL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Sint-Truiden",
      "p": 14,
      "w": 3,
@@ -238,19 +251,6 @@
      "pts": 14,
      "tid": 735,
      "form": "LWDDD"
-    },
-    {
-     "pos": 15,
-     "team": "Antwerp",
-     "p": 14,
-     "w": 3,
-     "d": 4,
-     "l": 7,
-     "gf": 22,
-     "ga": 29,
-     "pts": 13,
-     "tid": 740,
-     "form": "LDDLD"
     },
     {
      "pos": 16,
@@ -292,7 +292,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -374,15 +374,15 @@
     {
      "pos": 4,
      "team": "Patro Eisden",
-     "p": 13,
+     "p": 14,
      "w": 7,
-     "d": 1,
+     "d": 2,
      "l": 5,
-     "gf": 25,
-     "ga": 17,
-     "pts": 22,
+     "gf": 26,
+     "ga": 18,
+     "pts": 23,
      "tid": 6222,
-     "form": "WWDWW"
+     "form": "WDWWD"
     },
     {
      "pos": 5,
@@ -412,6 +412,19 @@
     },
     {
      "pos": 7,
+     "team": "Excelsior Virton",
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 21,
+     "ga": 22,
+     "pts": 18,
+     "tid": 4715,
+     "form": "DLWLD"
+    },
+    {
+     "pos": 8,
      "team": "Lokeren-Temse",
      "p": 13,
      "w": 5,
@@ -422,19 +435,6 @@
      "pts": 17,
      "tid": 14128,
      "form": "DLLLW"
-    },
-    {
-     "pos": 8,
-     "team": "Excelsior Virton",
-     "p": 13,
-     "w": 5,
-     "d": 2,
-     "l": 6,
-     "gf": 20,
-     "ga": 21,
-     "pts": 17,
-     "tid": 4715,
-     "form": "LDLWL"
     },
     {
      "pos": 9,
@@ -477,6 +477,19 @@
     },
     {
      "pos": 12,
+     "team": "Anderlecht II",
+     "p": 14,
+     "w": 4,
+     "d": 1,
+     "l": 9,
+     "gf": 22,
+     "ga": 25,
+     "pts": 13,
+     "tid": 19046,
+     "form": "LWLLW"
+    },
+    {
+     "pos": 13,
      "team": "Club Brugge II",
      "p": 13,
      "w": 3,
@@ -489,7 +502,7 @@
      "form": "LDWLL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Genk II",
      "p": 13,
      "w": 2,
@@ -502,33 +515,20 @@
      "form": "DDLLD"
     },
     {
-     "pos": 14,
-     "team": "Anderlecht II",
-     "p": 13,
-     "w": 3,
-     "d": 1,
-     "l": 9,
-     "gf": 19,
-     "ga": 24,
-     "pts": 10,
-     "tid": 19046,
-     "form": "WLWLL"
-    },
-    {
      "pos": 15,
      "team": "Seraing United",
-     "p": 13,
+     "p": 14,
      "w": 2,
      "d": 3,
-     "l": 8,
-     "gf": 16,
-     "ga": 23,
+     "l": 9,
+     "gf": 17,
+     "ga": 26,
      "pts": 9,
      "tid": 10244,
-     "form": "WLDLL"
+     "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-16T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   }
  ]
 }

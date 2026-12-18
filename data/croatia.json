@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -79,15 +79,15 @@
     {
      "pos": 3,
      "team": "Osijek",
-     "p": 17,
-     "w": 8,
+     "p": 18,
+     "w": 9,
      "d": 2,
      "l": 7,
-     "gf": 25,
-     "ga": 27,
-     "pts": 26,
+     "gf": 28,
+     "ga": 28,
+     "pts": 29,
      "tid": 616,
-     "form": "LLWLW"
+     "form": "LWLWW"
     },
     {
      "pos": 4,
@@ -118,15 +118,15 @@
     {
      "pos": 6,
      "team": "Istra 1961",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 4,
-     "l": 6,
-     "gf": 28,
-     "ga": 25,
+     "l": 7,
+     "gf": 29,
+     "ga": 28,
      "pts": 22,
      "tid": 1016,
-     "form": "WWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 7,
@@ -181,7 +181,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "prva-nl",

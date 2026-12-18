@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -190,7 +190,7 @@
      "form": "DDDDL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -224,44 +224,57 @@
     {
      "pos": 1,
      "team": "Stade Lausanne-Ouchy",
-     "p": 17,
+     "p": 18,
      "w": 12,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 36,
-     "ga": 9,
-     "pts": 40,
+     "gf": 37,
+     "ga": 10,
+     "pts": 41,
      "tid": 4269,
-     "form": "WWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 2,
      "team": "FC Winterthur",
-     "p": 17,
-     "w": 10,
+     "p": 18,
+     "w": 11,
      "d": 4,
      "l": 3,
-     "gf": 40,
+     "gf": 42,
      "ga": 16,
-     "pts": 34,
+     "pts": 37,
      "tid": 2180,
-     "form": "DLWWW"
+     "form": "LWWWW"
     },
     {
      "pos": 3,
      "team": "Yverdon Sport",
-     "p": 17,
-     "w": 8,
+     "p": 18,
+     "w": 9,
      "d": 6,
      "l": 3,
-     "gf": 29,
-     "ga": 19,
-     "pts": 30,
+     "gf": 35,
+     "ga": 21,
+     "pts": 33,
      "tid": 6653,
-     "form": "DWLWD"
+     "form": "WLWDW"
     },
     {
      "pos": 4,
+     "team": "FC Wil",
+     "p": 18,
+     "w": 6,
+     "d": 7,
+     "l": 5,
+     "gf": 30,
+     "ga": 31,
+     "pts": 25,
+     "tid": 2179,
+     "form": "WWWDD"
+    },
+    {
+     "pos": 5,
      "team": "Neuchâtel Xamax",
      "p": 17,
      "w": 7,
@@ -272,19 +285,6 @@
      "pts": 25,
      "tid": 1015,
      "form": "DWWDD"
-    },
-    {
-     "pos": 5,
-     "team": "FC Wil",
-     "p": 17,
-     "w": 6,
-     "d": 6,
-     "l": 5,
-     "gf": 29,
-     "ga": 30,
-     "pts": 24,
-     "tid": 2179,
-     "form": "WWWWD"
     },
     {
      "pos": 6,
@@ -301,58 +301,58 @@
     },
     {
      "pos": 7,
-     "team": "FC Aarau",
-     "p": 17,
+     "team": "Rapperswil-Jona",
+     "p": 18,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 9,
-     "gf": 22,
-     "ga": 30,
-     "pts": 18,
-     "tid": 2177,
-     "form": "LLWLL"
+     "gf": 25,
+     "ga": 36,
+     "pts": 19,
+     "tid": 2185,
+     "form": "WLDDW"
     },
     {
      "pos": 8,
-     "team": "Étoile Carouge",
-     "p": 17,
-     "w": 4,
-     "d": 5,
-     "l": 8,
-     "gf": 17,
-     "ga": 24,
-     "pts": 17,
-     "tid": 6654,
-     "form": "DLLLW"
+     "team": "FC Aarau",
+     "p": 18,
+     "w": 5,
+     "d": 3,
+     "l": 10,
+     "gf": 22,
+     "ga": 32,
+     "pts": 18,
+     "tid": 2177,
+     "form": "LWLLL"
     },
     {
      "pos": 9,
-     "team": "Rapperswil-Jona",
-     "p": 17,
+     "team": "Étoile Carouge",
+     "p": 18,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 9,
-     "gf": 23,
-     "ga": 35,
-     "pts": 16,
-     "tid": 2185,
-     "form": "LWLDD"
+     "gf": 18,
+     "ga": 26,
+     "pts": 17,
+     "tid": 6654,
+     "form": "LLLWL"
     },
     {
      "pos": 10,
      "team": "Stade Nyonnais",
-     "p": 17,
+     "p": 18,
      "w": 2,
      "d": 3,
-     "l": 12,
-     "gf": 16,
-     "ga": 42,
+     "l": 13,
+     "gf": 18,
+     "ga": 48,
      "pts": 9,
      "tid": 6646,
-     "form": "LLLDL"
+     "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "promotion-league",

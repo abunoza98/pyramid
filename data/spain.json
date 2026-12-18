@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-14T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -302,7 +302,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -622,7 +622,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-13T00:00:00.000Z",
+     "updated": "2026-12-18T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -922,7 +922,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-18T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1056,6 +1056,19 @@
       },
       {
        "pos": 11,
+       "team": "Atlético Madrileño",
+       "p": 17,
+       "w": 5,
+       "d": 6,
+       "l": 6,
+       "gf": 26,
+       "ga": 26,
+       "pts": 21,
+       "tid": 9570,
+       "form": "WLWLD"
+      },
+      {
+       "pos": 12,
        "team": "Real Madrid Castilla",
        "p": 16,
        "w": 5,
@@ -1068,7 +1081,7 @@
        "form": "WLDDL"
       },
       {
-       "pos": 12,
+       "pos": 13,
        "team": "Huesca",
        "p": 16,
        "w": 5,
@@ -1081,20 +1094,20 @@
        "form": "LLWWL"
       },
       {
-       "pos": 13,
-       "team": "Atlético Madrileño",
-       "p": 16,
+       "pos": 14,
+       "team": "Algeciras",
+       "p": 17,
        "w": 5,
-       "d": 5,
-       "l": 6,
-       "gf": 25,
-       "ga": 25,
-       "pts": 20,
-       "tid": 9570,
-       "form": "WWLWL"
+       "d": 4,
+       "l": 8,
+       "gf": 22,
+       "ga": 28,
+       "pts": 19,
+       "tid": 9597,
+       "form": "LLLDD"
       },
       {
-       "pos": 14,
+       "pos": 15,
        "team": "Europa",
        "p": 16,
        "w": 6,
@@ -1105,19 +1118,6 @@
        "pts": 19,
        "tid": 593,
        "form": "LWLWW"
-      },
-      {
-       "pos": 15,
-       "team": "Algeciras",
-       "p": 16,
-       "w": 5,
-       "d": 3,
-       "l": 8,
-       "gf": 21,
-       "ga": 27,
-       "pts": 18,
-       "tid": 9597,
-       "form": "WLLLD"
       },
       {
        "pos": 16,
@@ -1187,7 +1187,7 @@
      ]
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   }
  ]
 }
