@@ -4,7 +4,7 @@
  "adjective": "Australian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Below the NPL, each state has its own divisions",
  "systemNote": "There's no promotion or relegation between the A-League and the state leagues. Within each state, clubs move between its NPL and its second division.",
  "leagues": [
@@ -54,6 +54,19 @@
     },
     {
      "pos": 2,
+     "team": "Sydney FC",
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 12,
+     "ga": 7,
+     "pts": 15,
+     "tid": 943,
+     "form": "WDDWW"
+    },
+    {
+     "pos": 3,
      "team": "Macarthur FC",
      "p": 7,
      "w": 4,
@@ -66,7 +79,7 @@
      "form": "DLWWW"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Brisbane Roar",
      "p": 6,
      "w": 4,
@@ -77,19 +90,6 @@
      "pts": 14,
      "tid": 947,
      "form": "DWDWW"
-    },
-    {
-     "pos": 4,
-     "team": "Sydney FC",
-     "p": 7,
-     "w": 3,
-     "d": 3,
-     "l": 1,
-     "gf": 10,
-     "ga": 6,
-     "pts": 12,
-     "tid": 943,
-     "form": "LWDDW"
     },
     {
      "pos": 5,
@@ -146,15 +146,15 @@
     {
      "pos": 9,
      "team": "Perth Glory",
-     "p": 7,
+     "p": 8,
      "w": 2,
      "d": 1,
-     "l": 4,
-     "gf": 8,
-     "ga": 7,
+     "l": 5,
+     "gf": 9,
+     "ga": 9,
      "pts": 7,
      "tid": 940,
-     "form": "WWDLL"
+     "form": "WDLLL"
     },
     {
      "pos": 10,
@@ -196,7 +196,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "npl",
