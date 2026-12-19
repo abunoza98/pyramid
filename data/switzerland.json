@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -75,15 +75,15 @@
     {
      "pos": 4,
      "team": "FC St. Gallen",
-     "p": 17,
+     "p": 18,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 7,
-     "gf": 30,
-     "ga": 29,
-     "pts": 26,
+     "gf": 32,
+     "ga": 31,
+     "pts": 27,
      "tid": 1011,
-     "form": "WDLWL"
+     "form": "DLWLD"
     },
     {
      "pos": 5,
@@ -101,15 +101,15 @@
     {
      "pos": 6,
      "team": "FC Luzern",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 6,
-     "l": 6,
-     "gf": 32,
-     "ga": 35,
+     "l": 7,
+     "gf": 34,
+     "ga": 38,
      "pts": 21,
      "tid": 644,
-     "form": "LWDDW"
+     "form": "WDDWL"
     },
     {
      "pos": 7,
@@ -139,6 +139,19 @@
     },
     {
      "pos": 9,
+     "team": "Grasshopper Club",
+     "p": 18,
+     "w": 4,
+     "d": 6,
+     "l": 8,
+     "gf": 25,
+     "ga": 39,
+     "pts": 18,
+     "tid": 1013,
+     "form": "LWLDW"
+    },
+    {
+     "pos": 10,
      "team": "FC Basel",
      "p": 17,
      "w": 4,
@@ -151,7 +164,7 @@
      "form": "DLLDL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "FC Vaduz",
      "p": 17,
      "w": 4,
@@ -164,33 +177,20 @@
      "form": "LDDLW"
     },
     {
-     "pos": 11,
-     "team": "Grasshopper Club",
-     "p": 17,
-     "w": 3,
-     "d": 6,
-     "l": 8,
-     "gf": 22,
-     "ga": 37,
-     "pts": 15,
-     "tid": 1013,
-     "form": "DLWLD"
-    },
-    {
      "pos": 12,
      "team": "Lausanne-Sport",
-     "p": 17,
+     "p": 18,
      "w": 1,
-     "d": 7,
+     "d": 8,
      "l": 9,
-     "gf": 17,
-     "ga": 32,
-     "pts": 10,
+     "gf": 19,
+     "ga": 34,
+     "pts": 11,
      "tid": 1014,
-     "form": "DDDDL"
+     "form": "DDDLD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -276,28 +276,28 @@
     {
      "pos": 5,
      "team": "Neuchâtel Xamax",
-     "p": 17,
+     "p": 18,
      "w": 7,
      "d": 4,
-     "l": 6,
-     "gf": 20,
-     "ga": 22,
+     "l": 7,
+     "gf": 21,
+     "ga": 24,
      "pts": 25,
      "tid": 1015,
-     "form": "DWWDD"
+     "form": "WWDDL"
     },
     {
      "pos": 6,
      "team": "SC Kriens",
-     "p": 17,
-     "w": 5,
+     "p": 18,
+     "w": 6,
      "d": 5,
      "l": 7,
-     "gf": 26,
-     "ga": 31,
-     "pts": 20,
+     "gf": 28,
+     "ga": 32,
+     "pts": 23,
      "tid": 2186,
-     "form": "WLLDL"
+     "form": "LLDLW"
     },
     {
      "pos": 7,
@@ -352,7 +352,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "promotion-league",

@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -164,15 +164,15 @@
     {
      "pos": 9,
      "team": "SK Beveren",
-     "p": 14,
+     "p": 15,
      "w": 5,
-     "d": 2,
+     "d": 3,
      "l": 7,
-     "gf": 17,
-     "ga": 23,
-     "pts": 17,
+     "gf": 18,
+     "ga": 24,
+     "pts": 18,
      "tid": 738,
-     "form": "LLWDW"
+     "form": "LWDWD"
     },
     {
      "pos": 10,
@@ -255,15 +255,15 @@
     {
      "pos": 16,
      "team": "KV Mechelen",
-     "p": 14,
+     "p": 15,
      "w": 3,
-     "d": 3,
+     "d": 4,
      "l": 8,
-     "gf": 15,
-     "ga": 32,
-     "pts": 12,
+     "gf": 16,
+     "ga": 33,
+     "pts": 13,
      "tid": 266,
-     "form": "WLLLL"
+     "form": "LLLLD"
     },
     {
      "pos": 17,
@@ -292,7 +292,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -348,28 +348,28 @@
     {
      "pos": 2,
      "team": "Dender",
-     "p": 13,
-     "w": 9,
+     "p": 14,
+     "w": 10,
      "d": 2,
      "l": 2,
-     "gf": 21,
-     "ga": 7,
-     "pts": 29,
+     "gf": 24,
+     "ga": 8,
+     "pts": 32,
      "tid": 6215,
-     "form": "LDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 3,
      "team": "AS Eupen",
-     "p": 13,
+     "p": 14,
      "w": 8,
      "d": 2,
-     "l": 3,
-     "gf": 28,
-     "ga": 18,
+     "l": 4,
+     "gf": 29,
+     "ga": 21,
      "pts": 26,
      "tid": 739,
-     "form": "WDDWW"
+     "form": "DDWWL"
     },
     {
      "pos": 4,
@@ -425,6 +425,19 @@
     },
     {
      "pos": 8,
+     "team": "Gent II",
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 21,
+     "ga": 28,
+     "pts": 18,
+     "tid": 19685,
+     "form": "WLLLW"
+    },
+    {
+     "pos": 9,
      "team": "Lokeren-Temse",
      "p": 13,
      "w": 5,
@@ -437,33 +450,7 @@
      "form": "DLLLW"
     },
     {
-     "pos": 9,
-     "team": "Gent II",
-     "p": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "gf": 18,
-     "ga": 28,
-     "pts": 15,
-     "tid": 19685,
-     "form": "DWLLL"
-    },
-    {
      "pos": 10,
-     "team": "Liège",
-     "p": 13,
-     "w": 4,
-     "d": 2,
-     "l": 7,
-     "gf": 21,
-     "ga": 28,
-     "pts": 14,
-     "tid": 6220,
-     "form": "LWLWW"
-    },
-    {
-     "pos": 11,
      "team": "Lierse",
      "p": 13,
      "w": 4,
@@ -474,6 +461,19 @@
      "pts": 14,
      "tid": 6219,
      "form": "LWLWL"
+    },
+    {
+     "pos": 11,
+     "team": "Liège",
+     "p": 14,
+     "w": 4,
+     "d": 2,
+     "l": 8,
+     "gf": 21,
+     "ga": 31,
+     "pts": 14,
+     "tid": 6220,
+     "form": "WLWWL"
     },
     {
      "pos": 12,
@@ -528,7 +528,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   }
  ]
 }

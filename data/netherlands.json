@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -108,15 +108,15 @@
     {
      "pos": 5,
      "team": "AZ Alkmaar",
-     "p": 16,
-     "w": 8,
+     "p": 17,
+     "w": 9,
      "d": 3,
      "l": 5,
-     "gf": 31,
-     "ga": 21,
-     "pts": 27,
+     "gf": 34,
+     "ga": 22,
+     "pts": 30,
      "tid": 201,
-     "form": "WWDLL"
+     "form": "WDLLW"
     },
     {
      "pos": 6,
@@ -146,19 +146,6 @@
     },
     {
      "pos": 8,
-     "team": "Excelsior",
-     "p": 15,
-     "w": 6,
-     "d": 2,
-     "l": 7,
-     "gf": 22,
-     "ga": 31,
-     "pts": 20,
-     "tid": 196,
-     "form": "LLWWW"
-    },
-    {
-     "pos": 9,
      "team": "Groningen",
      "p": 16,
      "w": 5,
@@ -171,7 +158,7 @@
      "form": "LLDDW"
     },
     {
-     "pos": 10,
+     "pos": 9,
      "team": "NEC Nijmegen",
      "p": 16,
      "w": 5,
@@ -184,7 +171,7 @@
      "form": "WLLWW"
     },
     {
-     "pos": 11,
+     "pos": 10,
      "team": "Go Ahead Eagles",
      "p": 16,
      "w": 5,
@@ -195,6 +182,19 @@
      "pts": 20,
      "tid": 410,
      "form": "WLLWL"
+    },
+    {
+     "pos": 11,
+     "team": "Excelsior",
+     "p": 16,
+     "w": 6,
+     "d": 2,
+     "l": 8,
+     "gf": 23,
+     "ga": 34,
+     "pts": 20,
+     "tid": 196,
+     "form": "LWWWL"
     },
     {
      "pos": 12,
@@ -288,7 +288,7 @@
      "form": "LDWDL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",
@@ -357,19 +357,6 @@
     },
     {
      "pos": 4,
-     "team": "VVV Venlo",
-     "p": 19,
-     "w": 10,
-     "d": 2,
-     "l": 7,
-     "gf": 43,
-     "ga": 36,
-     "pts": 32,
-     "tid": 204,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 5,
      "team": "RKC Waalwijk",
      "p": 20,
      "w": 8,
@@ -380,6 +367,19 @@
      "pts": 32,
      "tid": 417,
      "form": "LWWWW"
+    },
+    {
+     "pos": 5,
+     "team": "VVV Venlo",
+     "p": 20,
+     "w": 10,
+     "d": 2,
+     "l": 8,
+     "gf": 45,
+     "ga": 39,
+     "pts": 32,
+     "tid": 204,
+     "form": "LWLLL"
     },
     {
      "pos": 6,
@@ -552,6 +552,19 @@
     },
     {
      "pos": 19,
+     "team": "Jong Utrecht",
+     "p": 20,
+     "w": 6,
+     "d": 2,
+     "l": 12,
+     "gf": 34,
+     "ga": 45,
+     "pts": 20,
+     "tid": 428,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 20,
      "team": "FC Dordrecht",
      "p": 20,
      "w": 5,
@@ -562,22 +575,9 @@
      "pts": 19,
      "tid": 409,
      "form": "LWWLD"
-    },
-    {
-     "pos": 20,
-     "team": "Jong Utrecht",
-     "p": 19,
-     "w": 5,
-     "d": 2,
-     "l": 12,
-     "gf": 31,
-     "ga": 43,
-     "pts": 17,
-     "tid": 428,
-     "form": "WLLWL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "tweede-divisie",
@@ -617,15 +617,15 @@
     {
      "pos": 2,
      "team": "HHC",
-     "p": 16,
+     "p": 17,
      "w": 10,
      "d": 3,
-     "l": 3,
-     "gf": 29,
-     "ga": 18,
+     "l": 4,
+     "gf": 31,
+     "ga": 21,
      "pts": 33,
      "tid": 1278,
-     "form": "WWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 3,
@@ -642,6 +642,19 @@
     },
     {
      "pos": 4,
+     "team": "RKAV Volendam",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 31,
+     "ga": 26,
+     "pts": 30,
+     "tid": 1238,
+     "form": "WLWWW"
+    },
+    {
+     "pos": 5,
      "team": "De Treffers",
      "p": 17,
      "w": 8,
@@ -654,20 +667,20 @@
      "form": "LDLWW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Kozakken Boys",
-     "p": 15,
+     "p": 16,
      "w": 8,
      "d": 4,
-     "l": 3,
-     "gf": 35,
-     "ga": 18,
+     "l": 4,
+     "gf": 37,
+     "ga": 21,
      "pts": 28,
      "tid": 1242,
-     "form": "LWWDL"
+     "form": "WWDLL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "GVVV Veenendaal",
      "p": 17,
      "w": 9,
@@ -680,30 +693,17 @@
      "form": "WDWLL"
     },
     {
-     "pos": 7,
-     "team": "RKAV Volendam",
-     "p": 15,
-     "w": 8,
-     "d": 3,
-     "l": 4,
-     "gf": 28,
-     "ga": 24,
-     "pts": 27,
-     "tid": 1238,
-     "form": "WWLWW"
-    },
-    {
      "pos": 8,
      "team": "Spakenburg",
-     "p": 16,
+     "p": 17,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 6,
-     "gf": 27,
-     "ga": 22,
-     "pts": 26,
+     "gf": 28,
+     "ga": 23,
+     "pts": 27,
      "tid": 1249,
-     "form": "WLWWW"
+     "form": "LWWWD"
     },
     {
      "pos": 9,
@@ -785,29 +785,29 @@
     },
     {
      "pos": 15,
-     "team": "Rijnsburgse Boys",
-     "p": 16,
+     "team": "Katwijk",
+     "p": 17,
      "w": 5,
-     "d": 1,
-     "l": 10,
-     "gf": 23,
-     "ga": 38,
-     "pts": 16,
-     "tid": 1248,
-     "form": "LLWLL"
+     "d": 3,
+     "l": 9,
+     "gf": 21,
+     "ga": 34,
+     "pts": 18,
+     "tid": 1237,
+     "form": "DLLLW"
     },
     {
      "pos": 16,
-     "team": "Katwijk",
-     "p": 16,
-     "w": 4,
-     "d": 3,
-     "l": 9,
-     "gf": 18,
-     "ga": 32,
-     "pts": 15,
-     "tid": 1237,
-     "form": "LDLLL"
+     "team": "Rijnsburgse Boys",
+     "p": 17,
+     "w": 5,
+     "d": 2,
+     "l": 10,
+     "gf": 24,
+     "ga": 39,
+     "pts": 17,
+     "tid": 1248,
+     "form": "LWLLD"
     },
     {
      "pos": 17,
@@ -836,7 +836,7 @@
      "form": "DLDLW"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   }
  ]
 }

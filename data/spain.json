@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -96,15 +96,15 @@
     {
      "pos": 5,
      "team": "Sevilla",
-     "p": 16,
-     "w": 7,
+     "p": 17,
+     "w": 8,
      "d": 5,
      "l": 4,
-     "gf": 28,
+     "gf": 32,
      "ga": 23,
-     "pts": 26,
+     "pts": 29,
      "tid": 536,
-     "form": "DDWWD"
+     "form": "DWWDW"
     },
     {
      "pos": 6,
@@ -147,6 +147,19 @@
     },
     {
      "pos": 9,
+     "team": "Espanyol",
+     "p": 17,
+     "w": 5,
+     "d": 6,
+     "l": 6,
+     "gf": 19,
+     "ga": 17,
+     "pts": 21,
+     "tid": 540,
+     "form": "WDDDW"
+    },
+    {
+     "pos": 10,
      "team": "Alavés",
      "p": 16,
      "w": 5,
@@ -159,20 +172,20 @@
      "form": "DWWDD"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Racing Santander",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "gf": 25,
-     "ga": 36,
+     "ga": 40,
      "pts": 21,
      "tid": 4665,
-     "form": "WWWLD"
+     "form": "WWLDL"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Deportivo La Coruña",
      "p": 16,
      "w": 4,
@@ -185,7 +198,7 @@
      "form": "DLLWD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Osasuna",
      "p": 16,
      "w": 5,
@@ -196,19 +209,6 @@
      "pts": 19,
      "tid": 727,
      "form": "DWDWL"
-    },
-    {
-     "pos": 13,
-     "team": "Espanyol",
-     "p": 16,
-     "w": 4,
-     "d": 6,
-     "l": 6,
-     "gf": 17,
-     "ga": 17,
-     "pts": 18,
-     "tid": 540,
-     "form": "DWDDD"
     },
     {
      "pos": 14,
@@ -226,15 +226,15 @@
     {
      "pos": 15,
      "team": "Valencia",
-     "p": 16,
+     "p": 17,
      "w": 4,
      "d": 5,
-     "l": 7,
+     "l": 8,
      "gf": 15,
-     "ga": 23,
+     "ga": 25,
      "pts": 17,
      "tid": 532,
-     "form": "LWDWD"
+     "form": "WDWDL"
     },
     {
      "pos": 16,
@@ -302,7 +302,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-17T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -442,15 +442,15 @@
     {
      "pos": 9,
      "team": "Las Palmas",
-     "p": 18,
+     "p": 19,
      "w": 8,
      "d": 3,
-     "l": 7,
-     "gf": 27,
-     "ga": 28,
+     "l": 8,
+     "gf": 28,
+     "ga": 30,
      "pts": 27,
      "tid": 534,
-     "form": "LWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 10,
@@ -467,6 +467,19 @@
     },
     {
      "pos": 11,
+     "team": "Sabadell",
+     "p": 19,
+     "w": 5,
+     "d": 10,
+     "l": 4,
+     "gf": 17,
+     "ga": 17,
+     "pts": 25,
+     "tid": 9593,
+     "form": "DDDDW"
+    },
+    {
+     "pos": 12,
      "team": "Oviedo",
      "p": 18,
      "w": 7,
@@ -479,7 +492,7 @@
      "form": "LLDLW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Sporting Gijón",
      "p": 18,
      "w": 7,
@@ -492,7 +505,7 @@
      "form": "DLLDD"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Tenerife",
      "p": 18,
      "w": 5,
@@ -503,19 +516,6 @@
      "pts": 23,
      "tid": 719,
      "form": "DLDWL"
-    },
-    {
-     "pos": 14,
-     "team": "Sabadell",
-     "p": 18,
-     "w": 4,
-     "d": 10,
-     "l": 4,
-     "gf": 15,
-     "ga": 16,
-     "pts": 22,
-     "tid": 9593,
-     "form": "LDDDD"
     },
     {
      "pos": 15,
@@ -622,7 +622,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-17T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",
@@ -656,7 +656,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-18T00:00:00.000Z",
+     "updated": "2026-12-19T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -687,15 +687,15 @@
       {
        "pos": 3,
        "team": "Bilbao Athletic",
-       "p": 16,
+       "p": 17,
        "w": 8,
-       "d": 4,
+       "d": 5,
        "l": 4,
        "gf": 24,
        "ga": 16,
-       "pts": 28,
+       "pts": 29,
        "tid": 9579,
-       "form": "DWWWW"
+       "form": "WWWWD"
       },
       {
        "pos": 4,
@@ -751,6 +751,19 @@
       },
       {
        "pos": 8,
+       "team": "Ponferradina",
+       "p": 17,
+       "w": 5,
+       "d": 9,
+       "l": 3,
+       "gf": 13,
+       "ga": 12,
+       "pts": 24,
+       "tid": 4907,
+       "form": "WWDDD"
+      },
+      {
+       "pos": 9,
        "team": "Pontevedra",
        "p": 16,
        "w": 7,
@@ -763,7 +776,7 @@
        "form": "WLLWL"
       },
       {
-       "pos": 9,
+       "pos": 10,
        "team": "Extremadura",
        "p": 16,
        "w": 7,
@@ -774,19 +787,6 @@
        "pts": 23,
        "tid": 24612,
        "form": "LLWDW"
-      },
-      {
-       "pos": 10,
-       "team": "Ponferradina",
-       "p": 16,
-       "w": 5,
-       "d": 8,
-       "l": 3,
-       "gf": 13,
-       "ga": 12,
-       "pts": 23,
-       "tid": 4907,
-       "form": "LWWDD"
       },
       {
        "pos": 11,
@@ -922,23 +922,36 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-18T00:00:00.000Z",
+     "updated": "2026-12-19T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
        "team": "Zaragoza",
-       "p": 16,
-       "w": 11,
+       "p": 17,
+       "w": 12,
        "d": 4,
        "l": 1,
-       "gf": 31,
+       "gf": 36,
        "ga": 13,
-       "pts": 37,
+       "pts": 40,
        "tid": 732,
-       "form": "WWDWW"
+       "form": "WDWWW"
       },
       {
        "pos": 2,
+       "team": "Alcorcón",
+       "p": 17,
+       "w": 8,
+       "d": 8,
+       "l": 1,
+       "gf": 36,
+       "ga": 15,
+       "pts": 32,
+       "tid": 711,
+       "form": "WDDWW"
+      },
+      {
+       "pos": 3,
        "team": "Cartagena",
        "p": 16,
        "w": 9,
@@ -949,19 +962,6 @@
        "pts": 31,
        "tid": 5262,
        "form": "WWWWW"
-      },
-      {
-       "pos": 3,
-       "team": "Alcorcón",
-       "p": 16,
-       "w": 7,
-       "d": 8,
-       "l": 1,
-       "gf": 32,
-       "ga": 15,
-       "pts": 29,
-       "tid": 711,
-       "form": "WWDDW"
       },
       {
        "pos": 4,
@@ -1005,15 +1005,15 @@
       {
        "pos": 7,
        "team": "Hércules",
-       "p": 16,
+       "p": 17,
        "w": 7,
        "d": 3,
-       "l": 6,
+       "l": 7,
        "gf": 17,
-       "ga": 19,
+       "ga": 24,
        "pts": 24,
        "tid": 4666,
-       "form": "DWLLW"
+       "form": "WLLWL"
       },
       {
        "pos": 8,
@@ -1160,19 +1160,6 @@
       },
       {
        "pos": 19,
-       "team": "Rayo Majadahonda",
-       "p": 16,
-       "w": 3,
-       "d": 2,
-       "l": 11,
-       "gf": 11,
-       "ga": 20,
-       "pts": 11,
-       "tid": 861,
-       "form": "LLDLW"
-      },
-      {
-       "pos": 20,
        "team": "Juventud Torremolinos",
        "p": 16,
        "w": 2,
@@ -1183,11 +1170,24 @@
        "pts": 11,
        "tid": 15359,
        "form": "WLLLL"
+      },
+      {
+       "pos": 20,
+       "team": "Rayo Majadahonda",
+       "p": 17,
+       "w": 3,
+       "d": 2,
+       "l": 12,
+       "gf": 11,
+       "ga": 24,
+       "pts": 11,
+       "tid": 861,
+       "form": "LDLWL"
       }
      ]
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   }
  ]
 }

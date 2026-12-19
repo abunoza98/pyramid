@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -105,15 +105,15 @@
     {
      "pos": 5,
      "team": "Varaždin",
-     "p": 17,
+     "p": 18,
      "w": 6,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 21,
-     "ga": 18,
-     "pts": 23,
+     "gf": 23,
+     "ga": 20,
+     "pts": 24,
      "tid": 1483,
-     "form": "LWLDL"
+     "form": "WLDLD"
     },
     {
      "pos": 6,
@@ -144,44 +144,44 @@
     {
      "pos": 8,
      "team": "Rudeš",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 1,
-     "l": 9,
-     "gf": 19,
-     "ga": 34,
+     "l": 10,
+     "gf": 20,
+     "ga": 36,
      "pts": 19,
      "tid": 1019,
-     "form": "WWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 9,
      "team": "Lokomotiva",
-     "p": 17,
+     "p": 18,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 10,
-     "gf": 19,
-     "ga": 30,
-     "pts": 15,
+     "gf": 21,
+     "ga": 32,
+     "pts": 16,
      "tid": 1017,
-     "form": "LLWDL"
+     "form": "LWDLD"
     },
     {
      "pos": 10,
      "team": "Gorica",
-     "p": 17,
-     "w": 2,
+     "p": 18,
+     "w": 3,
      "d": 5,
      "l": 10,
-     "gf": 12,
-     "ga": 30,
-     "pts": 11,
+     "gf": 14,
+     "ga": 31,
+     "pts": 14,
      "tid": 1068,
-     "form": "LLLDW"
+     "form": "LLDWW"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "prva-nl",

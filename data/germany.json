@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -49,6 +49,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Bayer Leverkusen",
+     "p": 14,
+     "w": 10,
+     "d": 1,
+     "l": 3,
+     "gf": 36,
+     "ga": 20,
+     "pts": 31,
+     "tid": 168,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "Borussia Dortmund",
      "p": 13,
      "w": 9,
@@ -61,7 +74,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 2,
+     "pos": 3,
      "team": "Bayern Munich",
      "p": 14,
      "w": 8,
@@ -72,19 +85,6 @@
      "pts": 29,
      "tid": 157,
      "form": "DDWLW"
-    },
-    {
-     "pos": 3,
-     "team": "Bayer Leverkusen",
-     "p": 13,
-     "w": 9,
-     "d": 1,
-     "l": 3,
-     "gf": 32,
-     "ga": 19,
-     "pts": 28,
-     "tid": 168,
-     "form": "WWWWW"
     },
     {
      "pos": 4,
@@ -114,19 +114,45 @@
     },
     {
      "pos": 6,
-     "team": "Eintracht Frankfurt",
-     "p": 13,
-     "w": 5,
-     "d": 5,
-     "l": 3,
-     "gf": 22,
-     "ga": 25,
-     "pts": 20,
-     "tid": 169,
-     "form": "DWDWD"
+     "team": "FC Augsburg",
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 34,
+     "ga": 27,
+     "pts": 21,
+     "tid": 170,
+     "form": "WWWLW"
     },
     {
      "pos": 7,
+     "team": "SV Elversberg",
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 27,
+     "ga": 28,
+     "pts": 20,
+     "tid": 1660,
+     "form": "LLWWD"
+    },
+    {
+     "pos": 8,
+     "team": "Eintracht Frankfurt",
+     "p": 14,
+     "w": 5,
+     "d": 5,
+     "l": 4,
+     "gf": 23,
+     "ga": 29,
+     "pts": 20,
+     "tid": 169,
+     "form": "WDWDL"
+    },
+    {
+     "pos": 9,
      "team": "Werder Bremen",
      "p": 14,
      "w": 5,
@@ -139,33 +165,20 @@
      "form": "WDLLL"
     },
     {
-     "pos": 8,
-     "team": "SV Elversberg",
-     "p": 13,
-     "w": 6,
-     "d": 1,
-     "l": 6,
-     "gf": 26,
-     "ga": 27,
-     "pts": 19,
-     "tid": 1660,
-     "form": "LLLWW"
-    },
-    {
-     "pos": 9,
-     "team": "FC Augsburg",
-     "p": 13,
-     "w": 5,
-     "d": 3,
-     "l": 5,
-     "gf": 31,
-     "ga": 25,
-     "pts": 18,
-     "tid": 170,
-     "form": "LWWWL"
-    },
-    {
      "pos": 10,
+     "team": "1. FC Köln",
+     "p": 14,
+     "w": 4,
+     "d": 5,
+     "l": 5,
+     "gf": 22,
+     "ga": 20,
+     "pts": 17,
+     "tid": 192,
+     "form": "DWLWD"
+    },
+    {
+     "pos": 11,
      "team": "VfB Stuttgart",
      "p": 13,
      "w": 5,
@@ -178,33 +191,33 @@
      "form": "WDDLW"
     },
     {
-     "pos": 11,
-     "team": "1. FC Köln",
-     "p": 13,
-     "w": 4,
-     "d": 4,
-     "l": 5,
-     "gf": 20,
-     "ga": 18,
-     "pts": 16,
-     "tid": 192,
-     "form": "LDWLW"
-    },
-    {
      "pos": 12,
      "team": "Mainz 05",
-     "p": 13,
+     "p": 14,
      "w": 5,
-     "d": 1,
+     "d": 2,
      "l": 7,
-     "gf": 25,
-     "ga": 28,
-     "pts": 16,
+     "gf": 27,
+     "ga": 30,
+     "pts": 17,
      "tid": 164,
-     "form": "LLWWL"
+     "form": "LWWLD"
     },
     {
      "pos": 13,
+     "team": "Hamburger SV",
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 29,
+     "pts": 17,
+     "tid": 175,
+     "form": "LDWLD"
+    },
+    {
+     "pos": 14,
      "team": "TSG Hoffenheim",
      "p": 13,
      "w": 5,
@@ -217,30 +230,17 @@
      "form": "WLLDW"
     },
     {
-     "pos": 14,
-     "team": "Hamburger SV",
-     "p": 13,
-     "w": 5,
-     "d": 1,
-     "l": 7,
-     "gf": 13,
-     "ga": 28,
-     "pts": 16,
-     "tid": 175,
-     "form": "WLDWL"
-    },
-    {
      "pos": 15,
      "team": "SC Paderborn",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 4,
-     "l": 6,
-     "gf": 17,
-     "ga": 21,
+     "l": 7,
+     "gf": 19,
+     "ga": 24,
      "pts": 13,
      "tid": 185,
-     "form": "DLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 16,
@@ -282,7 +282,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -554,7 +554,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "3-liga",
@@ -602,6 +602,19 @@
     },
     {
      "pos": 2,
+     "team": "MSV Duisburg",
+     "p": 18,
+     "w": 12,
+     "d": 3,
+     "l": 3,
+     "gf": 44,
+     "ga": 25,
+     "pts": 39,
+     "tid": 187,
+     "form": "WWWLD"
+    },
+    {
+     "pos": 3,
      "team": "Rot-Weiss Essen",
      "p": 17,
      "w": 12,
@@ -614,46 +627,59 @@
      "form": "WWWWW"
     },
     {
-     "pos": 3,
-     "team": "MSV Duisburg",
-     "p": 17,
-     "w": 12,
-     "d": 2,
-     "l": 3,
-     "gf": 41,
-     "ga": 22,
-     "pts": 38,
-     "tid": 187,
-     "form": "WWWWL"
-    },
-    {
      "pos": 4,
      "team": "Alemannia Aachen",
-     "p": 17,
+     "p": 18,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 29,
-     "ga": 20,
-     "pts": 32,
+     "gf": 32,
+     "ga": 23,
+     "pts": 33,
      "tid": 4259,
-     "form": "LWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 5,
-     "team": "Wehen Wiesbaden",
-     "p": 17,
-     "w": 7,
-     "d": 5,
-     "l": 5,
-     "gf": 31,
-     "ga": 21,
-     "pts": 26,
-     "tid": 1319,
-     "form": "WLDDW"
+     "team": "TSG Hoffenheim II",
+     "p": 18,
+     "w": 9,
+     "d": 1,
+     "l": 8,
+     "gf": 29,
+     "ga": 24,
+     "pts": 28,
+     "tid": 9364,
+     "form": "WLWLW"
     },
     {
      "pos": 6,
+     "team": "FC Ingolstadt",
+     "p": 18,
+     "w": 8,
+     "d": 4,
+     "l": 6,
+     "gf": 25,
+     "ga": 27,
+     "pts": 28,
+     "tid": 184,
+     "form": "LDLWW"
+    },
+    {
+     "pos": 7,
+     "team": "Wehen Wiesbaden",
+     "p": 18,
+     "w": 7,
+     "d": 5,
+     "l": 6,
+     "gf": 31,
+     "ga": 22,
+     "pts": 26,
+     "tid": 1319,
+     "form": "LDDWL"
+    },
+    {
+     "pos": 8,
      "team": "1. FC Saarbrücken",
      "p": 17,
      "w": 8,
@@ -666,43 +692,17 @@
      "form": "LWLLW"
     },
     {
-     "pos": 7,
+     "pos": 9,
      "team": "Hansa Rostock",
-     "p": 17,
+     "p": 18,
      "w": 7,
      "d": 5,
-     "l": 5,
+     "l": 6,
      "gf": 27,
-     "ga": 26,
+     "ga": 27,
      "pts": 26,
      "tid": 1321,
-     "form": "WLWWD"
-    },
-    {
-     "pos": 8,
-     "team": "TSG Hoffenheim II",
-     "p": 17,
-     "w": 8,
-     "d": 1,
-     "l": 8,
-     "gf": 28,
-     "ga": 24,
-     "pts": 25,
-     "tid": 9364,
-     "form": "WWLWL"
-    },
-    {
-     "pos": 9,
-     "team": "FC Ingolstadt",
-     "p": 17,
-     "w": 7,
-     "d": 4,
-     "l": 6,
-     "gf": 23,
-     "ga": 27,
-     "pts": 25,
-     "tid": 184,
-     "form": "WLDLW"
+     "form": "LWWDL"
     },
     {
      "pos": 10,
@@ -719,6 +719,19 @@
     },
     {
      "pos": 11,
+     "team": "Preußen Münster",
+     "p": 18,
+     "w": 6,
+     "d": 5,
+     "l": 7,
+     "gf": 25,
+     "ga": 31,
+     "pts": 23,
+     "tid": 1313,
+     "form": "LDDWW"
+    },
+    {
+     "pos": 12,
      "team": "VfB Stuttgart II",
      "p": 17,
      "w": 6,
@@ -731,7 +744,7 @@
      "form": "WWDLL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Fortuna Düsseldorf",
      "p": 17,
      "w": 5,
@@ -744,46 +757,46 @@
      "form": "LWLDL"
     },
     {
-     "pos": 13,
-     "team": "Preußen Münster",
-     "p": 17,
-     "w": 5,
-     "d": 5,
-     "l": 7,
-     "gf": 24,
-     "ga": 31,
-     "pts": 20,
-     "tid": 1313,
-     "form": "LLDDW"
-    },
-    {
      "pos": 14,
      "team": "SV Meppen",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 4,
-     "l": 8,
+     "l": 9,
      "gf": 21,
-     "ga": 24,
+     "ga": 26,
      "pts": 19,
      "tid": 1318,
-     "form": "WLDLL"
+     "form": "LDLLL"
     },
     {
      "pos": 15,
      "team": "Jahn Regensburg",
-     "p": 17,
+     "p": 18,
      "w": 4,
      "d": 6,
-     "l": 7,
-     "gf": 27,
-     "ga": 27,
+     "l": 8,
+     "gf": 28,
+     "ga": 30,
      "pts": 18,
      "tid": 177,
-     "form": "LWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 16,
+     "team": "Sonnenhof Großaspach",
+     "p": 18,
+     "w": 5,
+     "d": 3,
+     "l": 10,
+     "gf": 22,
+     "ga": 36,
+     "pts": 18,
+     "tid": 1317,
+     "form": "LLWLW"
+    },
+    {
+     "pos": 17,
      "team": "SC Verl",
      "p": 17,
      "w": 4,
@@ -796,43 +809,30 @@
      "form": "LLDWD"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "Würzburger Kickers",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 2,
-     "l": 10,
-     "gf": 23,
-     "ga": 36,
+     "l": 11,
+     "gf": 24,
+     "ga": 39,
      "pts": 17,
      "tid": 784,
-     "form": "LLWLL"
-    },
-    {
-     "pos": 18,
-     "team": "Sonnenhof Großaspach",
-     "p": 17,
-     "w": 4,
-     "d": 3,
-     "l": 10,
-     "gf": 19,
-     "ga": 35,
-     "pts": 15,
-     "tid": 1317,
-     "form": "LLLWL"
+     "form": "LWLLL"
     },
     {
      "pos": 19,
      "team": "Fortuna Köln",
-     "p": 17,
-     "w": 3,
+     "p": 18,
+     "w": 4,
      "d": 4,
      "l": 10,
-     "gf": 14,
-     "ga": 25,
-     "pts": 13,
+     "gf": 17,
+     "ga": 26,
+     "pts": 16,
      "tid": 1326,
-     "form": "LWLLL"
+     "form": "WLLLW"
     },
     {
      "pos": 20,
@@ -848,7 +848,7 @@
      "form": "LLLLW"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   }
  ]
 }
