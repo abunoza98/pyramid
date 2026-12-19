@@ -674,15 +674,15 @@
       {
        "pos": 2,
        "team": "UD Logroñés",
-       "p": 16,
-       "w": 8,
+       "p": 17,
+       "w": 9,
        "d": 5,
        "l": 3,
-       "gf": 28,
+       "gf": 31,
        "ga": 19,
-       "pts": 29,
+       "pts": 32,
        "tid": 5280,
-       "form": "DWLDD"
+       "form": "WLDDW"
       },
       {
        "pos": 3,
@@ -725,19 +725,6 @@
       },
       {
        "pos": 6,
-       "team": "Real Unión",
-       "p": 16,
-       "w": 6,
-       "d": 6,
-       "l": 4,
-       "gf": 26,
-       "ga": 21,
-       "pts": 24,
-       "tid": 9586,
-       "form": "WDDWW"
-      },
-      {
-       "pos": 7,
        "team": "Mirandés",
        "p": 16,
        "w": 7,
@@ -748,6 +735,19 @@
        "pts": 24,
        "tid": 799,
        "form": "WLWDL"
+      },
+      {
+       "pos": 7,
+       "team": "Real Unión",
+       "p": 17,
+       "w": 6,
+       "d": 6,
+       "l": 5,
+       "gf": 26,
+       "ga": 24,
+       "pts": 24,
+       "tid": 9586,
+       "form": "DDWWL"
       },
       {
        "pos": 8,
@@ -965,6 +965,19 @@
       },
       {
        "pos": 4,
+       "team": "Murcia",
+       "p": 17,
+       "w": 9,
+       "d": 2,
+       "l": 6,
+       "gf": 22,
+       "ga": 18,
+       "pts": 29,
+       "tid": 5275,
+       "form": "WLLWW"
+      },
+      {
+       "pos": 5,
        "team": "Villarreal B",
        "p": 16,
        "w": 7,
@@ -977,30 +990,17 @@
        "form": "DDWDL"
       },
       {
-       "pos": 5,
+       "pos": 6,
        "team": "Ibiza",
-       "p": 16,
+       "p": 17,
        "w": 8,
        "d": 3,
-       "l": 5,
-       "gf": 27,
-       "ga": 17,
+       "l": 6,
+       "gf": 28,
+       "ga": 19,
        "pts": 27,
        "tid": 9390,
-       "form": "LWWWL"
-      },
-      {
-       "pos": 6,
-       "team": "Murcia",
-       "p": 16,
-       "w": 8,
-       "d": 2,
-       "l": 6,
-       "gf": 20,
-       "ga": 17,
-       "pts": 26,
-       "tid": 5275,
-       "form": "LWLLW"
+       "form": "WWWLL"
       },
       {
        "pos": 7,

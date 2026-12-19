@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -288,7 +288,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -382,15 +382,15 @@
     {
      "pos": 5,
      "team": "Académica",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 4,
      "gf": 22,
      "ga": 17,
-     "pts": 24,
+     "pts": 25,
      "tid": 239,
-     "form": "DDDWW"
+     "form": "DDWWD"
     },
     {
      "pos": 6,
@@ -433,6 +433,19 @@
     },
     {
      "pos": 9,
+     "team": "AVS",
+     "p": 15,
+     "w": 4,
+     "d": 7,
+     "l": 4,
+     "gf": 18,
+     "ga": 18,
+     "pts": 19,
+     "tid": 21595,
+     "form": "DLDWD"
+    },
+    {
+     "pos": 10,
      "team": "Portimonense",
      "p": 14,
      "w": 5,
@@ -443,19 +456,6 @@
      "pts": 19,
      "tid": 216,
      "form": "WDWDL"
-    },
-    {
-     "pos": 10,
-     "team": "AVS",
-     "p": 14,
-     "w": 4,
-     "d": 6,
-     "l": 4,
-     "gf": 18,
-     "ga": 18,
-     "pts": 18,
-     "tid": 21595,
-     "form": "DDLDW"
     },
     {
      "pos": 11,
@@ -562,7 +562,7 @@
      "form": "WDLWD"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   }
  ]
 }
