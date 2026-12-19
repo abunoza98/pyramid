@@ -120,28 +120,28 @@
     {
      "pos": 7,
      "team": "Melbourne City",
-     "p": 6,
+     "p": 7,
      "w": 3,
-     "d": 1,
+     "d": 2,
      "l": 2,
      "gf": 7,
      "ga": 8,
-     "pts": 10,
+     "pts": 11,
      "tid": 945,
-     "form": "DWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 8,
      "team": "Melbourne Victory",
-     "p": 7,
+     "p": 8,
      "w": 1,
-     "d": 5,
+     "d": 6,
      "l": 1,
      "gf": 10,
      "ga": 10,
-     "pts": 8,
+     "pts": 9,
      "tid": 944,
-     "form": "DDDDW"
+     "form": "DDDWD"
     },
     {
      "pos": 9,

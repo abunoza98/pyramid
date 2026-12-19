@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-19T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -179,6 +179,19 @@
     },
     {
      "pos": 11,
+     "team": "Konyaspor",
+     "p": 16,
+     "w": 5,
+     "d": 2,
+     "l": 9,
+     "gf": 14,
+     "ga": 22,
+     "pts": 17,
+     "tid": 607,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 12,
      "team": "Çorum FK",
      "p": 15,
      "w": 5,
@@ -191,7 +204,7 @@
      "form": "LLLLL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Gençlerbirliği",
      "p": 15,
      "w": 4,
@@ -204,7 +217,7 @@
      "form": "LWLDL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Erzurumspor FK",
      "p": 15,
      "w": 4,
@@ -215,19 +228,6 @@
      "pts": 15,
      "tid": 1009,
      "form": "LLLDL"
-    },
-    {
-     "pos": 14,
-     "team": "Konyaspor",
-     "p": 15,
-     "w": 4,
-     "d": 2,
-     "l": 9,
-     "gf": 13,
-     "ga": 22,
-     "pts": 14,
-     "tid": 607,
-     "form": "LLWWL"
     },
     {
      "pos": 15,
@@ -271,18 +271,18 @@
     {
      "pos": 18,
      "team": "Eyüpspor",
-     "p": 15,
+     "p": 16,
      "w": 1,
      "d": 1,
-     "l": 13,
+     "l": 14,
      "gf": 4,
-     "ga": 40,
+     "ga": 41,
      "pts": 4,
      "tid": 3588,
-     "form": "LLLDL"
+     "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -578,7 +578,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-18T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -621,7 +621,7 @@
    "groups": [
     {
      "name": "White Group",
-     "updated": "2026-12-15T00:00:00.000Z",
+     "updated": "2026-12-18T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -865,7 +865,7 @@
     },
     {
      "name": "Red Group",
-     "updated": "2026-12-15T00:00:00.000Z",
+     "updated": "2026-12-18T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1095,7 +1095,7 @@
      ]
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2026-12-18T00:00:00.000Z"
   },
   {
    "id": "3-lig",
@@ -1111,36 +1111,49 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-19T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
        "team": "Fatsa Belediyespor",
-       "p": 16,
+       "p": 17,
        "w": 9,
-       "d": 4,
+       "d": 5,
        "l": 3,
        "gf": 26,
        "ga": 13,
-       "pts": 31,
+       "pts": 32,
        "tid": 7404,
-       "form": "LDWWL"
+       "form": "DWWLD"
       },
       {
        "pos": 2,
        "team": "Küçükçekmece Sinopspor",
-       "p": 16,
+       "p": 17,
        "w": 8,
-       "d": 5,
+       "d": 6,
        "l": 3,
-       "gf": 27,
-       "ga": 19,
-       "pts": 29,
+       "gf": 28,
+       "ga": 20,
+       "pts": 30,
        "tid": 21994,
-       "form": "DWLWW"
+       "form": "WLWWD"
       },
       {
        "pos": 3,
+       "team": "Pazarspor",
+       "p": 17,
+       "w": 8,
+       "d": 5,
+       "l": 4,
+       "gf": 26,
+       "ga": 19,
+       "pts": 29,
+       "tid": 7420,
+       "form": "LLWDW"
+      },
+      {
+       "pos": 4,
        "team": "Amasyaspor 1968",
        "p": 16,
        "w": 8,
@@ -1153,7 +1166,7 @@
        "form": "DWWWW"
       },
       {
-       "pos": 4,
+       "pos": 5,
        "team": "Karabük İdman Yurdu",
        "p": 16,
        "w": 8,
@@ -1166,20 +1179,33 @@
        "form": "WWWDW"
       },
       {
-       "pos": 5,
-       "team": "Pazarspor",
-       "p": 16,
-       "w": 7,
-       "d": 5,
+       "pos": 6,
+       "team": "Orduspor 1967",
+       "p": 17,
+       "w": 6,
+       "d": 7,
        "l": 4,
-       "gf": 23,
-       "ga": 17,
-       "pts": 26,
-       "tid": 7420,
-       "form": "WLLWD"
+       "gf": 25,
+       "ga": 21,
+       "pts": 25,
+       "tid": 17261,
+       "form": "LWWDD"
       },
       {
-       "pos": 6,
+       "pos": 7,
+       "team": "Kartal Bulvarspor",
+       "p": 17,
+       "w": 6,
+       "d": 6,
+       "l": 5,
+       "gf": 28,
+       "ga": 19,
+       "pts": 24,
+       "tid": 19301,
+       "form": "LLWWD"
+      },
+      {
+       "pos": 8,
        "team": "Düzcespor",
        "p": 16,
        "w": 6,
@@ -1192,20 +1218,7 @@
        "form": "WWDLL"
       },
       {
-       "pos": 7,
-       "team": "Orduspor 1967",
-       "p": 16,
-       "w": 6,
-       "d": 6,
-       "l": 4,
-       "gf": 24,
-       "ga": 20,
-       "pts": 24,
-       "tid": 17261,
-       "form": "WLWWD"
-      },
-      {
-       "pos": 8,
+       "pos": 9,
        "team": "Silivrispor",
        "p": 16,
        "w": 7,
@@ -1218,33 +1231,33 @@
        "form": "WDWLW"
       },
       {
-       "pos": 9,
-       "team": "Kartal Bulvarspor",
-       "p": 16,
-       "w": 6,
-       "d": 5,
-       "l": 5,
-       "gf": 28,
-       "ga": 19,
-       "pts": 23,
-       "tid": 19301,
-       "form": "DLLWW"
-      },
-      {
        "pos": 10,
-       "team": "Galata",
-       "p": 16,
+       "team": "Zonguldak Kömürspor",
+       "p": 17,
        "w": 5,
-       "d": 6,
+       "d": 7,
        "l": 5,
-       "gf": 16,
-       "ga": 16,
-       "pts": 21,
-       "tid": 26465,
-       "form": "LWLDW"
+       "gf": 23,
+       "ga": 22,
+       "pts": 22,
+       "tid": 3611,
+       "form": "DDLWW"
       },
       {
        "pos": 11,
+       "team": "Galata",
+       "p": 17,
+       "w": 5,
+       "d": 6,
+       "l": 6,
+       "gf": 17,
+       "ga": 18,
+       "pts": 21,
+       "tid": 26465,
+       "form": "WLDWL"
+      },
+      {
+       "pos": 12,
        "team": "İnkılapspor",
        "p": 16,
        "w": 6,
@@ -1255,19 +1268,6 @@
        "pts": 21,
        "tid": 26467,
        "form": "LWLWL"
-      },
-      {
-       "pos": 12,
-       "team": "Zonguldak Kömürspor",
-       "p": 16,
-       "w": 4,
-       "d": 7,
-       "l": 5,
-       "gf": 21,
-       "ga": 21,
-       "pts": 19,
-       "tid": 3611,
-       "form": "DDDLW"
       },
       {
        "pos": 13,
@@ -1324,15 +1324,15 @@
       {
        "pos": 17,
        "team": "Beykoz Anadolu",
-       "p": 16,
+       "p": 17,
        "w": 3,
        "d": 5,
-       "l": 8,
-       "gf": 18,
-       "ga": 26,
+       "l": 9,
+       "gf": 20,
+       "ga": 29,
        "pts": 14,
        "tid": 3609,
-       "form": "LLWLL"
+       "form": "LWLLL"
       },
       {
        "pos": 18,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-19T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1381,16 +1381,16 @@
       },
       {
        "pos": 3,
-       "team": "Balıkesirspor",
-       "p": 16,
+       "team": "Nilüfer Belediye",
+       "p": 17,
        "w": 10,
-       "d": 3,
+       "d": 4,
        "l": 3,
-       "gf": 42,
-       "ga": 24,
-       "pts": 33,
-       "tid": 3568,
-       "form": "DWWWL"
+       "gf": 39,
+       "ga": 11,
+       "pts": 34,
+       "tid": 24602,
+       "form": "WLWLW"
       },
       {
        "pos": 4,
@@ -1407,55 +1407,55 @@
       },
       {
        "pos": 5,
-       "team": "Nilüfer Belediye",
-       "p": 16,
-       "w": 9,
-       "d": 4,
-       "l": 3,
-       "gf": 37,
-       "ga": 10,
-       "pts": 31,
-       "tid": 24602,
-       "form": "WWLWL"
+       "team": "Balıkesirspor",
+       "p": 17,
+       "w": 10,
+       "d": 3,
+       "l": 4,
+       "gf": 43,
+       "ga": 26,
+       "pts": 33,
+       "tid": 3568,
+       "form": "WWWLL"
       },
       {
        "pos": 6,
        "team": "Bursa Yıldırımspor",
-       "p": 16,
+       "p": 17,
        "w": 8,
        "d": 5,
-       "l": 3,
-       "gf": 22,
-       "ga": 14,
+       "l": 4,
+       "gf": 24,
+       "ga": 17,
        "pts": 29,
        "tid": 6517,
-       "form": "WLLWW"
+       "form": "LLWWL"
       },
       {
        "pos": 7,
        "team": "Bigaspor",
-       "p": 16,
+       "p": 17,
        "w": 9,
        "d": 2,
-       "l": 5,
-       "gf": 28,
-       "ga": 21,
+       "l": 6,
+       "gf": 30,
+       "ga": 24,
        "pts": 29,
        "tid": 6512,
-       "form": "LWWLW"
+       "form": "WWLWL"
       },
       {
        "pos": 8,
        "team": "Ayvalikgucu",
-       "p": 16,
-       "w": 7,
+       "p": 17,
+       "w": 8,
        "d": 5,
        "l": 4,
-       "gf": 22,
-       "ga": 21,
-       "pts": 26,
+       "gf": 25,
+       "ga": 23,
+       "pts": 29,
        "tid": 13407,
-       "form": "DLLDW"
+       "form": "LLDWW"
       },
       {
        "pos": 9,
@@ -1485,6 +1485,19 @@
       },
       {
        "pos": 11,
+       "team": "Kepezspor",
+       "p": 17,
+       "w": 5,
+       "d": 3,
+       "l": 9,
+       "gf": 17,
+       "ga": 24,
+       "pts": 18,
+       "tid": 6529,
+       "form": "LWLDW"
+      },
+      {
+       "pos": 12,
        "team": "Alanya 1221 FK",
        "p": 16,
        "w": 5,
@@ -1497,7 +1510,7 @@
        "form": "WLWWL"
       },
       {
-       "pos": 12,
+       "pos": 13,
        "team": "Uşak Spor",
        "p": 16,
        "w": 4,
@@ -1510,20 +1523,20 @@
        "form": "WWLLW"
       },
       {
-       "pos": 13,
-       "team": "Kepezspor",
-       "p": 16,
-       "w": 4,
-       "d": 3,
-       "l": 9,
-       "gf": 14,
-       "ga": 22,
-       "pts": 15,
-       "tid": 6529,
-       "form": "WLWLD"
+       "pos": 14,
+       "team": "Söke 1970",
+       "p": 17,
+       "w": 2,
+       "d": 7,
+       "l": 8,
+       "gf": 19,
+       "ga": 41,
+       "pts": 13,
+       "tid": 19303,
+       "form": "LLDLW"
       },
       {
-       "pos": 14,
+       "pos": 15,
        "team": "Akşehirspor",
        "p": 16,
        "w": 3,
@@ -1536,7 +1549,7 @@
        "form": "LWWDL"
       },
       {
-       "pos": 15,
+       "pos": 16,
        "team": "Denizli İYG",
        "p": 16,
        "w": 2,
@@ -1549,30 +1562,17 @@
        "form": "LLLLW"
       },
       {
-       "pos": 16,
+       "pos": 17,
        "team": "Altay",
-       "p": 16,
+       "p": 17,
        "w": 2,
        "d": 4,
-       "l": 10,
-       "gf": 10,
-       "ga": 27,
+       "l": 11,
+       "gf": 11,
+       "ga": 29,
        "pts": 10,
        "tid": 3566,
        "form": "LLLLL"
-      },
-      {
-       "pos": 17,
-       "team": "Söke 1970",
-       "p": 16,
-       "w": 1,
-       "d": 7,
-       "l": 8,
-       "gf": 17,
-       "ga": 40,
-       "pts": 10,
-       "tid": 19303,
-       "form": "LLLDL"
       },
       {
        "pos": 18,
@@ -1591,23 +1591,36 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-14T00:00:00.000Z",
+     "updated": "2026-12-19T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
        "team": "Yeşilyurt Belediyespor",
-       "p": 16,
-       "w": 11,
+       "p": 17,
+       "w": 12,
        "d": 4,
        "l": 1,
-       "gf": 55,
+       "gf": 56,
        "ga": 16,
-       "pts": 37,
+       "pts": 40,
        "tid": 6541,
-       "form": "WWWLD"
+       "form": "WWLDW"
       },
       {
        "pos": 2,
+       "team": "Bitlis Özgüzelderespor",
+       "p": 17,
+       "w": 12,
+       "d": 2,
+       "l": 3,
+       "gf": 41,
+       "ga": 12,
+       "pts": 38,
+       "tid": 6513,
+       "form": "WWWWW"
+      },
+      {
+       "pos": 3,
        "team": "Mazıdağı Fosfatspor",
        "p": 16,
        "w": 11,
@@ -1620,7 +1633,7 @@
        "form": "WWWWW"
       },
       {
-       "pos": 3,
+       "pos": 4,
        "team": "Talasgücü Belediyespor",
        "p": 16,
        "w": 11,
@@ -1631,19 +1644,6 @@
        "pts": 36,
        "tid": 21995,
        "form": "WLWWD"
-      },
-      {
-       "pos": 4,
-       "team": "Bitlis Özgüzelderespor",
-       "p": 16,
-       "w": 11,
-       "d": 2,
-       "l": 3,
-       "gf": 38,
-       "ga": 11,
-       "pts": 35,
-       "tid": 6513,
-       "form": "LWWWW"
       },
       {
        "pos": 5,
@@ -1660,42 +1660,42 @@
       },
       {
        "pos": 6,
-       "team": "Yeni Mersin Idmanyurdu",
-       "p": 16,
+       "team": "Kırşehir Belediyespor",
+       "p": 17,
        "w": 10,
-       "d": 2,
+       "d": 3,
        "l": 4,
-       "gf": 26,
-       "ga": 16,
-       "pts": 32,
-       "tid": 6546,
-       "form": "WDWDW"
+       "gf": 47,
+       "ga": 22,
+       "pts": 33,
+       "tid": 6341,
+       "form": "LLWWW"
       },
       {
        "pos": 7,
-       "team": "Kırşehir Belediyespor",
-       "p": 16,
-       "w": 9,
-       "d": 3,
-       "l": 4,
-       "gf": 38,
-       "ga": 22,
-       "pts": 30,
-       "tid": 6341,
-       "form": "LLLWW"
+       "team": "Yeni Mersin Idmanyurdu",
+       "p": 17,
+       "w": 10,
+       "d": 2,
+       "l": 5,
+       "gf": 26,
+       "ga": 17,
+       "pts": 32,
+       "tid": 6546,
+       "form": "DWDWL"
       },
       {
        "pos": 8,
        "team": "Kırıkkale Büyük Anadolu",
-       "p": 16,
-       "w": 8,
+       "p": 17,
+       "w": 9,
        "d": 3,
        "l": 5,
-       "gf": 28,
-       "ga": 20,
-       "pts": 27,
+       "gf": 32,
+       "ga": 22,
+       "pts": 30,
        "tid": 6531,
-       "form": "WDWLL"
+       "form": "DWLLW"
       },
       {
        "pos": 9,
@@ -1765,28 +1765,28 @@
       {
        "pos": 14,
        "team": "Ağrı 1970",
-       "p": 16,
+       "p": 17,
        "w": 4,
        "d": 2,
-       "l": 10,
-       "gf": 17,
-       "ga": 26,
+       "l": 11,
+       "gf": 18,
+       "ga": 29,
        "pts": 14,
        "tid": 6509,
-       "form": "LLLWL"
+       "form": "LLWLL"
       },
       {
        "pos": 15,
        "team": "Adana Adaletgucu",
-       "p": 16,
+       "p": 17,
        "w": 4,
        "d": 2,
-       "l": 10,
-       "gf": 21,
-       "ga": 33,
+       "l": 11,
+       "gf": 23,
+       "ga": 37,
        "pts": 14,
        "tid": 27999,
-       "form": "LLLDL"
+       "form": "LLDLL"
       },
       {
        "pos": 16,
@@ -1804,15 +1804,15 @@
       {
        "pos": 17,
        "team": "Adanaspor",
-       "p": 16,
+       "p": 17,
        "w": 2,
        "d": 1,
-       "l": 13,
+       "l": 14,
        "gf": 16,
-       "ga": 52,
+       "ga": 61,
        "pts": 7,
        "tid": 3564,
-       "form": "WWLLL"
+       "form": "WLLLL"
       },
       {
        "pos": 18,
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-19T00:00:00.000Z"
   }
  ]
 }
