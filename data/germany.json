@@ -63,15 +63,15 @@
     {
      "pos": 2,
      "team": "Borussia Dortmund",
-     "p": 13,
+     "p": 14,
      "w": 9,
      "d": 3,
-     "l": 1,
+     "l": 2,
      "gf": 23,
-     "ga": 11,
+     "ga": 13,
      "pts": 30,
      "tid": 165,
-     "form": "WWLWW"
+     "form": "WLWWL"
     },
     {
      "pos": 3,
@@ -102,15 +102,15 @@
     {
      "pos": 5,
      "team": "RB Leipzig",
-     "p": 13,
-     "w": 7,
+     "p": 14,
+     "w": 8,
      "d": 1,
      "l": 5,
-     "gf": 36,
+     "gf": 38,
      "ga": 23,
-     "pts": 22,
+     "pts": 25,
      "tid": 173,
-     "form": "WWDLL"
+     "form": "WDLLW"
     },
     {
      "pos": 6,

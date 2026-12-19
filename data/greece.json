@@ -80,15 +80,15 @@
     {
      "pos": 4,
      "team": "PAOK",
-     "p": 14,
-     "w": 8,
+     "p": 15,
+     "w": 9,
      "d": 1,
      "l": 5,
-     "gf": 28,
-     "ga": 18,
-     "pts": 25,
+     "gf": 30,
+     "ga": 19,
+     "pts": 28,
      "tid": 619,
-     "form": "DWLWL"
+     "form": "WLWLW"
     },
     {
      "pos": 5,
@@ -119,15 +119,15 @@
     {
      "pos": 7,
      "team": "Kifisia",
-     "p": 14,
-     "w": 5,
+     "p": 15,
+     "w": 6,
      "d": 4,
      "l": 5,
-     "gf": 23,
-     "ga": 24,
-     "pts": 19,
+     "gf": 25,
+     "ga": 25,
+     "pts": 22,
      "tid": 5050,
-     "form": "WLDWD"
+     "form": "LDWDW"
     },
     {
      "pos": 8,
@@ -184,28 +184,28 @@
     {
      "pos": 12,
      "team": "Asteras Tripolis",
-     "p": 14,
+     "p": 15,
      "w": 1,
      "d": 6,
-     "l": 7,
-     "gf": 11,
-     "ga": 24,
+     "l": 8,
+     "gf": 12,
+     "ga": 26,
      "pts": 9,
      "tid": 955,
-     "form": "DLDLD"
+     "form": "LDLDL"
     },
     {
      "pos": 13,
      "team": "Atromitos",
-     "p": 14,
+     "p": 15,
      "w": 1,
      "d": 4,
-     "l": 9,
-     "gf": 12,
-     "ga": 24,
+     "l": 10,
+     "gf": 13,
+     "ga": 26,
      "pts": 7,
      "tid": 12260,
-     "form": "DLLLL"
+     "form": "LLLLL"
     },
     {
      "pos": 14,

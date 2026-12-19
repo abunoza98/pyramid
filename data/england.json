@@ -63,6 +63,19 @@
     },
     {
      "pos": 3,
+     "team": "Liverpool",
+     "p": 16,
+     "w": 8,
+     "d": 5,
+     "l": 3,
+     "gf": 23,
+     "ga": 16,
+     "pts": 29,
+     "tid": 40,
+     "form": "DWLDW"
+    },
+    {
+     "pos": 4,
      "team": "Brighton & Hove Albion",
      "p": 15,
      "w": 8,
@@ -75,7 +88,7 @@
      "form": "LLDDW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Leeds United",
      "p": 16,
      "w": 7,
@@ -86,19 +99,6 @@
      "pts": 27,
      "tid": 63,
      "form": "WLWDW"
-    },
-    {
-     "pos": 5,
-     "team": "Liverpool",
-     "p": 15,
-     "w": 7,
-     "d": 5,
-     "l": 3,
-     "gf": 21,
-     "ga": 15,
-     "pts": 26,
-     "tid": 40,
-     "form": "WDWLD"
     },
     {
      "pos": 6,
@@ -181,15 +181,15 @@
     {
      "pos": 12,
      "team": "Tottenham Hotspur",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 5,
-     "l": 5,
-     "gf": 16,
-     "ga": 15,
+     "l": 6,
+     "gf": 17,
+     "ga": 17,
      "pts": 20,
      "tid": 47,
-     "form": "WWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 13,
@@ -1375,15 +1375,15 @@
     {
      "pos": 1,
      "team": "Boreham Wood",
-     "p": 21,
+     "p": 22,
      "w": 17,
      "d": 4,
-     "l": 0,
+     "l": 1,
      "gf": 58,
-     "ga": 25,
+     "ga": 26,
      "pts": 55,
      "tid": 1830,
-     "form": "DWWWD"
+     "form": "WWWDL"
     },
     {
      "pos": 2,
@@ -1426,6 +1426,19 @@
     },
     {
      "pos": 5,
+     "team": "Worthing",
+     "p": 23,
+     "w": 11,
+     "d": 6,
+     "l": 6,
+     "gf": 45,
+     "ga": 37,
+     "pts": 39,
+     "tid": 7761,
+     "form": "LDWLW"
+    },
+    {
+     "pos": 6,
      "team": "AFC Fylde",
      "p": 22,
      "w": 12,
@@ -1438,7 +1451,7 @@
      "form": "DLLWW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Carlisle United",
      "p": 21,
      "w": 11,
@@ -1451,7 +1464,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Barrow",
      "p": 20,
      "w": 11,
@@ -1464,30 +1477,17 @@
      "form": "WLWWW"
     },
     {
-     "pos": 8,
-     "team": "Worthing",
-     "p": 22,
-     "w": 10,
-     "d": 6,
-     "l": 6,
-     "gf": 44,
-     "ga": 37,
-     "pts": 36,
-     "tid": 7761,
-     "form": "WLDWL"
-    },
-    {
      "pos": 9,
      "team": "Altrincham",
-     "p": 22,
-     "w": 10,
+     "p": 23,
+     "w": 11,
      "d": 3,
      "l": 9,
-     "gf": 31,
+     "gf": 32,
      "ga": 34,
-     "pts": 33,
+     "pts": 36,
      "tid": 4700,
-     "form": "LWDDL"
+     "form": "WDDLW"
     },
     {
      "pos": 10,
@@ -1583,28 +1583,28 @@
     {
      "pos": 17,
      "team": "Forest Green Rovers",
-     "p": 19,
+     "p": 20,
      "w": 7,
-     "d": 5,
+     "d": 6,
      "l": 7,
-     "gf": 34,
-     "ga": 33,
-     "pts": 26,
+     "gf": 35,
+     "ga": 34,
+     "pts": 27,
      "tid": 1378,
-     "form": "LLWWD"
+     "form": "LWWDD"
     },
     {
      "pos": 18,
      "team": "Hartlepool United",
-     "p": 22,
+     "p": 23,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 12,
-     "gf": 28,
-     "ga": 32,
-     "pts": 26,
+     "gf": 29,
+     "ga": 33,
+     "pts": 27,
      "tid": 1366,
-     "form": "WWLWD"
+     "form": "WLWDD"
     },
     {
      "pos": 19,
@@ -1635,15 +1635,15 @@
     {
      "pos": 21,
      "team": "Tamworth",
-     "p": 21,
+     "p": 22,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 12,
-     "gf": 31,
-     "ga": 45,
-     "pts": 21,
+     "gf": 32,
+     "ga": 46,
+     "pts": 22,
      "tid": 7752,
-     "form": "LWLDL"
+     "form": "WLDLD"
     },
     {
      "pos": 22,
@@ -1661,28 +1661,28 @@
     {
      "pos": 23,
      "team": "Scunthorpe United",
-     "p": 20,
+     "p": 21,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 14,
-     "gf": 29,
-     "ga": 41,
-     "pts": 14,
+     "gf": 30,
+     "ga": 42,
+     "pts": 15,
      "tid": 1340,
-     "form": "DLLWL"
+     "form": "LLWLD"
     },
     {
      "pos": 24,
      "team": "Gateshead",
-     "p": 21,
+     "p": 22,
      "w": 3,
      "d": 2,
-     "l": 16,
+     "l": 17,
      "gf": 17,
-     "ga": 46,
+     "ga": 47,
      "pts": 11,
      "tid": 1823,
-     "form": "LWLWD"
+     "form": "WLWDL"
     }
    ],
    "updated": "2026-12-19T00:00:00.000Z"

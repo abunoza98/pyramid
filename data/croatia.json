@@ -92,15 +92,15 @@
     {
      "pos": 4,
      "team": "Rijeka",
-     "p": 17,
-     "w": 7,
+     "p": 18,
+     "w": 8,
      "d": 4,
      "l": 6,
-     "gf": 26,
-     "ga": 23,
-     "pts": 25,
+     "gf": 28,
+     "ga": 24,
+     "pts": 28,
      "tid": 561,
-     "form": "WLLDW"
+     "form": "LLDWW"
     },
     {
      "pos": 5,
@@ -131,15 +131,15 @@
     {
      "pos": 7,
      "team": "Slaven Belupo",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 1,
-     "l": 9,
-     "gf": 22,
-     "ga": 32,
+     "l": 10,
+     "gf": 23,
+     "ga": 34,
      "pts": 19,
      "tid": 1018,
-     "form": "LWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 8,

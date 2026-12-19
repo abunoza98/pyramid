@@ -134,15 +134,15 @@
     {
      "pos": 7,
      "team": "Fortuna Sittard",
-     "p": 16,
+     "p": 17,
      "w": 6,
      "d": 6,
-     "l": 4,
-     "gf": 22,
-     "ga": 23,
+     "l": 5,
+     "gf": 23,
+     "ga": 25,
      "pts": 24,
      "tid": 205,
-     "form": "DWLDL"
+     "form": "WLDLL"
     },
     {
      "pos": 8,
@@ -237,6 +237,19 @@
     },
     {
      "pos": 15,
+     "team": "Sparta Rotterdam",
+     "p": 16,
+     "w": 4,
+     "d": 4,
+     "l": 8,
+     "gf": 26,
+     "ga": 40,
+     "pts": 16,
+     "tid": 426,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 16,
      "team": "Telstar",
      "p": 17,
      "w": 3,
@@ -247,19 +260,6 @@
      "pts": 14,
      "tid": 427,
      "form": "LLDLW"
-    },
-    {
-     "pos": 16,
-     "team": "Sparta Rotterdam",
-     "p": 15,
-     "w": 3,
-     "d": 4,
-     "l": 8,
-     "gf": 24,
-     "ga": 39,
-     "pts": 13,
-     "tid": 426,
-     "form": "WLLDL"
     },
     {
      "pos": 17,

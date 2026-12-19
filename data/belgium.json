@@ -98,15 +98,15 @@
     {
      "pos": 4,
      "team": "Charleroi",
-     "p": 14,
+     "p": 15,
      "w": 9,
      "d": 2,
-     "l": 3,
-     "gf": 28,
-     "ga": 18,
+     "l": 4,
+     "gf": 30,
+     "ga": 21,
      "pts": 29,
      "tid": 736,
-     "form": "WWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 5,
@@ -124,6 +124,19 @@
     },
     {
      "pos": 6,
+     "team": "Genk",
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 27,
+     "ga": 22,
+     "pts": 22,
+     "tid": 742,
+     "form": "LWDLW"
+    },
+    {
+     "pos": 7,
      "team": "Standard Liège",
      "p": 14,
      "w": 6,
@@ -136,30 +149,17 @@
      "form": "DWWWL"
     },
     {
-     "pos": 7,
-     "team": "Genk",
-     "p": 14,
-     "w": 5,
-     "d": 4,
-     "l": 5,
-     "gf": 24,
-     "ga": 20,
-     "pts": 19,
-     "tid": 742,
-     "form": "LLWDL"
-    },
-    {
      "pos": 8,
      "team": "Zulte Waregem",
-     "p": 14,
+     "p": 15,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 20,
-     "ga": 24,
-     "pts": 18,
+     "gf": 23,
+     "ga": 27,
+     "pts": 19,
      "tid": 600,
-     "form": "LLDWW"
+     "form": "LDWWD"
     },
     {
      "pos": 9,
@@ -177,15 +177,15 @@
     {
      "pos": 10,
      "team": "Lommel United",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 5,
-     "gf": 17,
-     "ga": 17,
-     "pts": 17,
+     "gf": 20,
+     "ga": 20,
+     "pts": 18,
      "tid": 259,
-     "form": "WDLLD"
+     "form": "DLLDD"
     },
     {
      "pos": 11,
@@ -216,15 +216,15 @@
     {
      "pos": 13,
      "team": "Cercle Brugge",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 18,
-     "ga": 26,
-     "pts": 15,
+     "gf": 21,
+     "ga": 29,
+     "pts": 16,
      "tid": 741,
-     "form": "WWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 14,
@@ -268,15 +268,15 @@
     {
      "pos": 17,
      "team": "La Louvière",
-     "p": 14,
+     "p": 15,
      "w": 3,
-     "d": 2,
+     "d": 3,
      "l": 9,
-     "gf": 17,
-     "ga": 29,
-     "pts": 11,
+     "gf": 20,
+     "ga": 32,
+     "pts": 12,
      "tid": 5902,
-     "form": "LLLWD"
+     "form": "LLWDD"
     },
     {
      "pos": 18,
@@ -386,6 +386,19 @@
     },
     {
      "pos": 5,
+     "team": "Francs Borains",
+     "p": 14,
+     "w": 7,
+     "d": 2,
+     "l": 5,
+     "gf": 17,
+     "ga": 17,
+     "pts": 23,
+     "tid": 5805,
+     "form": "LDDLW"
+    },
+    {
+     "pos": 6,
      "team": "Sporting Hasselt",
      "p": 13,
      "w": 7,
@@ -396,19 +409,6 @@
      "pts": 22,
      "tid": 5931,
      "form": "LDWLW"
-    },
-    {
-     "pos": 6,
-     "team": "Francs Borains",
-     "p": 13,
-     "w": 6,
-     "d": 2,
-     "l": 5,
-     "gf": 15,
-     "ga": 17,
-     "pts": 20,
-     "tid": 5805,
-     "form": "WLDDL"
     },
     {
      "pos": 7,
@@ -491,15 +491,15 @@
     {
      "pos": 13,
      "team": "Club Brugge II",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 4,
-     "l": 6,
+     "l": 7,
      "gf": 18,
-     "ga": 29,
+     "ga": 31,
      "pts": 13,
      "tid": 14130,
-     "form": "LDWLL"
+     "form": "DWLLL"
     },
     {
      "pos": 14,

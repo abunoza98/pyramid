@@ -107,6 +107,19 @@
     },
     {
      "pos": 5,
+     "team": "Gil Vicente",
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 15,
+     "ga": 14,
+     "pts": 24,
+     "tid": 762,
+     "form": "WWLLW"
+    },
+    {
+     "pos": 6,
      "team": "Arouca",
      "p": 14,
      "w": 6,
@@ -119,7 +132,7 @@
      "form": "WLDLD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Braga",
      "p": 14,
      "w": 6,
@@ -130,19 +143,6 @@
      "pts": 21,
      "tid": 217,
      "form": "WWDWL"
-    },
-    {
-     "pos": 7,
-     "team": "Gil Vicente",
-     "p": 14,
-     "w": 6,
-     "d": 3,
-     "l": 5,
-     "gf": 14,
-     "ga": 14,
-     "pts": 21,
-     "tid": 762,
-     "form": "DWWLL"
     },
     {
      "pos": 8,
@@ -160,15 +160,15 @@
     {
      "pos": 9,
      "team": "Alverca",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 21,
-     "ga": 20,
+     "ga": 21,
      "pts": 18,
      "tid": 4724,
-     "form": "LDWWL"
+     "form": "DWWLL"
     },
     {
      "pos": 10,

@@ -108,6 +108,19 @@
     },
     {
      "pos": 6,
+     "team": "Villarreal",
+     "p": 17,
+     "w": 8,
+     "d": 3,
+     "l": 6,
+     "gf": 29,
+     "ga": 21,
+     "pts": 27,
+     "tid": 533,
+     "form": "LWWWW"
+    },
+    {
+     "pos": 7,
      "team": "Real Sociedad",
      "p": 17,
      "w": 8,
@@ -120,7 +133,7 @@
      "form": "LLLLW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Athletic Bilbao",
      "p": 16,
      "w": 6,
@@ -131,19 +144,6 @@
      "pts": 24,
      "tid": 531,
      "form": "LWDWD"
-    },
-    {
-     "pos": 8,
-     "team": "Villarreal",
-     "p": 16,
-     "w": 7,
-     "d": 3,
-     "l": 6,
-     "gf": 26,
-     "ga": 20,
-     "pts": 24,
-     "tid": 533,
-     "form": "WLWWW"
     },
     {
      "pos": 9,
@@ -200,15 +200,15 @@
     {
      "pos": 13,
      "team": "Osasuna",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 4,
-     "l": 7,
-     "gf": 16,
-     "ga": 29,
+     "l": 8,
+     "gf": 17,
+     "ga": 32,
      "pts": 19,
      "tid": 727,
-     "form": "DWDWL"
+     "form": "WDWLL"
     },
     {
      "pos": 14,
@@ -363,6 +363,32 @@
     },
     {
      "pos": 3,
+     "team": "Burgos",
+     "p": 19,
+     "w": 10,
+     "d": 3,
+     "l": 6,
+     "gf": 28,
+     "ga": 25,
+     "pts": 33,
+     "tid": 9580,
+     "form": "WLWLW"
+    },
+    {
+     "pos": 4,
+     "team": "Eibar",
+     "p": 19,
+     "w": 9,
+     "d": 5,
+     "l": 5,
+     "gf": 28,
+     "ga": 19,
+     "pts": 32,
+     "tid": 545,
+     "form": "WDLDW"
+    },
+    {
+     "pos": 5,
      "team": "Granada",
      "p": 18,
      "w": 9,
@@ -375,20 +401,20 @@
      "form": "DWDLD"
     },
     {
-     "pos": 4,
+     "pos": 6,
      "team": "Girona",
-     "p": 18,
+     "p": 19,
      "w": 9,
      "d": 4,
-     "l": 5,
-     "gf": 30,
-     "ga": 17,
+     "l": 6,
+     "gf": 31,
+     "ga": 20,
      "pts": 31,
      "tid": 547,
-     "form": "WWLWD"
+     "form": "WLWDL"
     },
     {
-     "pos": 5,
+     "pos": 7,
      "team": "Mallorca",
      "p": 18,
      "w": 8,
@@ -401,43 +427,17 @@
      "form": "DDWLW"
     },
     {
-     "pos": 6,
-     "team": "Burgos",
-     "p": 18,
-     "w": 9,
-     "d": 3,
-     "l": 6,
-     "gf": 25,
-     "ga": 24,
-     "pts": 30,
-     "tid": 9580,
-     "form": "LWLWL"
-    },
-    {
-     "pos": 7,
-     "team": "Eibar",
-     "p": 18,
-     "w": 8,
-     "d": 5,
-     "l": 5,
-     "gf": 26,
-     "ga": 19,
-     "pts": 29,
-     "tid": 545,
-     "form": "LWDLD"
-    },
-    {
      "pos": 8,
      "team": "Córdoba",
-     "p": 18,
+     "p": 19,
      "w": 9,
-     "d": 2,
+     "d": 3,
      "l": 7,
-     "gf": 36,
-     "ga": 31,
-     "pts": 29,
+     "gf": 38,
+     "ga": 33,
+     "pts": 30,
      "tid": 713,
-     "form": "DWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 9,
@@ -571,6 +571,19 @@
     },
     {
      "pos": 19,
+     "team": "Real Sociedad B",
+     "p": 19,
+     "w": 4,
+     "d": 5,
+     "l": 10,
+     "gf": 23,
+     "ga": 34,
+     "pts": 17,
+     "tid": 9585,
+     "form": "LLWLD"
+    },
+    {
+     "pos": 20,
      "team": "Celta Fortuna",
      "p": 18,
      "w": 3,
@@ -581,19 +594,6 @@
      "pts": 16,
      "tid": 9571,
      "form": "LDDLD"
-    },
-    {
-     "pos": 20,
-     "team": "Real Sociedad B",
-     "p": 18,
-     "w": 4,
-     "d": 4,
-     "l": 10,
-     "gf": 21,
-     "ga": 32,
-     "pts": 16,
-     "tid": 9585,
-     "form": "DLLWL"
     },
     {
      "pos": 21,
@@ -611,15 +611,15 @@
     {
      "pos": 22,
      "team": "Ceuta",
-     "p": 18,
+     "p": 19,
      "w": 1,
      "d": 4,
-     "l": 13,
+     "l": 14,
      "gf": 16,
-     "ga": 41,
+     "ga": 43,
      "pts": 7,
      "tid": 10139,
-     "form": "LLLDD"
+     "form": "LLDDL"
     }
    ],
    "updated": "2026-12-19T00:00:00.000Z"
@@ -661,15 +661,15 @@
       {
        "pos": 1,
        "team": "Lugo",
-       "p": 16,
-       "w": 11,
+       "p": 17,
+       "w": 12,
        "d": 3,
        "l": 2,
-       "gf": 26,
-       "ga": 14,
-       "pts": 36,
+       "gf": 29,
+       "ga": 16,
+       "pts": 39,
        "tid": 716,
-       "form": "LWWDD"
+       "form": "WWDDW"
       },
       {
        "pos": 2,
@@ -700,15 +700,15 @@
       {
        "pos": 4,
        "team": "Avilés",
-       "p": 16,
-       "w": 7,
+       "p": 17,
+       "w": 8,
        "d": 3,
        "l": 6,
-       "gf": 29,
-       "ga": 23,
-       "pts": 24,
+       "gf": 32,
+       "ga": 24,
+       "pts": 27,
        "tid": 9632,
-       "form": "DWLWL"
+       "form": "WLWLW"
       },
       {
        "pos": 5,
@@ -803,32 +803,45 @@
       },
       {
        "pos": 12,
-       "team": "Barakaldo",
-       "p": 15,
+       "team": "Coria",
+       "p": 17,
        "w": 5,
        "d": 6,
-       "l": 4,
-       "gf": 15,
-       "ga": 15,
+       "l": 6,
+       "gf": 25,
+       "ga": 26,
        "pts": 21,
-       "tid": 5251,
-       "form": "WDWWL"
+       "tid": 9827,
+       "form": "DLDDW"
       },
       {
        "pos": 13,
-       "team": "Cultural Leonesa",
+       "team": "Barakaldo",
        "p": 16,
        "w": 5,
-       "d": 5,
-       "l": 6,
+       "d": 6,
+       "l": 5,
        "gf": 17,
-       "ga": 14,
-       "pts": 20,
-       "tid": 725,
-       "form": "LWLWD"
+       "ga": 18,
+       "pts": 21,
+       "tid": 5251,
+       "form": "DWWLL"
       },
       {
        "pos": 14,
+       "team": "Cultural Leonesa",
+       "p": 17,
+       "w": 5,
+       "d": 5,
+       "l": 7,
+       "gf": 18,
+       "ga": 17,
+       "pts": 20,
+       "tid": 725,
+       "form": "WLWDL"
+      },
+      {
+       "pos": 15,
        "team": "Zamora",
        "p": 15,
        "w": 5,
@@ -841,33 +854,33 @@
        "form": "LDLWW"
       },
       {
-       "pos": 15,
-       "team": "Cacereño",
-       "p": 16,
+       "pos": 16,
+       "team": "Deportivo Fabril",
+       "p": 17,
        "w": 5,
        "d": 4,
-       "l": 7,
-       "gf": 13,
-       "ga": 18,
+       "l": 8,
+       "gf": 22,
+       "ga": 28,
        "pts": 19,
-       "tid": 9384,
-       "form": "WLLLD"
-      },
-      {
-       "pos": 16,
-       "team": "Coria",
-       "p": 16,
-       "w": 4,
-       "d": 6,
-       "l": 6,
-       "gf": 24,
-       "ga": 26,
-       "pts": 18,
-       "tid": 9827,
-       "form": "WDLDD"
+       "tid": 9610,
+       "form": "DLLWW"
       },
       {
        "pos": 17,
+       "team": "Cacereño",
+       "p": 17,
+       "w": 5,
+       "d": 4,
+       "l": 8,
+       "gf": 13,
+       "ga": 19,
+       "pts": 19,
+       "tid": 9384,
+       "form": "LLLDL"
+      },
+      {
+       "pos": 18,
        "team": "Unionistas",
        "p": 16,
        "w": 5,
@@ -878,19 +891,6 @@
        "pts": 17,
        "tid": 5281,
        "form": "LLWLD"
-      },
-      {
-       "pos": 18,
-       "team": "Deportivo Fabril",
-       "p": 16,
-       "w": 4,
-       "d": 4,
-       "l": 8,
-       "gf": 20,
-       "ga": 28,
-       "pts": 16,
-       "tid": 9610,
-       "form": "DDLLW"
       },
       {
        "pos": 19,
@@ -908,15 +908,15 @@
       {
        "pos": 20,
        "team": "UD Ourense",
-       "p": 16,
+       "p": 17,
        "w": 2,
        "d": 3,
-       "l": 11,
+       "l": 12,
        "gf": 8,
-       "ga": 27,
+       "ga": 29,
        "pts": 9,
        "tid": 9617,
-       "form": "LLLDL"
+       "form": "LLDLL"
       }
      ]
     },
@@ -1031,15 +1031,15 @@
       {
        "pos": 9,
        "team": "Jaén",
-       "p": 16,
+       "p": 17,
        "w": 6,
        "d": 5,
-       "l": 5,
-       "gf": 26,
-       "ga": 28,
+       "l": 6,
+       "gf": 27,
+       "ga": 30,
        "pts": 23,
        "tid": 5274,
-       "form": "LLWDL"
+       "form": "LWDLL"
       },
       {
        "pos": 10,
@@ -1147,6 +1147,19 @@
       },
       {
        "pos": 18,
+       "team": "Juventud Torremolinos",
+       "p": 17,
+       "w": 3,
+       "d": 5,
+       "l": 9,
+       "gf": 17,
+       "ga": 29,
+       "pts": 14,
+       "tid": 15359,
+       "form": "LLLLW"
+      },
+      {
+       "pos": 19,
        "team": "Teruel",
        "p": 16,
        "w": 2,
@@ -1157,19 +1170,6 @@
        "pts": 12,
        "tid": 5278,
        "form": "LLDWD"
-      },
-      {
-       "pos": 19,
-       "team": "Juventud Torremolinos",
-       "p": 16,
-       "w": 2,
-       "d": 5,
-       "l": 9,
-       "gf": 15,
-       "ga": 28,
-       "pts": 11,
-       "tid": 15359,
-       "form": "WLLLL"
       },
       {
        "pos": 20,
