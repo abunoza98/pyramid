@@ -4,7 +4,7 @@
  "adjective": "Croatian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Treća NL champions come up",
  "leagues": [
   {
@@ -53,28 +53,28 @@
     {
      "pos": 1,
      "team": "Dinamo Zagreb",
-     "p": 17,
-     "w": 13,
+     "p": 18,
+     "w": 14,
      "d": 1,
      "l": 3,
-     "gf": 47,
-     "ga": 18,
-     "pts": 40,
+     "gf": 49,
+     "ga": 19,
+     "pts": 43,
      "tid": 620,
      "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "Hajduk Split",
-     "p": 16,
+     "p": 17,
      "w": 11,
      "d": 2,
-     "l": 3,
-     "gf": 33,
-     "ga": 15,
+     "l": 4,
+     "gf": 34,
+     "ga": 17,
      "pts": 35,
      "tid": 608,
-     "form": "WWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 3,
@@ -181,7 +181,7 @@
      "form": "LLDWW"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "prva-nl",

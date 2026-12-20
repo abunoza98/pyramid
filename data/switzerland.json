@@ -4,7 +4,7 @@
  "adjective": "Swiss",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "The top 2. Liga Interregional clubs come up",
  "leagues": [
   {
@@ -35,42 +35,42 @@
    "rows": [
     {
      "pos": 1,
-     "team": "Lugano",
-     "p": 17,
-     "w": 13,
-     "d": 3,
-     "l": 1,
-     "gf": 43,
-     "ga": 20,
-     "pts": 42,
-     "tid": 606,
-     "form": "LWDDW"
-    },
-    {
-     "pos": 2,
      "team": "BSC Young Boys",
-     "p": 17,
-     "w": 12,
+     "p": 18,
+     "w": 13,
      "d": 4,
      "l": 1,
-     "gf": 51,
-     "ga": 28,
-     "pts": 40,
+     "gf": 53,
+     "ga": 29,
+     "pts": 43,
      "tid": 565,
      "form": "WWWWW"
     },
     {
+     "pos": 2,
+     "team": "Lugano",
+     "p": 18,
+     "w": 13,
+     "d": 4,
+     "l": 1,
+     "gf": 45,
+     "ga": 22,
+     "pts": 43,
+     "tid": 606,
+     "form": "WDDWD"
+    },
+    {
      "pos": 3,
      "team": "FC Sion",
-     "p": 17,
-     "w": 10,
+     "p": 18,
+     "w": 11,
      "d": 3,
      "l": 4,
-     "gf": 36,
+     "gf": 37,
      "ga": 23,
-     "pts": 33,
+     "pts": 36,
      "tid": 630,
-     "form": "WWLDW"
+     "form": "WLDWW"
     },
     {
      "pos": 4,
@@ -114,28 +114,28 @@
     {
      "pos": 7,
      "team": "Servette FC",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 4,
-     "l": 8,
-     "gf": 20,
-     "ga": 23,
+     "l": 9,
+     "gf": 21,
+     "ga": 25,
      "pts": 19,
      "tid": 2184,
-     "form": "DLDDL"
+     "form": "LDDLL"
     },
     {
      "pos": 8,
      "team": "Thun",
-     "p": 17,
+     "p": 18,
      "w": 5,
      "d": 3,
-     "l": 9,
+     "l": 10,
      "gf": 35,
-     "ga": 45,
+     "ga": 46,
      "pts": 18,
      "tid": 1012,
-     "form": "DLWDL"
+     "form": "LWDLL"
     },
     {
      "pos": 9,
@@ -152,6 +152,19 @@
     },
     {
      "pos": 10,
+     "team": "FC Vaduz",
+     "p": 18,
+     "w": 4,
+     "d": 4,
+     "l": 10,
+     "gf": 32,
+     "ga": 37,
+     "pts": 16,
+     "tid": 660,
+     "form": "DDLWD"
+    },
+    {
+     "pos": 11,
      "team": "FC Basel",
      "p": 17,
      "w": 4,
@@ -162,19 +175,6 @@
      "pts": 16,
      "tid": 551,
      "form": "DLLDL"
-    },
-    {
-     "pos": 11,
-     "team": "FC Vaduz",
-     "p": 17,
-     "w": 4,
-     "d": 3,
-     "l": 10,
-     "gf": 30,
-     "ga": 35,
-     "pts": 15,
-     "tid": 660,
-     "form": "LDDLW"
     },
     {
      "pos": 12,
@@ -190,7 +190,7 @@
      "form": "DDDLD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "challenge-league",
@@ -352,7 +352,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "promotion-league",

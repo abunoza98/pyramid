@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -53,6 +53,19 @@
     },
     {
      "pos": 2,
+     "team": "Olympiacos",
+     "p": 14,
+     "w": 11,
+     "d": 2,
+     "l": 1,
+     "gf": 30,
+     "ga": 8,
+     "pts": 35,
+     "tid": 553,
+     "form": "DWWWW"
+    },
+    {
+     "pos": 3,
      "team": "AEK Athens",
      "p": 13,
      "w": 10,
@@ -63,19 +76,6 @@
      "pts": 32,
      "tid": 575,
      "form": "WWWWW"
-    },
-    {
-     "pos": 3,
-     "team": "Olympiacos",
-     "p": 13,
-     "w": 10,
-     "d": 2,
-     "l": 1,
-     "gf": 26,
-     "ga": 8,
-     "pts": 32,
-     "tid": 553,
-     "form": "WDWWW"
     },
     {
      "pos": 4,
@@ -145,15 +145,15 @@
     {
      "pos": 9,
      "team": "Panetolikos",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 0,
-     "l": 9,
+     "l": 10,
      "gf": 12,
-     "ga": 26,
+     "ga": 30,
      "pts": 15,
      "tid": 949,
-     "form": "LWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 10,
@@ -222,7 +222,7 @@
      "form": "LDLLD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "super-league-2",
@@ -239,28 +239,28 @@
     {
      "pos": 1,
      "team": "Marko",
-     "p": 15,
+     "p": 16,
      "w": 9,
-     "d": 6,
+     "d": 7,
      "l": 0,
-     "gf": 28,
-     "ga": 9,
-     "pts": 33,
+     "gf": 29,
+     "ga": 10,
+     "pts": 34,
      "tid": 12403,
-     "form": "WDDDD"
+     "form": "DDDDD"
     },
     {
      "pos": 2,
      "team": "Panserraikos",
-     "p": 15,
+     "p": 16,
      "w": 9,
-     "d": 3,
+     "d": 4,
      "l": 3,
-     "gf": 28,
-     "ga": 18,
-     "pts": 30,
+     "gf": 29,
+     "ga": 19,
+     "pts": 31,
      "tid": 2099,
-     "form": "WWWWD"
+     "form": "WWWDD"
     },
     {
      "pos": 3,
@@ -382,15 +382,15 @@
     {
      "pos": 12,
      "team": "Nestos Chrisoupolis",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 8,
-     "gf": 16,
-     "ga": 19,
-     "pts": 15,
+     "gf": 17,
+     "ga": 20,
+     "pts": 16,
      "tid": 12367,
-     "form": "DWLWL"
+     "form": "WLWLD"
     },
     {
      "pos": 13,
@@ -434,18 +434,18 @@
     {
      "pos": 16,
      "team": "Zakynthos",
-     "p": 15,
+     "p": 16,
      "w": 0,
-     "d": 5,
+     "d": 6,
      "l": 10,
-     "gf": 9,
-     "ga": 33,
-     "pts": 5,
+     "gf": 10,
+     "ga": 34,
+     "pts": 6,
      "tid": 6326,
-     "form": "LLLLD"
+     "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   }
  ]
 }

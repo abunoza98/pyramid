@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -38,15 +38,15 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "p": 15,
-     "w": 10,
+     "p": 16,
+     "w": 11,
      "d": 4,
      "l": 1,
-     "gf": 25,
-     "ga": 12,
-     "pts": 34,
+     "gf": 28,
+     "ga": 14,
+     "pts": 37,
      "tid": 42,
-     "form": "DDDDW"
+     "form": "DDDWW"
     },
     {
      "pos": 2,
@@ -63,6 +63,19 @@
     },
     {
      "pos": 3,
+     "team": "Brighton & Hove Albion",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 32,
+     "ga": 11,
+     "pts": 30,
+     "tid": 51,
+     "form": "LDDWW"
+    },
+    {
+     "pos": 4,
      "team": "Liverpool",
      "p": 16,
      "w": 8,
@@ -73,19 +86,6 @@
      "pts": 29,
      "tid": 40,
      "form": "DWLDW"
-    },
-    {
-     "pos": 4,
-     "team": "Brighton & Hove Albion",
-     "p": 15,
-     "w": 8,
-     "d": 3,
-     "l": 4,
-     "gf": 28,
-     "ga": 11,
-     "pts": 27,
-     "tid": 51,
-     "form": "LLDDW"
     },
     {
      "pos": 5,
@@ -193,19 +193,32 @@
     },
     {
      "pos": 13,
-     "team": "Everton",
-     "p": 15,
+     "team": "Nottingham Forest",
+     "p": 16,
      "w": 4,
      "d": 6,
-     "l": 5,
+     "l": 6,
      "gf": 17,
      "ga": 21,
      "pts": 18,
-     "tid": 45,
-     "form": "LDLDL"
+     "tid": 65,
+     "form": "WDDDW"
     },
     {
      "pos": 14,
+     "team": "Everton",
+     "p": 16,
+     "w": 4,
+     "d": 6,
+     "l": 6,
+     "gf": 18,
+     "ga": 23,
+     "pts": 18,
+     "tid": 45,
+     "form": "DLDLL"
+    },
+    {
+     "pos": 15,
      "team": "Coventry City",
      "p": 16,
      "w": 5,
@@ -218,20 +231,20 @@
      "form": "LWLLD"
     },
     {
-     "pos": 15,
-     "team": "Nottingham Forest",
-     "p": 15,
+     "pos": 16,
+     "team": "Sunderland",
+     "p": 16,
      "w": 3,
-     "d": 6,
-     "l": 6,
-     "gf": 15,
-     "ga": 20,
-     "pts": 15,
-     "tid": 65,
-     "form": "LWDDD"
+     "d": 5,
+     "l": 8,
+     "gf": 14,
+     "ga": 25,
+     "pts": 14,
+     "tid": 746,
+     "form": "LLWDD"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Fulham",
      "p": 16,
      "w": 2,
@@ -244,59 +257,46 @@
      "form": "LDDLL"
     },
     {
-     "pos": 17,
-     "team": "Sunderland",
-     "p": 15,
-     "w": 3,
-     "d": 4,
-     "l": 8,
-     "gf": 12,
-     "ga": 23,
-     "pts": 13,
-     "tid": 746,
-     "form": "DLLWD"
-    },
-    {
      "pos": 18,
-     "team": "Ipswich Town",
-     "p": 15,
+     "team": "Crystal Palace",
+     "p": 16,
      "w": 3,
      "d": 3,
-     "l": 9,
-     "gf": 18,
-     "ga": 31,
+     "l": 10,
+     "gf": 22,
+     "ga": 38,
      "pts": 12,
-     "tid": 57,
-     "form": "LDLLL"
+     "tid": 52,
+     "form": "LLDWD"
     },
     {
      "pos": 19,
-     "team": "Manchester United",
-     "p": 15,
-     "w": 2,
-     "d": 5,
-     "l": 8,
-     "gf": 19,
-     "ga": 32,
-     "pts": 11,
-     "tid": 33,
-     "form": "LLLWL"
+     "team": "Ipswich Town",
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 18,
+     "ga": 35,
+     "pts": 12,
+     "tid": 57,
+     "form": "DLLLL"
     },
     {
      "pos": 20,
-     "team": "Crystal Palace",
-     "p": 15,
-     "w": 3,
-     "d": 2,
-     "l": 10,
-     "gf": 20,
-     "ga": 36,
+     "team": "Manchester United",
+     "p": 16,
+     "w": 2,
+     "d": 5,
+     "l": 9,
+     "gf": 21,
+     "ga": 35,
      "pts": 11,
-     "tid": 52,
-     "form": "LLLDW"
+     "tid": 33,
+     "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -1125,6 +1125,19 @@
     },
     {
      "pos": 9,
+     "team": "Fleetwood Town",
+     "p": 20,
+     "w": 8,
+     "d": 6,
+     "l": 6,
+     "gf": 25,
+     "ga": 21,
+     "pts": 30,
+     "tid": 1336,
+     "form": "LDWWW"
+    },
+    {
+     "pos": 10,
      "team": "Gillingham",
      "p": 20,
      "w": 8,
@@ -1137,7 +1150,7 @@
      "form": "DWWLW"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Exeter City",
      "p": 20,
      "w": 7,
@@ -1150,7 +1163,7 @@
      "form": "DDLWD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Crewe Alexandra",
      "p": 20,
      "w": 6,
@@ -1163,7 +1176,7 @@
      "form": "DLWLD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Accrington Stanley",
      "p": 20,
      "w": 6,
@@ -1174,19 +1187,6 @@
      "pts": 27,
      "tid": 1360,
      "form": "DDLWW"
-    },
-    {
-     "pos": 13,
-     "team": "Fleetwood Town",
-     "p": 19,
-     "w": 7,
-     "d": 6,
-     "l": 6,
-     "gf": 24,
-     "ga": 21,
-     "pts": 27,
-     "tid": 1336,
-     "form": "WLDWW"
     },
     {
      "pos": 14,
@@ -1243,15 +1243,15 @@
     {
      "pos": 18,
      "team": "Colchester United",
-     "p": 19,
+     "p": 20,
      "w": 5,
      "d": 6,
-     "l": 8,
+     "l": 9,
      "gf": 20,
-     "ga": 26,
+     "ga": 27,
      "pts": 21,
      "tid": 1361,
-     "form": "LWLLW"
+     "form": "WLLWL"
     },
     {
      "pos": 19,
@@ -1332,7 +1332,7 @@
      "form": "DWLLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1400,6 +1400,19 @@
     },
     {
      "pos": 3,
+     "team": "Carlisle United",
+     "p": 22,
+     "w": 12,
+     "d": 5,
+     "l": 5,
+     "gf": 46,
+     "ga": 28,
+     "pts": 41,
+     "tid": 1371,
+     "form": "WLWWW"
+    },
+    {
+     "pos": 4,
      "team": "Harrogate Town",
      "p": 22,
      "w": 12,
@@ -1412,7 +1425,7 @@
      "form": "LWDLD"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Yeovil Town",
      "p": 22,
      "w": 11,
@@ -1425,7 +1438,7 @@
      "form": "WWLDW"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Worthing",
      "p": 23,
      "w": 11,
@@ -1438,7 +1451,7 @@
      "form": "LDWLW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "AFC Fylde",
      "p": 22,
      "w": 12,
@@ -1451,30 +1464,17 @@
      "form": "DLLWW"
     },
     {
-     "pos": 7,
-     "team": "Carlisle United",
+     "pos": 8,
+     "team": "Barrow",
      "p": 21,
      "w": 11,
      "d": 5,
      "l": 5,
-     "gf": 43,
-     "ga": 26,
+     "gf": 36,
+     "ga": 23,
      "pts": 38,
-     "tid": 1371,
-     "form": "WWLWW"
-    },
-    {
-     "pos": 8,
-     "team": "Barrow",
-     "p": 20,
-     "w": 11,
-     "d": 4,
-     "l": 5,
-     "gf": 35,
-     "ga": 22,
-     "pts": 37,
      "tid": 1819,
-     "form": "WLWWW"
+     "form": "LWWWD"
     },
     {
      "pos": 9,
@@ -1492,15 +1492,15 @@
     {
      "pos": 10,
      "team": "FC Halifax Town",
-     "p": 21,
-     "w": 9,
+     "p": 22,
+     "w": 10,
      "d": 5,
      "l": 7,
-     "gf": 38,
-     "ga": 25,
-     "pts": 32,
+     "gf": 40,
+     "ga": 26,
+     "pts": 35,
      "tid": 1841,
-     "form": "DWWLD"
+     "form": "WWLDW"
     },
     {
      "pos": 11,
@@ -1518,15 +1518,15 @@
     {
      "pos": 12,
      "team": "Aldershot Town",
-     "p": 22,
+     "p": 23,
      "w": 9,
      "d": 3,
-     "l": 10,
-     "gf": 27,
-     "ga": 30,
+     "l": 11,
+     "gf": 29,
+     "ga": 33,
      "pts": 30,
      "tid": 1818,
-     "form": "WLWLW"
+     "form": "LWLWL"
     },
     {
      "pos": 13,
@@ -1609,28 +1609,28 @@
     {
      "pos": 19,
      "team": "Wealdstone",
-     "p": 22,
+     "p": 23,
      "w": 7,
-     "d": 5,
+     "d": 6,
      "l": 10,
-     "gf": 32,
-     "ga": 39,
-     "pts": 26,
+     "gf": 33,
+     "ga": 40,
+     "pts": 27,
      "tid": 8663,
-     "form": "WLLWD"
+     "form": "LLWDD"
     },
     {
      "pos": 20,
      "team": "Solihull Moors",
-     "p": 22,
+     "p": 23,
      "w": 8,
      "d": 1,
-     "l": 13,
-     "gf": 29,
-     "ga": 47,
+     "l": 14,
+     "gf": 30,
+     "ga": 49,
      "pts": 25,
      "tid": 1834,
-     "form": "WLLWW"
+     "form": "LLWWL"
     },
     {
      "pos": 21,
@@ -1685,7 +1685,7 @@
      "form": "WLWDL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",

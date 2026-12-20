@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -35,41 +35,41 @@
     {
      "pos": 1,
      "team": "Rangers",
-     "p": 17,
-     "w": 13,
+     "p": 18,
+     "w": 14,
      "d": 3,
      "l": 1,
-     "gf": 33,
-     "ga": 14,
-     "pts": 42,
+     "gf": 37,
+     "ga": 15,
+     "pts": 45,
      "tid": 257,
      "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "Celtic",
-     "p": 17,
-     "w": 13,
+     "p": 18,
+     "w": 14,
      "d": 1,
      "l": 3,
-     "gf": 41,
+     "gf": 44,
      "ga": 16,
-     "pts": 40,
+     "pts": 43,
      "tid": 247,
-     "form": "WWLWW"
+     "form": "WLWWW"
     },
     {
      "pos": 3,
      "team": "Heart of Midlothian",
-     "p": 17,
+     "p": 18,
      "w": 11,
      "d": 2,
-     "l": 4,
-     "gf": 49,
-     "ga": 24,
+     "l": 5,
+     "gf": 50,
+     "ga": 28,
      "pts": 35,
      "tid": 254,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 4,
@@ -151,19 +151,6 @@
     },
     {
      "pos": 10,
-     "team": "Aberdeen",
-     "p": 18,
-     "w": 5,
-     "d": 3,
-     "l": 10,
-     "gf": 22,
-     "ga": 29,
-     "pts": 18,
-     "tid": 252,
-     "form": "LWLLD"
-    },
-    {
-     "pos": 11,
      "team": "Hibernian",
      "p": 18,
      "w": 5,
@@ -174,6 +161,19 @@
      "pts": 18,
      "tid": 249,
      "form": "WLWLD"
+    },
+    {
+     "pos": 11,
+     "team": "Aberdeen",
+     "p": 19,
+     "w": 5,
+     "d": 3,
+     "l": 11,
+     "gf": 22,
+     "ga": 32,
+     "pts": 18,
+     "tid": 252,
+     "form": "WLLDL"
     },
     {
      "pos": 12,
@@ -189,7 +189,7 @@
      "form": "WLWWL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",

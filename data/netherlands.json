@@ -4,7 +4,7 @@
  "adjective": "Dutch",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "The top Derde Divisie clubs come up",
  "leagues": [
   {
@@ -69,15 +69,15 @@
     {
      "pos": 2,
      "team": "Ajax",
-     "p": 16,
+     "p": 17,
      "w": 10,
-     "d": 5,
+     "d": 6,
      "l": 1,
      "gf": 42,
      "ga": 17,
-     "pts": 35,
+     "pts": 36,
      "tid": 194,
-     "form": "DWDWW"
+     "form": "WDWWD"
     },
     {
      "pos": 3,
@@ -95,15 +95,15 @@
     {
      "pos": 4,
      "team": "Twente",
-     "p": 15,
-     "w": 9,
+     "p": 16,
+     "w": 10,
      "d": 3,
      "l": 3,
-     "gf": 35,
-     "ga": 16,
-     "pts": 30,
+     "gf": 39,
+     "ga": 17,
+     "pts": 33,
      "tid": 415,
-     "form": "WDWWL"
+     "form": "DWWLW"
     },
     {
      "pos": 5,
@@ -121,15 +121,15 @@
     {
      "pos": 6,
      "team": "Feyenoord",
-     "p": 16,
+     "p": 17,
      "w": 7,
      "d": 5,
-     "l": 4,
-     "gf": 44,
-     "ga": 28,
+     "l": 5,
+     "gf": 45,
+     "ga": 32,
      "pts": 26,
      "tid": 209,
-     "form": "LLDLL"
+     "form": "LDLLL"
     },
     {
      "pos": 7,
@@ -146,42 +146,42 @@
     },
     {
      "pos": 8,
-     "team": "Groningen",
-     "p": 16,
-     "w": 5,
+     "team": "NEC Nijmegen",
+     "p": 17,
+     "w": 6,
      "d": 5,
      "l": 6,
-     "gf": 38,
-     "ga": 38,
-     "pts": 20,
-     "tid": 202,
-     "form": "LLDDW"
+     "gf": 28,
+     "ga": 26,
+     "pts": 23,
+     "tid": 413,
+     "form": "LLWWW"
     },
     {
      "pos": 9,
-     "team": "NEC Nijmegen",
-     "p": 16,
-     "w": 5,
+     "team": "Groningen",
+     "p": 17,
+     "w": 6,
      "d": 5,
      "l": 6,
-     "gf": 25,
-     "ga": 26,
-     "pts": 20,
-     "tid": 413,
-     "form": "WLLWW"
+     "gf": 40,
+     "ga": 39,
+     "pts": 23,
+     "tid": 202,
+     "form": "LDDWW"
     },
     {
      "pos": 10,
      "team": "Go Ahead Eagles",
-     "p": 16,
+     "p": 17,
      "w": 5,
-     "d": 5,
+     "d": 6,
      "l": 6,
      "gf": 27,
      "ga": 37,
-     "pts": 20,
+     "pts": 21,
      "tid": 410,
-     "form": "WLLWL"
+     "form": "LLWLD"
     },
     {
      "pos": 11,
@@ -199,15 +199,15 @@
     {
      "pos": 12,
      "team": "Cambuur",
-     "p": 16,
+     "p": 17,
      "w": 5,
      "d": 4,
-     "l": 7,
-     "gf": 32,
-     "ga": 35,
+     "l": 8,
+     "gf": 33,
+     "ga": 37,
      "pts": 19,
      "tid": 420,
-     "form": "LWDLL"
+     "form": "WDLLL"
     },
     {
      "pos": 13,
@@ -264,15 +264,15 @@
     {
      "pos": 17,
      "team": "ADO Den Haag",
-     "p": 15,
+     "p": 16,
      "w": 2,
      "d": 4,
-     "l": 9,
+     "l": 10,
      "gf": 19,
-     "ga": 32,
+     "ga": 35,
      "pts": 10,
      "tid": 198,
-     "form": "LWLLD"
+     "form": "WLLDL"
     },
     {
      "pos": 18,
@@ -288,7 +288,7 @@
      "form": "LDWDL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "eerste-divisie",

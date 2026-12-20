@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -186,28 +186,28 @@
     {
      "pos": 11,
      "team": "Nacional",
-     "p": 14,
+     "p": 15,
      "w": 5,
-     "d": 1,
+     "d": 2,
      "l": 8,
-     "gf": 14,
-     "ga": 24,
-     "pts": 16,
+     "gf": 15,
+     "ga": 25,
+     "pts": 17,
      "tid": 225,
-     "form": "LWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 12,
      "team": "Moreirense",
-     "p": 14,
+     "p": 15,
      "w": 4,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 17,
-     "ga": 26,
-     "pts": 15,
+     "gf": 18,
+     "ga": 27,
+     "pts": 16,
      "tid": 215,
-     "form": "WLLLD"
+     "form": "LLLDD"
     },
     {
      "pos": 13,
@@ -288,7 +288,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -369,15 +369,15 @@
     {
      "pos": 4,
      "team": "Penafiel",
-     "p": 14,
+     "p": 15,
      "w": 7,
      "d": 4,
-     "l": 3,
-     "gf": 25,
-     "ga": 14,
+     "l": 4,
+     "gf": 27,
+     "ga": 17,
      "pts": 25,
      "tid": 235,
-     "form": "WLDDD"
+     "form": "LDDDL"
     },
     {
      "pos": 5,
@@ -408,15 +408,15 @@
     {
      "pos": 7,
      "team": "Farense",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 3,
-     "l": 5,
+     "l": 6,
      "gf": 19,
-     "ga": 18,
+     "ga": 19,
      "pts": 21,
      "tid": 231,
-     "form": "LLWWL"
+     "form": "LWWLL"
     },
     {
      "pos": 8,
@@ -446,6 +446,32 @@
     },
     {
      "pos": 10,
+     "team": "Leixões",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 20,
+     "ga": 22,
+     "pts": 19,
+     "tid": 244,
+     "form": "WDLDW"
+    },
+    {
+     "pos": 11,
+     "team": "Vizela",
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 20,
+     "ga": 21,
+     "pts": 19,
+     "tid": 810,
+     "form": "DLLLW"
+    },
+    {
+     "pos": 12,
      "team": "Portimonense",
      "p": 14,
      "w": 5,
@@ -456,32 +482,6 @@
      "pts": 19,
      "tid": 216,
      "form": "WDWDL"
-    },
-    {
-     "pos": 11,
-     "team": "Vizela",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 17,
-     "ga": 19,
-     "pts": 16,
-     "tid": 810,
-     "form": "DDLLL"
-    },
-    {
-     "pos": 12,
-     "team": "Leixões",
-     "p": 14,
-     "w": 4,
-     "d": 4,
-     "l": 6,
-     "gf": 19,
-     "ga": 22,
-     "pts": 16,
-     "tid": 244,
-     "form": "DWDLD"
     },
     {
      "pos": 13,
@@ -562,7 +562,7 @@
      "form": "WDLWD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   }
  ]
 }
