@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -1111,7 +1111,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-19T00:00:00.000Z",
+     "updated": "2026-12-20T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-19T00:00:00.000Z",
+     "updated": "2026-12-20T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-19T00:00:00.000Z",
+     "updated": "2026-12-20T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1739,15 +1739,15 @@
       {
        "pos": 12,
        "team": "Silifke Belediyespor",
-       "p": 16,
+       "p": 17,
        "w": 4,
-       "d": 3,
+       "d": 4,
        "l": 9,
        "gf": 19,
        "ga": 29,
-       "pts": 15,
+       "pts": 16,
        "tid": 21998,
-       "form": "LDLWW"
+       "form": "DLWWD"
       },
       {
        "pos": 13,
@@ -1817,20 +1817,20 @@
       {
        "pos": 18,
        "team": "Yeni Malatyaspor",
-       "p": 16,
+       "p": 17,
        "w": 0,
-       "d": 0,
+       "d": 1,
        "l": 16,
        "gf": 0,
        "ga": 48,
-       "pts": 0,
+       "pts": 1,
        "tid": 999,
-       "form": "LLLLL"
+       "form": "LLLLD"
       }
      ]
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   }
  ]
 }
