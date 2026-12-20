@@ -59,28 +59,28 @@
     {
      "pos": 1,
      "team": "Union Saint-Gilloise",
-     "p": 14,
+     "p": 15,
      "w": 12,
-     "d": 2,
+     "d": 3,
      "l": 0,
-     "gf": 38,
-     "ga": 8,
-     "pts": 38,
+     "gf": 40,
+     "ga": 10,
+     "pts": 39,
      "tid": 1393,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 2,
      "team": "Club Brugge",
-     "p": 14,
+     "p": 15,
      "w": 11,
-     "d": 1,
+     "d": 2,
      "l": 2,
-     "gf": 35,
-     "ga": 14,
-     "pts": 34,
+     "gf": 37,
+     "ga": 16,
+     "pts": 35,
      "tid": 569,
-     "form": "WDWLW"
+     "form": "DWLWD"
     },
     {
      "pos": 3,
@@ -99,15 +99,15 @@
     {
      "pos": 4,
      "team": "Gent",
-     "p": 14,
+     "p": 15,
      "w": 9,
      "d": 2,
-     "l": 3,
-     "gf": 23,
-     "ga": 12,
+     "l": 4,
+     "gf": 25,
+     "ga": 15,
      "pts": 29,
      "tid": 631,
-     "form": "LWLLD"
+     "form": "WLLDL"
     },
     {
      "pos": 5,
@@ -189,6 +189,19 @@
     },
     {
      "pos": 11,
+     "team": "Westerlo",
+     "p": 15,
+     "w": 5,
+     "d": 2,
+     "l": 8,
+     "gf": 30,
+     "ga": 37,
+     "pts": 17,
+     "tid": 261,
+     "form": "LLLLW"
+    },
+    {
+     "pos": 12,
      "team": "Sint-Truiden",
      "p": 15,
      "w": 4,
@@ -201,7 +214,7 @@
      "form": "WDDDW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "OH Leuven",
      "p": 15,
      "w": 4,
@@ -214,7 +227,7 @@
      "form": "WLDWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Antwerp",
      "p": 15,
      "w": 4,
@@ -227,7 +240,7 @@
      "form": "DDLDW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Cercle Brugge",
      "p": 15,
      "w": 4,
@@ -238,19 +251,6 @@
      "pts": 16,
      "tid": 741,
      "form": "WWWLD"
-    },
-    {
-     "pos": 15,
-     "team": "Westerlo",
-     "p": 14,
-     "w": 4,
-     "d": 2,
-     "l": 8,
-     "gf": 27,
-     "ga": 35,
-     "pts": 14,
-     "tid": 261,
-     "form": "LLLLL"
     },
     {
      "pos": 16,
@@ -452,15 +452,15 @@
     {
      "pos": 10,
      "team": "Lierse",
-     "p": 13,
+     "p": 14,
      "w": 4,
      "d": 2,
-     "l": 7,
-     "gf": 14,
-     "ga": 21,
+     "l": 8,
+     "gf": 15,
+     "ga": 23,
      "pts": 14,
      "tid": 6219,
-     "form": "LWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 11,
@@ -477,6 +477,19 @@
     },
     {
      "pos": 12,
+     "team": "Genk II",
+     "p": 14,
+     "w": 3,
+     "d": 5,
+     "l": 6,
+     "gf": 19,
+     "ga": 30,
+     "pts": 14,
+     "tid": 19045,
+     "form": "DLLDW"
+    },
+    {
+     "pos": 13,
      "team": "Anderlecht II",
      "p": 14,
      "w": 4,
@@ -489,7 +502,7 @@
      "form": "LWLLW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Club Brugge II",
      "p": 14,
      "w": 3,
@@ -500,19 +513,6 @@
      "pts": 13,
      "tid": 14130,
      "form": "DWLLL"
-    },
-    {
-     "pos": 14,
-     "team": "Genk II",
-     "p": 13,
-     "w": 2,
-     "d": 5,
-     "l": 6,
-     "gf": 17,
-     "ga": 29,
-     "pts": 11,
-     "tid": 19045,
-     "form": "DDLLD"
     },
     {
      "pos": 15,

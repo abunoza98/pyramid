@@ -153,6 +153,19 @@
     },
     {
      "pos": 9,
+     "team": "TSG Hoffenheim",
+     "p": 14,
+     "w": 6,
+     "d": 1,
+     "l": 7,
+     "gf": 25,
+     "ga": 25,
+     "pts": 19,
+     "tid": 167,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 10,
      "team": "Werder Bremen",
      "p": 14,
      "w": 5,
@@ -165,7 +178,7 @@
      "form": "WDLLL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "1. FC Köln",
      "p": 14,
      "w": 4,
@@ -178,7 +191,7 @@
      "form": "DWLWD"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Mainz 05",
      "p": 14,
      "w": 5,
@@ -191,7 +204,7 @@
      "form": "LWWLD"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "VfB Stuttgart",
      "p": 14,
      "w": 5,
@@ -204,7 +217,7 @@
      "form": "DDLWL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Hamburger SV",
      "p": 14,
      "w": 5,
@@ -215,19 +228,6 @@
      "pts": 17,
      "tid": 175,
      "form": "LDWLD"
-    },
-    {
-     "pos": 14,
-     "team": "TSG Hoffenheim",
-     "p": 13,
-     "w": 5,
-     "d": 1,
-     "l": 7,
-     "gf": 20,
-     "ga": 24,
-     "pts": 16,
-     "tid": 167,
-     "form": "WLLDW"
     },
     {
      "pos": 15,
@@ -245,25 +245,25 @@
     {
      "pos": 16,
      "team": "Schalke 04",
-     "p": 13,
-     "w": 2,
+     "p": 14,
+     "w": 3,
      "d": 4,
      "l": 7,
-     "gf": 9,
-     "ga": 21,
-     "pts": 10,
+     "gf": 11,
+     "ga": 22,
+     "pts": 13,
      "tid": 174,
-     "form": "LDLLW"
+     "form": "DLLWW"
     },
     {
      "pos": 17,
      "team": "Union Berlin",
-     "p": 13,
+     "p": 14,
      "w": 1,
      "d": 4,
-     "l": 8,
-     "gf": 11,
-     "ga": 32,
+     "l": 9,
+     "gf": 12,
+     "ga": 37,
      "pts": 7,
      "tid": 182,
      "form": "LLLLL"
@@ -271,15 +271,15 @@
     {
      "pos": 18,
      "team": "Borussia Mönchengladbach",
-     "p": 13,
+     "p": 14,
      "w": 1,
      "d": 3,
-     "l": 9,
-     "gf": 18,
-     "ga": 34,
+     "l": 10,
+     "gf": 19,
+     "ga": 36,
      "pts": 6,
      "tid": 163,
-     "form": "LLDLD"
+     "form": "LDLDL"
     }
    ],
    "updated": "2026-12-20T00:00:00.000Z"
@@ -616,15 +616,15 @@
     {
      "pos": 3,
      "team": "Rot-Weiss Essen",
-     "p": 17,
+     "p": 18,
      "w": 12,
      "d": 3,
-     "l": 2,
-     "gf": 29,
-     "ga": 14,
+     "l": 3,
+     "gf": 30,
+     "ga": 16,
      "pts": 39,
      "tid": 1621,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 4,
@@ -719,6 +719,19 @@
     },
     {
      "pos": 11,
+     "team": "Fortuna Düsseldorf",
+     "p": 18,
+     "w": 6,
+     "d": 5,
+     "l": 7,
+     "gf": 21,
+     "ga": 23,
+     "pts": 23,
+     "tid": 158,
+     "form": "WLDLW"
+    },
+    {
+     "pos": 12,
      "team": "Preußen Münster",
      "p": 18,
      "w": 6,
@@ -731,7 +744,7 @@
      "form": "LDDWW"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "VfB Stuttgart II",
      "p": 18,
      "w": 6,
@@ -744,20 +757,20 @@
      "form": "WDLLL"
     },
     {
-     "pos": 13,
-     "team": "Fortuna Düsseldorf",
-     "p": 17,
+     "pos": 14,
+     "team": "SC Verl",
+     "p": 18,
      "w": 5,
      "d": 5,
-     "l": 7,
-     "gf": 19,
-     "ga": 22,
+     "l": 8,
+     "gf": 24,
+     "ga": 35,
      "pts": 20,
-     "tid": 158,
-     "form": "LWLDL"
+     "tid": 4265,
+     "form": "LDWDW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "SV Meppen",
      "p": 18,
      "w": 5,
@@ -770,7 +783,7 @@
      "form": "LDLLL"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Jahn Regensburg",
      "p": 18,
      "w": 4,
@@ -783,7 +796,7 @@
      "form": "WDDLL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Sonnenhof Großaspach",
      "p": 18,
      "w": 5,
@@ -794,19 +807,6 @@
      "pts": 18,
      "tid": 1317,
      "form": "LLWLW"
-    },
-    {
-     "pos": 17,
-     "team": "SC Verl",
-     "p": 17,
-     "w": 4,
-     "d": 5,
-     "l": 8,
-     "gf": 20,
-     "ga": 32,
-     "pts": 17,
-     "tid": 4265,
-     "form": "LLDWD"
     },
     {
      "pos": 18,
@@ -837,15 +837,15 @@
     {
      "pos": 20,
      "team": "TSV Havelse",
-     "p": 17,
+     "p": 18,
      "w": 3,
      "d": 4,
-     "l": 10,
-     "gf": 20,
-     "ga": 42,
+     "l": 11,
+     "gf": 23,
+     "ga": 46,
      "pts": 13,
      "tid": 9342,
-     "form": "LLLLW"
+     "form": "LLLWL"
     }
    ],
    "updated": "2026-12-20T00:00:00.000Z"

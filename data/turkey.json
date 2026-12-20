@@ -62,6 +62,19 @@
     },
     {
      "pos": 2,
+     "team": "Beşiktaş",
+     "p": 16,
+     "w": 11,
+     "d": 2,
+     "l": 3,
+     "gf": 40,
+     "ga": 18,
+     "pts": 35,
+     "tid": 549,
+     "form": "WDWWW"
+    },
+    {
+     "pos": 3,
      "team": "Trabzonspor",
      "p": 15,
      "w": 11,
@@ -74,7 +87,7 @@
      "form": "WWWWL"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Amed SK",
      "p": 16,
      "w": 10,
@@ -85,19 +98,6 @@
      "pts": 33,
      "tid": 3579,
      "form": "LWDWW"
-    },
-    {
-     "pos": 4,
-     "team": "Beşiktaş",
-     "p": 15,
-     "w": 10,
-     "d": 2,
-     "l": 3,
-     "gf": 37,
-     "ga": 18,
-     "pts": 32,
-     "tid": 549,
-     "form": "WWDWW"
     },
     {
      "pos": 5,
@@ -154,15 +154,15 @@
     {
      "pos": 9,
      "team": "Rizespor",
-     "p": 15,
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
+     "l": 7,
      "gf": 22,
-     "ga": 21,
+     "ga": 24,
      "pts": 23,
      "tid": 1007,
-     "form": "WWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 10,

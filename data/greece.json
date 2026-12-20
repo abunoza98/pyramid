@@ -41,13 +41,13 @@
     {
      "pos": 1,
      "team": "Panathinaikos",
-     "p": 14,
-     "w": 13,
+     "p": 15,
+     "w": 14,
      "d": 0,
      "l": 1,
-     "gf": 32,
-     "ga": 6,
-     "pts": 39,
+     "gf": 35,
+     "ga": 7,
+     "pts": 42,
      "tid": 617,
      "form": "WWWWW"
     },
@@ -67,15 +67,15 @@
     {
      "pos": 3,
      "team": "AEK Athens",
-     "p": 13,
+     "p": 14,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 1,
      "gf": 34,
      "ga": 8,
-     "pts": 32,
+     "pts": 33,
      "tid": 575,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 4,
@@ -92,29 +92,29 @@
     },
     {
      "pos": 5,
-     "team": "Aris",
-     "p": 14,
+     "team": "OFI Crete",
+     "p": 15,
      "w": 8,
-     "d": 1,
-     "l": 5,
-     "gf": 19,
-     "ga": 22,
-     "pts": 25,
-     "tid": 1123,
-     "form": "WWLLW"
+     "d": 3,
+     "l": 4,
+     "gf": 20,
+     "ga": 16,
+     "pts": 27,
+     "tid": 1124,
+     "form": "LWWDW"
     },
     {
      "pos": 6,
-     "team": "OFI Crete",
-     "p": 14,
-     "w": 7,
-     "d": 3,
-     "l": 4,
+     "team": "Aris",
+     "p": 15,
+     "w": 8,
+     "d": 2,
+     "l": 5,
      "gf": 19,
-     "ga": 16,
-     "pts": 24,
-     "tid": 1124,
-     "form": "DLWWD"
+     "ga": 22,
+     "pts": 26,
+     "tid": 1123,
+     "form": "WLLWD"
     },
     {
      "pos": 7,
@@ -132,15 +132,15 @@
     {
      "pos": 8,
      "team": "Kalamata",
-     "p": 14,
+     "p": 15,
      "w": 5,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 22,
-     "ga": 24,
+     "ga": 25,
      "pts": 19,
      "tid": 5046,
-     "form": "DLDWW"
+     "form": "LDWWL"
     },
     {
      "pos": 9,
@@ -158,15 +158,15 @@
     {
      "pos": 10,
      "team": "Iraklis 1908",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 4,
-     "l": 7,
-     "gf": 17,
-     "ga": 24,
+     "l": 8,
+     "gf": 18,
+     "ga": 27,
      "pts": 13,
      "tid": 17991,
-     "form": "LLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 11,

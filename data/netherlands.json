@@ -56,13 +56,13 @@
     {
      "pos": 1,
      "team": "PSV Eindhoven",
-     "p": 16,
-     "w": 12,
+     "p": 17,
+     "w": 13,
      "d": 2,
      "l": 2,
-     "gf": 54,
+     "gf": 55,
      "ga": 18,
-     "pts": 38,
+     "pts": 41,
      "tid": 197,
      "form": "WWWWW"
     },
@@ -225,15 +225,15 @@
     {
      "pos": 14,
      "team": "PEC Zwolle",
-     "p": 16,
+     "p": 17,
      "w": 4,
      "d": 5,
-     "l": 7,
+     "l": 8,
      "gf": 17,
-     "ga": 28,
+     "ga": 29,
      "pts": 17,
      "tid": 193,
-     "form": "DWDDL"
+     "form": "WDDLL"
     },
     {
      "pos": 15,
