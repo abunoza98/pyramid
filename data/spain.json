@@ -44,13 +44,13 @@
     {
      "pos": 1,
      "team": "Barcelona",
-     "p": 17,
-     "w": 16,
+     "p": 18,
+     "w": 17,
      "d": 0,
      "l": 1,
-     "gf": 68,
+     "gf": 71,
      "ga": 18,
-     "pts": 48,
+     "pts": 51,
      "tid": 529,
      "form": "WWWWW"
     },
@@ -122,15 +122,15 @@
     {
      "pos": 7,
      "team": "Real Sociedad",
-     "p": 17,
+     "p": 18,
      "w": 8,
      "d": 1,
-     "l": 8,
+     "l": 9,
      "gf": 28,
-     "ga": 34,
+     "ga": 37,
      "pts": 25,
      "tid": 548,
-     "form": "LLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 8,
@@ -351,15 +351,15 @@
     {
      "pos": 2,
      "team": "Almería",
-     "p": 18,
+     "p": 19,
      "w": 12,
      "d": 3,
-     "l": 3,
-     "gf": 33,
-     "ga": 18,
+     "l": 4,
+     "gf": 34,
+     "ga": 21,
      "pts": 39,
      "tid": 723,
-     "form": "WWWLD"
+     "form": "WWLDL"
     },
     {
      "pos": 3,
@@ -441,6 +441,19 @@
     },
     {
      "pos": 9,
+     "team": "Valladolid",
+     "p": 19,
+     "w": 8,
+     "d": 4,
+     "l": 7,
+     "gf": 31,
+     "ga": 27,
+     "pts": 28,
+     "tid": 720,
+     "form": "DWLWW"
+    },
+    {
+     "pos": 10,
      "team": "Las Palmas",
      "p": 19,
      "w": 8,
@@ -451,19 +464,6 @@
      "pts": 27,
      "tid": 534,
      "form": "WWLDL"
-    },
-    {
-     "pos": 10,
-     "team": "Valladolid",
-     "p": 18,
-     "w": 7,
-     "d": 4,
-     "l": 7,
-     "gf": 28,
-     "ga": 26,
-     "pts": 25,
-     "tid": 720,
-     "form": "LDWLW"
     },
     {
      "pos": 11,

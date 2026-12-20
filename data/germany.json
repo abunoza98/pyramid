@@ -4,7 +4,7 @@
  "adjective": "German",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-19T00:00:00.000Z",
+ "updated": "2026-12-20T00:00:00.000Z",
  "belowNote": "Regionalliga champions come up, some through a play-off",
  "leagues": [
   {
@@ -282,7 +282,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "2-bundesliga",
@@ -322,41 +322,41 @@
     {
      "pos": 1,
      "team": "Hertha BSC",
-     "p": 15,
-     "w": 12,
+     "p": 16,
+     "w": 13,
      "d": 3,
      "l": 0,
-     "gf": 37,
-     "ga": 13,
-     "pts": 39,
+     "gf": 41,
+     "ga": 14,
+     "pts": 42,
      "tid": 159,
-     "form": "WWWDD"
+     "form": "WWDDW"
     },
     {
      "pos": 2,
      "team": "1. FC Magdeburg",
-     "p": 15,
-     "w": 9,
+     "p": 16,
+     "w": 10,
      "d": 3,
      "l": 3,
-     "gf": 33,
-     "ga": 17,
-     "pts": 30,
+     "gf": 36,
+     "ga": 19,
+     "pts": 33,
      "tid": 179,
-     "form": "WWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 3,
      "team": "VfL Wolfsburg",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 5,
+     "d": 6,
      "l": 3,
-     "gf": 32,
-     "ga": 20,
-     "pts": 26,
+     "gf": 33,
+     "ga": 21,
+     "pts": 27,
      "tid": 161,
-     "form": "LWDLW"
+     "form": "WDLWD"
     },
     {
      "pos": 4,
@@ -387,57 +387,44 @@
     {
      "pos": 6,
      "team": "VfL Bochum",
-     "p": 15,
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
-     "gf": 20,
-     "ga": 18,
+     "l": 7,
+     "gf": 22,
+     "ga": 21,
      "pts": 23,
      "tid": 176,
-     "form": "WLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 7,
-     "team": "Arminia Bielefeld",
-     "p": 15,
-     "w": 5,
-     "d": 5,
-     "l": 5,
-     "gf": 21,
-     "ga": 20,
-     "pts": 20,
-     "tid": 188,
-     "form": "WLDDD"
+     "team": "Dynamo Dresden",
+     "p": 16,
+     "w": 6,
+     "d": 4,
+     "l": 6,
+     "gf": 26,
+     "ga": 26,
+     "pts": 22,
+     "tid": 183,
+     "form": "DWDWW"
     },
     {
      "pos": 8,
-     "team": "Dynamo Dresden",
-     "p": 15,
+     "team": "Arminia Bielefeld",
+     "p": 16,
      "w": 5,
-     "d": 4,
-     "l": 6,
+     "d": 6,
+     "l": 5,
      "gf": 22,
-     "ga": 23,
-     "pts": 19,
-     "tid": 183,
-     "form": "WDWDW"
+     "ga": 21,
+     "pts": 21,
+     "tid": 188,
+     "form": "LDDDD"
     },
     {
      "pos": 9,
-     "team": "FC St. Pauli",
-     "p": 15,
-     "w": 4,
-     "d": 7,
-     "l": 4,
-     "gf": 18,
-     "ga": 19,
-     "pts": 19,
-     "tid": 186,
-     "form": "LWLWD"
-    },
-    {
-     "pos": 10,
      "team": "1. FC Heidenheim",
      "p": 15,
      "w": 5,
@@ -448,6 +435,19 @@
      "pts": 19,
      "tid": 180,
      "form": "DLWLL"
+    },
+    {
+     "pos": 10,
+     "team": "FC St. Pauli",
+     "p": 16,
+     "w": 4,
+     "d": 7,
+     "l": 5,
+     "gf": 19,
+     "ga": 23,
+     "pts": 19,
+     "tid": 186,
+     "form": "WLWDL"
     },
     {
      "pos": 11,
@@ -543,18 +543,18 @@
     {
      "pos": 18,
      "team": "Karlsruher SC",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 3,
-     "l": 9,
-     "gf": 17,
-     "ga": 33,
+     "l": 10,
+     "gf": 20,
+     "ga": 37,
      "pts": 12,
      "tid": 785,
-     "form": "LDLLL"
+     "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "3-liga",

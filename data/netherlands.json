@@ -82,15 +82,15 @@
     {
      "pos": 3,
      "team": "Heerenveen",
-     "p": 16,
+     "p": 17,
      "w": 10,
-     "d": 3,
+     "d": 4,
      "l": 3,
      "gf": 34,
      "ga": 19,
-     "pts": 33,
+     "pts": 34,
      "tid": 210,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 4,
@@ -212,15 +212,15 @@
     {
      "pos": 13,
      "team": "Utrecht",
-     "p": 16,
+     "p": 17,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 8,
      "gf": 28,
      "ga": 44,
-     "pts": 18,
+     "pts": 19,
      "tid": 207,
-     "form": "LLWLW"
+     "form": "LWLWD"
     },
     {
      "pos": 14,
@@ -345,15 +345,15 @@
     {
      "pos": 3,
      "team": "Almere City",
-     "p": 19,
+     "p": 20,
      "w": 11,
      "d": 1,
-     "l": 7,
+     "l": 8,
      "gf": 44,
-     "ga": 26,
+     "ga": 27,
      "pts": 34,
      "tid": 419,
-     "form": "WLLLW"
+     "form": "LLLWL"
     },
     {
      "pos": 4,
@@ -474,6 +474,19 @@
     },
     {
      "pos": 13,
+     "team": "Vitesse",
+     "p": 20,
+     "w": 7,
+     "d": 3,
+     "l": 10,
+     "gf": 26,
+     "ga": 29,
+     "pts": 24,
+     "tid": 200,
+     "form": "LLLWW"
+    },
+    {
+     "pos": 14,
      "team": "Helmond Sport",
      "p": 20,
      "w": 7,
@@ -486,7 +499,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "FC Den Bosch",
      "p": 20,
      "w": 6,
@@ -499,7 +512,7 @@
      "form": "WLDLD"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Jong AZ",
      "p": 20,
      "w": 7,
@@ -512,7 +525,7 @@
      "form": "LLWLL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Jong PSV",
      "p": 20,
      "w": 6,
@@ -525,7 +538,7 @@
      "form": "WLWLL"
     },
     {
-     "pos": 17,
+     "pos": 18,
      "team": "FC Eindhoven",
      "p": 20,
      "w": 7,
@@ -536,19 +549,6 @@
      "pts": 23,
      "tid": 422,
      "form": "WWLLW"
-    },
-    {
-     "pos": 18,
-     "team": "Vitesse",
-     "p": 19,
-     "w": 6,
-     "d": 3,
-     "l": 10,
-     "gf": 25,
-     "ga": 29,
-     "pts": 21,
-     "tid": 200,
-     "form": "LLLLW"
     },
     {
      "pos": 19,
