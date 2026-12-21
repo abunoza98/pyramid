@@ -95,15 +95,15 @@
     {
      "pos": 4,
      "team": "Santa Clara",
-     "p": 14,
+     "p": 15,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 3,
-     "gf": 20,
-     "ga": 12,
-     "pts": 25,
+     "gf": 21,
+     "ga": 13,
+     "pts": 26,
      "tid": 227,
-     "form": "WLWDL"
+     "form": "LWDLD"
     },
     {
      "pos": 5,
@@ -211,6 +211,19 @@
     },
     {
      "pos": 13,
+     "team": "Vitória de Guimarães",
+     "p": 15,
+     "w": 3,
+     "d": 6,
+     "l": 6,
+     "gf": 15,
+     "ga": 15,
+     "pts": 15,
+     "tid": 224,
+     "form": "LDDWD"
+    },
+    {
+     "pos": 14,
      "team": "Estrela da Amadora",
      "p": 15,
      "w": 3,
@@ -221,19 +234,6 @@
      "pts": 15,
      "tid": 15130,
      "form": "LDWLD"
-    },
-    {
-     "pos": 14,
-     "team": "Vitória de Guimarães",
-     "p": 14,
-     "w": 3,
-     "d": 5,
-     "l": 6,
-     "gf": 14,
-     "ga": 14,
-     "pts": 14,
-     "tid": 224,
-     "form": "DLDDW"
     },
     {
      "pos": 15,

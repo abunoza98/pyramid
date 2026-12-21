@@ -338,15 +338,15 @@
     {
      "pos": 1,
      "team": "Castellón",
-     "p": 18,
-     "w": 13,
+     "p": 19,
+     "w": 14,
      "d": 4,
      "l": 1,
-     "gf": 34,
+     "gf": 35,
      "ga": 6,
-     "pts": 43,
+     "pts": 46,
      "tid": 5254,
-     "form": "WDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 2,
@@ -403,15 +403,15 @@
     {
      "pos": 6,
      "team": "Granada",
-     "p": 18,
+     "p": 19,
      "w": 9,
      "d": 5,
-     "l": 4,
+     "l": 5,
      "gf": 25,
-     "ga": 18,
+     "ga": 19,
      "pts": 32,
      "tid": 715,
-     "form": "DWDLD"
+     "form": "WDLDL"
     },
     {
      "pos": 7,
