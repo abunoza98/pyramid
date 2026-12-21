@@ -4,7 +4,7 @@
  "adjective": "Turkish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-21T00:00:00.000Z",
  "belowNote": "Regional amateur league champions come up",
  "leagues": [
   {
@@ -76,15 +76,15 @@
     {
      "pos": 3,
      "team": "Trabzonspor",
-     "p": 15,
+     "p": 16,
      "w": 11,
      "d": 1,
-     "l": 3,
+     "l": 4,
      "gf": 32,
-     "ga": 11,
+     "ga": 12,
      "pts": 34,
      "tid": 998,
-     "form": "WWWWL"
+     "form": "WWWLL"
     },
     {
      "pos": 4,
@@ -101,6 +101,19 @@
     },
     {
      "pos": 5,
+     "team": "Kocaelispor",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 21,
+     "ga": 14,
+     "pts": 30,
+     "tid": 7411,
+     "form": "DWDWW"
+    },
+    {
+     "pos": 6,
      "team": "Fenerbahçe",
      "p": 16,
      "w": 8,
@@ -113,7 +126,7 @@
      "form": "DWDWD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Kasımpaşa",
      "p": 16,
      "w": 7,
@@ -124,19 +137,6 @@
      "pts": 28,
      "tid": 1004,
      "form": "WLDWD"
-    },
-    {
-     "pos": 7,
-     "team": "Kocaelispor",
-     "p": 15,
-     "w": 8,
-     "d": 3,
-     "l": 4,
-     "gf": 20,
-     "ga": 14,
-     "pts": 27,
-     "tid": 7411,
-     "form": "WDWDW"
     },
     {
      "pos": 8,
@@ -282,7 +282,7 @@
      "form": "LLDLL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "1-lig",
@@ -422,6 +422,19 @@
     },
     {
      "pos": 9,
+     "team": "Mardin 1969",
+     "p": 19,
+     "w": 7,
+     "d": 6,
+     "l": 6,
+     "gf": 22,
+     "ga": 21,
+     "pts": 27,
+     "tid": 6533,
+     "form": "LLLDD"
+    },
+    {
+     "pos": 10,
      "team": "Fatih Karagümrük",
      "p": 19,
      "w": 7,
@@ -432,19 +445,6 @@
      "pts": 26,
      "tid": 3589,
      "form": "DLWWL"
-    },
-    {
-     "pos": 10,
-     "team": "Mardin 1969",
-     "p": 18,
-     "w": 7,
-     "d": 5,
-     "l": 6,
-     "gf": 21,
-     "ga": 20,
-     "pts": 26,
-     "tid": 6533,
-     "form": "DLLLD"
     },
     {
      "pos": 11,
@@ -474,29 +474,29 @@
     },
     {
      "pos": 13,
-     "team": "Sarıyer",
-     "p": 18,
+     "team": "Manisa FK",
+     "p": 19,
      "w": 5,
      "d": 6,
-     "l": 7,
-     "gf": 18,
-     "ga": 25,
+     "l": 8,
+     "gf": 32,
+     "ga": 30,
      "pts": 21,
-     "tid": 3605,
-     "form": "DLWLD"
+     "tid": 3597,
+     "form": "WDDLW"
     },
     {
      "pos": 14,
-     "team": "Manisa FK",
-     "p": 18,
-     "w": 4,
+     "team": "Sarıyer",
+     "p": 19,
+     "w": 5,
      "d": 6,
      "l": 8,
-     "gf": 26,
-     "ga": 28,
-     "pts": 18,
-     "tid": 3597,
-     "form": "LWDDL"
+     "gf": 20,
+     "ga": 31,
+     "pts": 21,
+     "tid": 3605,
+     "form": "LWLDL"
     },
     {
      "pos": 15,
@@ -514,15 +514,15 @@
     {
      "pos": 16,
      "team": "Pendikspor",
-     "p": 18,
+     "p": 19,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 9,
-     "gf": 19,
-     "ga": 30,
-     "pts": 17,
+     "gf": 20,
+     "ga": 31,
+     "pts": 18,
      "tid": 3601,
-     "form": "LLWLL"
+     "form": "LWLLD"
     },
     {
      "pos": 17,
@@ -578,7 +578,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "2-lig",
@@ -1111,7 +1111,7 @@
    "groups": [
     {
      "name": "Group 1",
-     "updated": "2026-12-20T00:00:00.000Z",
+     "updated": "2026-12-21T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1351,7 +1351,7 @@
     },
     {
      "name": "Group 2",
-     "updated": "2026-12-20T00:00:00.000Z",
+     "updated": "2026-12-21T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1591,7 +1591,7 @@
     },
     {
      "name": "Group 3",
-     "updated": "2026-12-20T00:00:00.000Z",
+     "updated": "2026-12-21T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -1830,7 +1830,7 @@
      ]
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   }
  ]
 }

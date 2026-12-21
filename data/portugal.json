@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-21T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -55,6 +55,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "Benfica",
+     "p": 15,
+     "w": 13,
+     "d": 1,
+     "l": 1,
+     "gf": 46,
+     "ga": 14,
+     "pts": 40,
+     "tid": 211,
+     "form": "WWWWW"
+    },
+    {
+     "pos": 2,
      "team": "FC Porto",
      "p": 14,
      "w": 13,
@@ -65,19 +78,6 @@
      "pts": 40,
      "tid": 212,
      "form": "WWWDW"
-    },
-    {
-     "pos": 2,
-     "team": "Benfica",
-     "p": 14,
-     "w": 12,
-     "d": 1,
-     "l": 1,
-     "gf": 41,
-     "ga": 12,
-     "pts": 37,
-     "tid": 211,
-     "form": "WWWWW"
     },
     {
      "pos": 3,
@@ -238,15 +238,15 @@
     {
      "pos": 15,
      "team": "Rio Ave",
-     "p": 14,
+     "p": 15,
      "w": 3,
      "d": 3,
-     "l": 8,
-     "gf": 13,
-     "ga": 27,
+     "l": 9,
+     "gf": 15,
+     "ga": 32,
      "pts": 12,
      "tid": 226,
-     "form": "LLDDW"
+     "form": "LDDWL"
     },
     {
      "pos": 16,
@@ -288,7 +288,7 @@
      "form": "LLLDW"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",

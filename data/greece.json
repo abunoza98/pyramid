@@ -4,7 +4,7 @@
  "adjective": "Greek",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-21T00:00:00.000Z",
  "belowNote": "Gamma Ethniki group winners come up",
  "leagues": [
   {
@@ -251,6 +251,19 @@
     },
     {
      "pos": 2,
+     "team": "Panionios",
+     "p": 16,
+     "w": 9,
+     "d": 4,
+     "l": 3,
+     "gf": 22,
+     "ga": 11,
+     "pts": 31,
+     "tid": 622,
+     "form": "DWDWW"
+    },
+    {
+     "pos": 3,
      "team": "Panserraikos",
      "p": 16,
      "w": 9,
@@ -263,7 +276,7 @@
      "form": "WWWDD"
     },
     {
-     "pos": 3,
+     "pos": 4,
      "team": "Larisa",
      "p": 16,
      "w": 8,
@@ -276,7 +289,7 @@
      "form": "WLDWW"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Kallithea",
      "p": 16,
      "w": 8,
@@ -289,7 +302,7 @@
      "form": "DWDWL"
     },
     {
-     "pos": 5,
+     "pos": 6,
      "team": "Ellas Syros",
      "p": 16,
      "w": 8,
@@ -300,19 +313,6 @@
      "pts": 28,
      "tid": 22244,
      "form": "LWWLW"
-    },
-    {
-     "pos": 6,
-     "team": "Panionios",
-     "p": 15,
-     "w": 8,
-     "d": 4,
-     "l": 3,
-     "gf": 20,
-     "ga": 11,
-     "pts": 28,
-     "tid": 622,
-     "form": "WDWDW"
     },
     {
      "pos": 7,
@@ -330,28 +330,28 @@
     {
      "pos": 8,
      "team": "Panthrakikos",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 6,
+     "d": 7,
      "l": 4,
-     "gf": 17,
-     "ga": 16,
-     "pts": 21,
+     "gf": 18,
+     "ga": 17,
+     "pts": 22,
      "tid": 2090,
-     "form": "LDWWD"
+     "form": "DWWDD"
     },
     {
      "pos": 9,
      "team": "Asteras Tripolis II",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 5,
-     "l": 5,
+     "l": 6,
      "gf": 18,
-     "ga": 15,
+     "ga": 17,
      "pts": 20,
      "tid": 25017,
-     "form": "WLWLD"
+     "form": "LWLDL"
     },
     {
      "pos": 10,
@@ -408,15 +408,15 @@
     {
      "pos": 14,
      "team": "Pyrgos 1968",
-     "p": 15,
+     "p": 16,
      "w": 2,
-     "d": 5,
+     "d": 6,
      "l": 8,
-     "gf": 13,
-     "ga": 24,
-     "pts": 11,
+     "gf": 14,
+     "ga": 25,
+     "pts": 12,
      "tid": 26587,
-     "form": "LDLDL"
+     "form": "DLDLD"
     },
     {
      "pos": 15,
@@ -445,7 +445,7 @@
      "form": "LLLDD"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   }
  ]
 }
