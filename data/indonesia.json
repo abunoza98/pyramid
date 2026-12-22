@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-21T00:00:00.000Z",
+ "updated": "2026-12-22T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -36,15 +36,15 @@
     {
      "pos": 1,
      "team": "Dewa United",
-     "p": 15,
+     "p": 16,
      "w": 10,
-     "d": 3,
+     "d": 4,
      "l": 2,
-     "gf": 31,
-     "ga": 15,
-     "pts": 33,
+     "gf": 32,
+     "ga": 16,
+     "pts": 34,
      "tid": 17902,
-     "form": "WDWWW"
+     "form": "DWWWD"
     },
     {
      "pos": 2,
@@ -88,15 +88,15 @@
     {
      "pos": 5,
      "team": "Bali United",
-     "p": 15,
+     "p": 16,
      "w": 8,
-     "d": 2,
+     "d": 3,
      "l": 5,
-     "gf": 35,
-     "ga": 19,
-     "pts": 26,
+     "gf": 36,
+     "ga": 20,
+     "pts": 27,
      "tid": 2448,
-     "form": "WDLLW"
+     "form": "DLLWD"
     },
     {
      "pos": 6,
@@ -127,16 +127,16 @@
     {
      "pos": 8,
      "team": "Java United",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 5,
+     "d": 6,
      "l": 4,
-     "gf": 22,
-     "ga": 17,
-     "pts": 21,
+     "gf": 25,
+     "ga": 20,
+     "pts": 22,
      "ded": 2,
      "tid": 22409,
-     "form": "DWWLL"
+     "form": "WWLLD"
     },
     {
      "pos": 9,
@@ -179,6 +179,19 @@
     },
     {
      "pos": 12,
+     "team": "PSIM Yogyakarta",
+     "p": 16,
+     "w": 5,
+     "d": 3,
+     "l": 8,
+     "gf": 19,
+     "ga": 23,
+     "pts": 18,
+     "tid": 4235,
+     "form": "LWWLW"
+    },
+    {
+     "pos": 13,
      "team": "Arema FC",
      "p": 15,
      "w": 5,
@@ -191,7 +204,7 @@
      "form": "WWLLL"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "Isenmulang Kalteng",
      "p": 16,
      "w": 5,
@@ -205,30 +218,17 @@
      "form": "LWWLD"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Garudayaksa",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 2,
-     "l": 8,
-     "gf": 17,
-     "ga": 33,
+     "l": 9,
+     "gf": 18,
+     "ga": 36,
      "pts": 17,
      "tid": 26645,
-     "form": "LLLLW"
-    },
-    {
-     "pos": 15,
-     "team": "PSIM Yogyakarta",
-     "p": 15,
-     "w": 4,
-     "d": 3,
-     "l": 8,
-     "gf": 16,
-     "ga": 22,
-     "pts": 15,
-     "tid": 4235,
-     "form": "WLWWL"
+     "form": "LLLWL"
     },
     {
      "pos": 16,
@@ -246,15 +246,15 @@
     {
      "pos": 17,
      "team": "PSS Sleman",
-     "p": 15,
+     "p": 16,
      "w": 3,
-     "d": 2,
+     "d": 3,
      "l": 10,
-     "gf": 22,
-     "ga": 33,
-     "pts": 11,
+     "gf": 25,
+     "ga": 36,
+     "pts": 12,
      "tid": 3882,
-     "form": "LWLLW"
+     "form": "WLLWD"
     },
     {
      "pos": 18,
@@ -270,7 +270,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-22T00:00:00.000Z"
   }
  ]
 }
