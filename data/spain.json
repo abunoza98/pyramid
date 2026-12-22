@@ -4,7 +4,7 @@
  "adjective": "Spanish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-21T00:00:00.000Z",
  "belowNote": "Promoted clubs from Segunda Federación come up",
  "leagues": [
   {
@@ -83,15 +83,15 @@
     {
      "pos": 4,
      "team": "Real Betis",
-     "p": 16,
+     "p": 17,
      "w": 9,
      "d": 4,
-     "l": 3,
-     "gf": 28,
-     "ga": 23,
+     "l": 4,
+     "gf": 29,
+     "ga": 25,
      "pts": 31,
      "tid": 543,
-     "form": "WDLWD"
+     "form": "DLWDL"
     },
     {
      "pos": 5,
@@ -108,6 +108,19 @@
     },
     {
      "pos": 6,
+     "team": "Athletic Bilbao",
+     "p": 17,
+     "w": 7,
+     "d": 6,
+     "l": 4,
+     "gf": 28,
+     "ga": 18,
+     "pts": 27,
+     "tid": 531,
+     "form": "WDWDW"
+    },
+    {
+     "pos": 7,
      "team": "Villarreal",
      "p": 17,
      "w": 8,
@@ -120,7 +133,7 @@
      "form": "LWWWW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Real Sociedad",
      "p": 18,
      "w": 8,
@@ -131,19 +144,6 @@
      "pts": 25,
      "tid": 548,
      "form": "LLLWL"
-    },
-    {
-     "pos": 8,
-     "team": "Athletic Bilbao",
-     "p": 16,
-     "w": 6,
-     "d": 6,
-     "l": 4,
-     "gf": 26,
-     "ga": 17,
-     "pts": 24,
-     "tid": 531,
-     "form": "LWDWD"
     },
     {
      "pos": 9,
@@ -302,7 +302,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "segunda",
@@ -519,6 +519,19 @@
     },
     {
      "pos": 15,
+     "team": "Eldense",
+     "p": 19,
+     "w": 7,
+     "d": 3,
+     "l": 9,
+     "gf": 23,
+     "ga": 27,
+     "pts": 24,
+     "tid": 9692,
+     "form": "LWDLW"
+    },
+    {
+     "pos": 16,
      "team": "Andorra",
      "p": 19,
      "w": 7,
@@ -529,19 +542,6 @@
      "pts": 23,
      "tid": 8157,
      "form": "LWWWW"
-    },
-    {
-     "pos": 16,
-     "team": "Eldense",
-     "p": 18,
-     "w": 6,
-     "d": 3,
-     "l": 9,
-     "gf": 20,
-     "ga": 26,
-     "pts": 21,
-     "tid": 9692,
-     "form": "WLWDL"
     },
     {
      "pos": 17,
@@ -585,15 +585,15 @@
     {
      "pos": 20,
      "team": "Celta Fortuna",
-     "p": 18,
+     "p": 19,
      "w": 3,
      "d": 7,
-     "l": 8,
-     "gf": 23,
-     "ga": 31,
+     "l": 9,
+     "gf": 24,
+     "ga": 34,
      "pts": 16,
      "tid": 9571,
-     "form": "LDDLD"
+     "form": "DDLDL"
     },
     {
      "pos": 21,
@@ -622,7 +622,7 @@
      "form": "LLDDL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "primera-federacion",

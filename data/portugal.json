@@ -55,6 +55,19 @@
    "rows": [
     {
      "pos": 1,
+     "team": "FC Porto",
+     "p": 15,
+     "w": 14,
+     "d": 1,
+     "l": 0,
+     "gf": 38,
+     "ga": 12,
+     "pts": 43,
+     "tid": 212,
+     "form": "WWDWW"
+    },
+    {
+     "pos": 2,
      "team": "Benfica",
      "p": 15,
      "w": 13,
@@ -65,19 +78,6 @@
      "pts": 40,
      "tid": 211,
      "form": "WWWWW"
-    },
-    {
-     "pos": 2,
-     "team": "FC Porto",
-     "p": 14,
-     "w": 13,
-     "d": 1,
-     "l": 0,
-     "gf": 34,
-     "ga": 9,
-     "pts": 40,
-     "tid": 212,
-     "form": "WWWDW"
     },
     {
      "pos": 3,
@@ -173,15 +173,15 @@
     {
      "pos": 10,
      "team": "Famalicão",
-     "p": 14,
+     "p": 15,
      "w": 4,
      "d": 5,
-     "l": 5,
-     "gf": 20,
-     "ga": 21,
+     "l": 6,
+     "gf": 23,
+     "ga": 25,
      "pts": 17,
      "tid": 242,
-     "form": "LWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 11,

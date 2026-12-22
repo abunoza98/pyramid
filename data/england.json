@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-21T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -115,6 +115,19 @@
     },
     {
      "pos": 7,
+     "team": "Aston Villa",
+     "p": 16,
+     "w": 6,
+     "d": 7,
+     "l": 3,
+     "gf": 29,
+     "ga": 23,
+     "pts": 25,
+     "tid": 66,
+     "form": "DWDWW"
+    },
+    {
+     "pos": 8,
      "team": "Newcastle United",
      "p": 16,
      "w": 7,
@@ -127,7 +140,7 @@
      "form": "WWLWW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Hull City",
      "p": 16,
      "w": 6,
@@ -140,20 +153,20 @@
      "form": "WDWWL"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Chelsea",
-     "p": 15,
+     "p": 16,
      "w": 7,
      "d": 2,
-     "l": 6,
+     "l": 7,
      "gf": 30,
-     "ga": 27,
+     "ga": 29,
      "pts": 23,
      "tid": 49,
-     "form": "LLWWD"
+     "form": "LWWDL"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "AFC Bournemouth",
      "p": 16,
      "w": 6,
@@ -164,19 +177,6 @@
      "pts": 23,
      "tid": 35,
      "form": "WDLLD"
-    },
-    {
-     "pos": 11,
-     "team": "Aston Villa",
-     "p": 15,
-     "w": 5,
-     "d": 7,
-     "l": 3,
-     "gf": 27,
-     "ga": 23,
-     "pts": 22,
-     "tid": 66,
-     "form": "DDWDW"
     },
     {
      "pos": 12,
@@ -296,7 +296,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -988,7 +988,7 @@
      "form": "LDDDL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1727,7 +1727,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-19T00:00:00.000Z",
+     "updated": "2026-12-20T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2362,7 +2362,7 @@
      ]
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-20T00:00:00.000Z"
   }
  ]
 }
