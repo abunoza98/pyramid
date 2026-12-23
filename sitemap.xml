@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://footballpyramids.com/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/france/</loc><lastmod>2026-12-15</lastmod><changefreq>hourly</changefreq></url>
@@ -9,7 +9,7 @@
   <url><loc>https://footballpyramids.com/belgium/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/croatia/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/netherlands/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/portugal/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/portugal/</loc><lastmod>2026-12-22</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/switzerland/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
@@ -619,9 +619,9 @@
   <url><loc>https://footballpyramids.com/portugal/club/benfica/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/sporting-cp/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/santa-clara/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/portugal/club/braga/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/gil-vicente/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/arouca/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/portugal/club/braga/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/academico-de-viseu/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/alverca/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/famalicao/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
@@ -634,8 +634,8 @@
   <url><loc>https://footballpyramids.com/portugal/club/maritimo/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/estoril/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/lusitania-lourosa/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/portugal/club/benfica-b/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/sporting-cp-b/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/portugal/club/benfica-b/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/penafiel/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/academica/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/club/tondela/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
@@ -1709,7 +1709,7 @@
   <url><loc>https://footballpyramids.com/australia/australian-championship/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/us-open-cup/</loc><lastmod>2026-11-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/mls-cup-playoffs/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/france/races/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq></url>
@@ -1717,7 +1717,7 @@
   <url><loc>https://footballpyramids.com/belgium/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/croatia/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/netherlands/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/portugal/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/portugal/races/</loc><lastmod>2026-12-22</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/switzerland/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>

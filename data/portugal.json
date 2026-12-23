@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-21T00:00:00.000Z",
+ "updated": "2026-12-22T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -82,15 +82,15 @@
     {
      "pos": 3,
      "team": "Sporting CP",
-     "p": 14,
-     "w": 9,
+     "p": 15,
+     "w": 10,
      "d": 3,
      "l": 2,
-     "gf": 31,
-     "ga": 15,
-     "pts": 30,
+     "gf": 34,
+     "ga": 16,
+     "pts": 33,
      "tid": 228,
-     "form": "WWLWW"
+     "form": "WLWWW"
     },
     {
      "pos": 4,
@@ -107,6 +107,19 @@
     },
     {
      "pos": 5,
+     "team": "Braga",
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 22,
+     "ga": 19,
+     "pts": 24,
+     "tid": 217,
+     "form": "WDWLW"
+    },
+    {
+     "pos": 6,
      "team": "Gil Vicente",
      "p": 15,
      "w": 7,
@@ -119,7 +132,7 @@
      "form": "WWLLW"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Arouca",
      "p": 15,
      "w": 6,
@@ -132,30 +145,17 @@
      "form": "LDLDD"
     },
     {
-     "pos": 7,
-     "team": "Braga",
-     "p": 14,
-     "w": 6,
-     "d": 3,
-     "l": 5,
-     "gf": 19,
-     "ga": 17,
-     "pts": 21,
-     "tid": 217,
-     "form": "WWDWL"
-    },
-    {
      "pos": 8,
      "team": "Académico de Viseu",
-     "p": 14,
+     "p": 15,
      "w": 6,
      "d": 3,
-     "l": 5,
-     "gf": 18,
-     "ga": 19,
+     "l": 6,
+     "gf": 20,
+     "ga": 22,
      "pts": 21,
      "tid": 238,
-     "form": "WLLLD"
+     "form": "LLLDL"
     },
     {
      "pos": 9,
@@ -277,18 +277,18 @@
     {
      "pos": 18,
      "team": "Estoril",
-     "p": 13,
+     "p": 14,
      "w": 1,
      "d": 3,
-     "l": 9,
-     "gf": 8,
-     "ga": 23,
+     "l": 10,
+     "gf": 9,
+     "ga": 26,
      "pts": 6,
      "tid": 230,
-     "form": "LLLDW"
+     "form": "LLDWL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-22T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -342,6 +342,19 @@
     },
     {
      "pos": 2,
+     "team": "Sporting CP B",
+     "p": 15,
+     "w": 9,
+     "d": 2,
+     "l": 4,
+     "gf": 25,
+     "ga": 17,
+     "pts": 29,
+     "tid": 761,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 3,
      "team": "Benfica B",
      "p": 14,
      "w": 8,
@@ -352,19 +365,6 @@
      "pts": 28,
      "tid": 229,
      "form": "WDWDW"
-    },
-    {
-     "pos": 3,
-     "team": "Sporting CP B",
-     "p": 14,
-     "w": 8,
-     "d": 2,
-     "l": 4,
-     "gf": 23,
-     "ga": 16,
-     "pts": 26,
-     "tid": 761,
-     "form": "DWDLL"
     },
     {
      "pos": 4,
@@ -538,15 +538,15 @@
     {
      "pos": 17,
      "team": "FC Porto B",
-     "p": 13,
+     "p": 14,
      "w": 3,
      "d": 3,
-     "l": 7,
-     "gf": 14,
-     "ga": 24,
+     "l": 8,
+     "gf": 15,
+     "ga": 26,
      "pts": 12,
      "tid": 243,
-     "form": "LLDLW"
+     "form": "LDLWL"
     },
     {
      "pos": 18,
@@ -562,7 +562,7 @@
      "form": "DLWDD"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-22T00:00:00.000Z"
   }
  ]
 }
