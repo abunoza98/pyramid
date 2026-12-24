@@ -288,7 +288,7 @@
      "form": "LLDWL"
     }
    ],
-   "updated": "2026-12-22T00:00:00.000Z"
+   "updated": "2026-12-23T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -342,6 +342,19 @@
     },
     {
      "pos": 2,
+     "team": "Benfica B",
+     "p": 15,
+     "w": 8,
+     "d": 5,
+     "l": 2,
+     "gf": 23,
+     "ga": 14,
+     "pts": 29,
+     "tid": 229,
+     "form": "DWDWD"
+    },
+    {
+     "pos": 3,
      "team": "Sporting CP B",
      "p": 15,
      "w": 9,
@@ -352,19 +365,6 @@
      "pts": 29,
      "tid": 761,
      "form": "WDLLW"
-    },
-    {
-     "pos": 3,
-     "team": "Benfica B",
-     "p": 14,
-     "w": 8,
-     "d": 4,
-     "l": 2,
-     "gf": 21,
-     "ga": 12,
-     "pts": 28,
-     "tid": 229,
-     "form": "WDWDW"
     },
     {
      "pos": 4,
@@ -394,6 +394,19 @@
     },
     {
      "pos": 6,
+     "team": "Tondela",
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 19,
+     "pts": 22,
+     "tid": 218,
+     "form": "WDDLD"
+    },
+    {
+     "pos": 7,
      "team": "Portimonense",
      "p": 15,
      "w": 6,
@@ -404,19 +417,6 @@
      "pts": 22,
      "tid": 216,
      "form": "DWDLW"
-    },
-    {
-     "pos": 7,
-     "team": "Tondela",
-     "p": 14,
-     "w": 6,
-     "d": 3,
-     "l": 5,
-     "gf": 17,
-     "ga": 17,
-     "pts": 21,
-     "tid": 218,
-     "form": "DWDDL"
     },
     {
      "pos": 8,
