@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-23T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -189,7 +189,7 @@
      "form": "WLWWL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-21T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -281,15 +281,15 @@
     {
      "pos": 5,
      "team": "Inverness Caledonian Thistle",
-     "p": 19,
-     "w": 7,
+     "p": 20,
+     "w": 8,
      "d": 6,
      "l": 6,
-     "gf": 26,
+     "gf": 27,
      "ga": 23,
-     "pts": 27,
+     "pts": 30,
      "tid": 903,
-     "form": "LDWWL"
+     "form": "DWWLW"
     },
     {
      "pos": 6,
@@ -306,42 +306,42 @@
     },
     {
      "pos": 7,
-     "team": "Arbroath",
+     "team": "Ayr United",
      "p": 19,
      "w": 7,
-     "d": 2,
-     "l": 10,
-     "gf": 18,
-     "ga": 30,
-     "pts": 23,
-     "tid": 4249,
-     "form": "WLWLW"
+     "d": 4,
+     "l": 8,
+     "gf": 21,
+     "ga": 22,
+     "pts": 25,
+     "tid": 1387,
+     "form": "DLWLW"
     },
     {
      "pos": 8,
-     "team": "Ayr United",
-     "p": 18,
-     "w": 6,
-     "d": 4,
-     "l": 8,
-     "gf": 20,
-     "ga": 22,
-     "pts": 22,
-     "tid": 1387,
-     "form": "WDLWL"
+     "team": "Arbroath",
+     "p": 20,
+     "w": 7,
+     "d": 2,
+     "l": 11,
+     "gf": 18,
+     "ga": 31,
+     "pts": 23,
+     "tid": 4249,
+     "form": "LWLWL"
     },
     {
      "pos": 9,
      "team": "Greenock Morton",
-     "p": 18,
+     "p": 19,
      "w": 5,
      "d": 1,
-     "l": 12,
+     "l": 13,
      "gf": 20,
-     "ga": 31,
+     "ga": 32,
      "pts": 16,
      "tid": 1383,
-     "form": "LLWLL"
+     "form": "LWLLL"
     },
     {
      "pos": 10,
@@ -357,7 +357,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-23T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -397,15 +397,15 @@
     {
      "pos": 1,
      "team": "Ross County",
-     "p": 19,
+     "p": 20,
      "w": 17,
-     "d": 2,
+     "d": 3,
      "l": 0,
      "gf": 63,
      "ga": 13,
-     "pts": 53,
+     "pts": 54,
      "tid": 902,
-     "form": "WWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 2,
@@ -448,6 +448,19 @@
     },
     {
      "pos": 5,
+     "team": "Montrose",
+     "p": 20,
+     "w": 6,
+     "d": 5,
+     "l": 9,
+     "gf": 21,
+     "ga": 35,
+     "pts": 23,
+     "tid": 4251,
+     "form": "DDLLD"
+    },
+    {
+     "pos": 6,
      "team": "Cove Rangers",
      "p": 19,
      "w": 6,
@@ -460,20 +473,20 @@
      "form": "LWDLW"
     },
     {
-     "pos": 6,
-     "team": "Montrose",
-     "p": 19,
-     "w": 6,
-     "d": 4,
+     "pos": 7,
+     "team": "East Fife",
+     "p": 20,
+     "w": 5,
+     "d": 6,
      "l": 9,
-     "gf": 21,
-     "ga": 35,
-     "pts": 22,
-     "tid": 4251,
-     "form": "LDDLL"
+     "gf": 15,
+     "ga": 28,
+     "pts": 21,
+     "tid": 6764,
+     "form": "LLLLW"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Peterhead",
      "p": 19,
      "w": 6,
@@ -484,19 +497,6 @@
      "pts": 20,
      "tid": 6777,
      "form": "LWLDW"
-    },
-    {
-     "pos": 8,
-     "team": "East Fife",
-     "p": 19,
-     "w": 4,
-     "d": 6,
-     "l": 9,
-     "gf": 14,
-     "ga": 28,
-     "pts": 18,
-     "tid": 6764,
-     "form": "WLLLL"
     },
     {
      "pos": 9,
@@ -514,18 +514,18 @@
     {
      "pos": 10,
      "team": "Alloa Athletic",
-     "p": 19,
+     "p": 20,
      "w": 3,
      "d": 4,
-     "l": 12,
+     "l": 13,
      "gf": 20,
-     "ga": 34,
+     "ga": 35,
      "pts": 13,
      "tid": 1391,
-     "form": "LDLLL"
+     "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-23T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -574,28 +574,28 @@
     {
      "pos": 2,
      "team": "Stranraer",
-     "p": 17,
+     "p": 18,
      "w": 12,
      "d": 3,
-     "l": 2,
-     "gf": 37,
-     "ga": 9,
+     "l": 3,
+     "gf": 39,
+     "ga": 13,
      "pts": 39,
      "tid": 6785,
-     "form": "WWWWW"
+     "form": "WWWWL"
     },
     {
      "pos": 3,
      "team": "Elgin City",
-     "p": 18,
+     "p": 19,
      "w": 7,
      "d": 5,
-     "l": 6,
+     "l": 7,
      "gf": 35,
-     "ga": 29,
+     "ga": 33,
      "pts": 26,
      "tid": 6767,
-     "form": "LLWDD"
+     "form": "LWDDL"
     },
     {
      "pos": 4,
@@ -652,6 +652,32 @@
     },
     {
      "pos": 8,
+     "team": "Annan Athletic",
+     "p": 19,
+     "w": 6,
+     "d": 1,
+     "l": 12,
+     "gf": 28,
+     "ga": 34,
+     "pts": 19,
+     "tid": 6757,
+     "form": "DLLWW"
+    },
+    {
+     "pos": 9,
+     "team": "Forfar Athletic",
+     "p": 18,
+     "w": 5,
+     "d": 4,
+     "l": 9,
+     "gf": 23,
+     "ga": 34,
+     "pts": 19,
+     "tid": 4250,
+     "form": "WDLLW"
+    },
+    {
+     "pos": 10,
      "team": "Stirling Albion",
      "p": 18,
      "w": 5,
@@ -662,35 +688,9 @@
      "pts": 18,
      "tid": 4669,
      "form": "WLLLL"
-    },
-    {
-     "pos": 9,
-     "team": "Annan Athletic",
-     "p": 18,
-     "w": 5,
-     "d": 1,
-     "l": 12,
-     "gf": 24,
-     "ga": 32,
-     "pts": 16,
-     "tid": 6757,
-     "form": "WDLLW"
-    },
-    {
-     "pos": 10,
-     "team": "Forfar Athletic",
-     "p": 17,
-     "w": 4,
-     "d": 4,
-     "l": 9,
-     "gf": 19,
-     "ga": 34,
-     "pts": 16,
-     "tid": 4250,
-     "form": "DWDLL"
     }
    ],
-   "updated": "2026-12-19T00:00:00.000Z"
+   "updated": "2026-12-23T00:00:00.000Z"
   }
  ]
 }
