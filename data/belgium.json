@@ -163,6 +163,19 @@
     },
     {
      "pos": 9,
+     "team": "Cercle Brugge",
+     "p": 16,
+     "w": 5,
+     "d": 4,
+     "l": 7,
+     "gf": 22,
+     "ga": 29,
+     "pts": 19,
+     "tid": 741,
+     "form": "WWLDW"
+    },
+    {
+     "pos": 10,
      "team": "SK Beveren",
      "p": 15,
      "w": 5,
@@ -175,7 +188,20 @@
      "form": "LWDWD"
     },
     {
-     "pos": 10,
+     "pos": 11,
+     "team": "Westerlo",
+     "p": 16,
+     "w": 5,
+     "d": 3,
+     "l": 8,
+     "gf": 30,
+     "ga": 37,
+     "pts": 18,
+     "tid": 261,
+     "form": "LLLWD"
+    },
+    {
+     "pos": 12,
      "team": "Lommel United",
      "p": 15,
      "w": 4,
@@ -188,20 +214,7 @@
      "form": "DLLDD"
     },
     {
-     "pos": 11,
-     "team": "Westerlo",
-     "p": 15,
-     "w": 5,
-     "d": 2,
-     "l": 8,
-     "gf": 30,
-     "ga": 37,
-     "pts": 17,
-     "tid": 261,
-     "form": "LLLLW"
-    },
-    {
-     "pos": 12,
+     "pos": 13,
      "team": "Sint-Truiden",
      "p": 15,
      "w": 4,
@@ -214,20 +227,20 @@
      "form": "WDDDW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "OH Leuven",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 7,
      "gf": 16,
      "ga": 21,
-     "pts": 16,
+     "pts": 17,
      "tid": 260,
-     "form": "WLDWL"
+     "form": "LDWLD"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Antwerp",
      "p": 15,
      "w": 4,
@@ -238,19 +251,6 @@
      "pts": 16,
      "tid": 740,
      "form": "DDLDW"
-    },
-    {
-     "pos": 15,
-     "team": "Cercle Brugge",
-     "p": 15,
-     "w": 4,
-     "d": 4,
-     "l": 7,
-     "gf": 21,
-     "ga": 29,
-     "pts": 16,
-     "tid": 741,
-     "form": "WWWLD"
     },
     {
      "pos": 16,
@@ -281,15 +281,15 @@
     {
      "pos": 18,
      "team": "Kortrijk",
-     "p": 15,
+     "p": 16,
      "w": 1,
      "d": 3,
-     "l": 11,
+     "l": 12,
      "gf": 8,
-     "ga": 32,
+     "ga": 33,
      "pts": 6,
      "tid": 734,
-     "form": "LLDDL"
+     "form": "LDDLL"
     }
    ],
    "updated": "2026-12-26T00:00:00.000Z"

@@ -4,7 +4,7 @@
  "adjective": "Scottish",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-23T00:00:00.000Z",
+ "updated": "2026-12-26T00:00:00.000Z",
  "belowNote": "The Highland/Lowland League play-off winner can come up",
  "leagues": [
   {
@@ -35,28 +35,28 @@
     {
      "pos": 1,
      "team": "Rangers",
-     "p": 18,
-     "w": 14,
+     "p": 19,
+     "w": 15,
      "d": 3,
      "l": 1,
-     "gf": 37,
-     "ga": 15,
-     "pts": 45,
+     "gf": 41,
+     "ga": 16,
+     "pts": 48,
      "tid": 257,
      "form": "WWWWW"
     },
     {
      "pos": 2,
      "team": "Celtic",
-     "p": 18,
+     "p": 19,
      "w": 14,
-     "d": 1,
+     "d": 2,
      "l": 3,
-     "gf": 44,
-     "ga": 16,
-     "pts": 43,
+     "gf": 45,
+     "ga": 17,
+     "pts": 44,
      "tid": 247,
-     "form": "WLWWW"
+     "form": "LWWWD"
     },
     {
      "pos": 3,
@@ -73,84 +73,97 @@
     },
     {
      "pos": 4,
-     "team": "Falkirk",
+     "team": "Dundee United",
      "p": 19,
-     "w": 7,
-     "d": 6,
+     "w": 8,
+     "d": 5,
      "l": 6,
-     "gf": 26,
-     "ga": 21,
-     "pts": 27,
-     "tid": 1389,
-     "form": "LDLDD"
+     "gf": 27,
+     "ga": 30,
+     "pts": 29,
+     "tid": 1386,
+     "form": "LWLWW"
     },
     {
      "pos": 5,
-     "team": "Dundee United",
-     "p": 18,
+     "team": "Falkirk",
+     "p": 20,
      "w": 7,
-     "d": 5,
-     "l": 6,
+     "d": 6,
+     "l": 7,
      "gf": 26,
-     "ga": 30,
-     "pts": 26,
-     "tid": 1386,
-     "form": "LLWLW"
+     "ga": 22,
+     "pts": 27,
+     "tid": 1389,
+     "form": "DLDDL"
     },
     {
      "pos": 6,
-     "team": "St Johnstone",
-     "p": 18,
-     "w": 5,
-     "d": 6,
-     "l": 7,
-     "gf": 29,
-     "ga": 35,
-     "pts": 21,
-     "tid": 258,
-     "form": "LWLLD"
+     "team": "Dundee",
+     "p": 20,
+     "w": 7,
+     "d": 2,
+     "l": 11,
+     "gf": 25,
+     "ga": 37,
+     "pts": 23,
+     "tid": 253,
+     "form": "LWLLW"
     },
     {
      "pos": 7,
-     "team": "St Mirren",
-     "p": 19,
-     "w": 6,
-     "d": 3,
-     "l": 10,
-     "gf": 22,
-     "ga": 38,
+     "team": "Motherwell",
+     "p": 20,
+     "w": 5,
+     "d": 6,
+     "l": 9,
+     "gf": 23,
+     "ga": 29,
      "pts": 21,
-     "tid": 251,
-     "form": "LWLWD"
+     "tid": 256,
+     "form": "DLLWD"
     },
     {
      "pos": 8,
-     "team": "Motherwell",
+     "team": "St Johnstone",
      "p": 19,
      "w": 5,
-     "d": 5,
-     "l": 9,
-     "gf": 22,
-     "ga": 28,
-     "pts": 20,
-     "tid": 256,
-     "form": "WDLLW"
+     "d": 6,
+     "l": 8,
+     "gf": 31,
+     "ga": 38,
+     "pts": 21,
+     "tid": 258,
+     "form": "WLLDL"
     },
     {
      "pos": 9,
-     "team": "Dundee",
-     "p": 19,
+     "team": "Aberdeen",
+     "p": 20,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 11,
-     "gf": 22,
-     "ga": 35,
-     "pts": 20,
-     "tid": 253,
-     "form": "LLWLL"
+     "gf": 25,
+     "ga": 34,
+     "pts": 21,
+     "tid": 252,
+     "form": "LLDLW"
     },
     {
      "pos": 10,
+     "team": "St Mirren",
+     "p": 20,
+     "w": 6,
+     "d": 3,
+     "l": 11,
+     "gf": 24,
+     "ga": 41,
+     "pts": 21,
+     "tid": 251,
+     "form": "WLWDL"
+    },
+    {
+     "pos": 11,
      "team": "Hibernian",
      "p": 18,
      "w": 5,
@@ -163,33 +176,20 @@
      "form": "WLWLD"
     },
     {
-     "pos": 11,
-     "team": "Aberdeen",
-     "p": 19,
-     "w": 5,
-     "d": 3,
-     "l": 11,
-     "gf": 22,
-     "ga": 32,
-     "pts": 18,
-     "tid": 252,
-     "form": "WLLDL"
-    },
-    {
      "pos": 12,
      "team": "Kilmarnock",
-     "p": 19,
+     "p": 20,
      "w": 5,
      "d": 3,
-     "l": 11,
-     "gf": 24,
-     "ga": 38,
+     "l": 12,
+     "gf": 25,
+     "ga": 42,
      "pts": 18,
      "tid": 250,
-     "form": "WLWWL"
+     "form": "LWWLL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "scottish-championship",
@@ -229,54 +229,54 @@
     {
      "pos": 1,
      "team": "Partick Thistle",
-     "p": 19,
-     "w": 12,
+     "p": 20,
+     "w": 13,
      "d": 5,
      "l": 2,
-     "gf": 30,
-     "ga": 12,
-     "pts": 41,
+     "gf": 33,
+     "ga": 13,
+     "pts": 44,
      "tid": 901,
-     "form": "WWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 2,
      "team": "Dunfermline",
-     "p": 19,
-     "w": 10,
+     "p": 20,
+     "w": 11,
      "d": 8,
      "l": 1,
-     "gf": 26,
+     "gf": 27,
      "ga": 8,
-     "pts": 38,
+     "pts": 41,
      "tid": 1388,
-     "form": "WDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 3,
-     "team": "Stenhousemuir",
-     "p": 19,
+     "team": "Livingston",
+     "p": 20,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 7,
-     "gf": 22,
-     "ga": 25,
-     "pts": 32,
-     "tid": 6784,
-     "form": "WLWLW"
+     "gf": 31,
+     "ga": 20,
+     "pts": 33,
+     "tid": 255,
+     "form": "WWLLW"
     },
     {
      "pos": 4,
-     "team": "Livingston",
-     "p": 19,
-     "w": 9,
-     "d": 3,
-     "l": 7,
-     "gf": 28,
-     "ga": 18,
-     "pts": 30,
-     "tid": 255,
-     "form": "WWWLL"
+     "team": "Stenhousemuir",
+     "p": 20,
+     "w": 10,
+     "d": 2,
+     "l": 8,
+     "gf": 24,
+     "ga": 28,
+     "pts": 32,
+     "tid": 6784,
+     "form": "LWLWL"
     },
     {
      "pos": 5,
@@ -294,15 +294,15 @@
     {
      "pos": 6,
      "team": "Raith Rovers",
-     "p": 19,
+     "p": 20,
      "w": 7,
      "d": 5,
-     "l": 7,
+     "l": 8,
      "gf": 25,
-     "ga": 21,
+     "ga": 22,
      "pts": 26,
      "tid": 1385,
-     "form": "LLLLD"
+     "form": "LLLDL"
     },
     {
      "pos": 7,
@@ -346,18 +346,18 @@
     {
      "pos": 10,
      "team": "Queen's Park",
-     "p": 19,
+     "p": 20,
      "w": 2,
      "d": 2,
-     "l": 15,
-     "gf": 11,
-     "ga": 36,
+     "l": 16,
+     "gf": 12,
+     "ga": 39,
      "pts": 8,
      "tid": 6778,
-     "form": "LLLLD"
+     "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-23T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "scottish-league-one",
@@ -410,44 +410,57 @@
     {
      "pos": 2,
      "team": "Hamilton Academical",
-     "p": 19,
+     "p": 20,
      "w": 12,
-     "d": 5,
+     "d": 6,
      "l": 2,
-     "gf": 35,
-     "ga": 14,
-     "pts": 41,
+     "gf": 36,
+     "ga": 15,
+     "pts": 42,
      "tid": 248,
-     "form": "LWDDW"
+     "form": "WDDWD"
     },
     {
      "pos": 3,
      "team": "East Kilbride",
-     "p": 19,
-     "w": 10,
+     "p": 20,
+     "w": 11,
      "d": 4,
      "l": 5,
-     "gf": 39,
+     "gf": 46,
      "ga": 22,
-     "pts": 34,
+     "pts": 37,
      "tid": 6765,
-     "form": "LDWWW"
+     "form": "DWWWW"
     },
     {
      "pos": 4,
      "team": "Airdrieonians",
-     "p": 19,
+     "p": 20,
      "w": 8,
-     "d": 4,
+     "d": 5,
      "l": 7,
-     "gf": 21,
-     "ga": 23,
-     "pts": 28,
+     "gf": 22,
+     "ga": 24,
+     "pts": 29,
      "tid": 4668,
-     "form": "WWWWL"
+     "form": "WWWLD"
     },
     {
      "pos": 5,
+     "team": "Peterhead",
+     "p": 20,
+     "w": 7,
+     "d": 2,
+     "l": 11,
+     "gf": 19,
+     "ga": 31,
+     "pts": 23,
+     "tid": 6777,
+     "form": "WLDWW"
+    },
+    {
+     "pos": 6,
      "team": "Montrose",
      "p": 20,
      "w": 6,
@@ -460,20 +473,20 @@
      "form": "DDLLD"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Cove Rangers",
-     "p": 19,
+     "p": 20,
      "w": 6,
      "d": 4,
-     "l": 9,
-     "gf": 27,
-     "ga": 27,
+     "l": 10,
+     "gf": 28,
+     "ga": 29,
      "pts": 22,
      "tid": 6763,
-     "form": "LWDLW"
+     "form": "WDLWL"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "East Fife",
      "p": 20,
      "w": 5,
@@ -486,30 +499,17 @@
      "form": "LLLLW"
     },
     {
-     "pos": 8,
-     "team": "Peterhead",
-     "p": 19,
-     "w": 6,
-     "d": 2,
-     "l": 11,
-     "gf": 17,
-     "ga": 30,
-     "pts": 20,
-     "tid": 6777,
-     "form": "LWLDW"
-    },
-    {
      "pos": 9,
      "team": "Queen of the South",
-     "p": 19,
+     "p": 20,
      "w": 4,
      "d": 3,
-     "l": 12,
+     "l": 13,
      "gf": 18,
-     "ga": 49,
+     "ga": 56,
      "pts": 15,
      "tid": 1384,
-     "form": "LLDDL"
+     "form": "LDDLL"
     },
     {
      "pos": 10,
@@ -525,7 +525,7 @@
      "form": "DLLLL"
     }
    ],
-   "updated": "2026-12-23T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "scottish-league-two",
@@ -561,15 +561,15 @@
     {
      "pos": 1,
      "team": "Clyde",
-     "p": 18,
+     "p": 19,
      "w": 12,
-     "d": 4,
+     "d": 5,
      "l": 2,
-     "gf": 51,
-     "ga": 28,
-     "pts": 40,
+     "gf": 52,
+     "ga": 29,
+     "pts": 41,
      "tid": 6762,
-     "form": "WWWDW"
+     "form": "WWDWD"
     },
     {
      "pos": 2,
@@ -586,6 +586,32 @@
     },
     {
      "pos": 3,
+     "team": "Spartans",
+     "p": 19,
+     "w": 8,
+     "d": 4,
+     "l": 7,
+     "gf": 41,
+     "ga": 36,
+     "pts": 28,
+     "tid": 6781,
+     "form": "LWWDW"
+    },
+    {
+     "pos": 4,
+     "team": "Kelty Hearts",
+     "p": 19,
+     "w": 9,
+     "d": 1,
+     "l": 9,
+     "gf": 24,
+     "ga": 32,
+     "pts": 28,
+     "tid": 6773,
+     "form": "WWDLW"
+    },
+    {
+     "pos": 5,
      "team": "Elgin City",
      "p": 19,
      "w": 7,
@@ -598,57 +624,31 @@
      "form": "LWDDL"
     },
     {
-     "pos": 4,
-     "team": "Spartans",
-     "p": 18,
-     "w": 7,
-     "d": 4,
-     "l": 7,
-     "gf": 39,
-     "ga": 35,
-     "pts": 25,
-     "tid": 6781,
-     "form": "LLWWD"
-    },
-    {
-     "pos": 5,
-     "team": "Kelty Hearts",
-     "p": 18,
-     "w": 8,
-     "d": 1,
-     "l": 9,
-     "gf": 23,
-     "ga": 32,
-     "pts": 25,
-     "tid": 6773,
-     "form": "LWWDL"
-    },
-    {
      "pos": 6,
      "team": "Edinburgh City",
-     "p": 18,
+     "p": 19,
      "w": 7,
      "d": 5,
-     "l": 6,
-     "gf": 29,
-     "ga": 32,
+     "l": 7,
+     "gf": 30,
+     "ga": 34,
      "pts": 21,
      "ded": 5,
      "tid": 6766,
-     "form": "LLWWL"
+     "form": "LWWLL"
     },
     {
      "pos": 7,
      "team": "Dumbarton",
-     "p": 18,
+     "p": 19,
      "w": 6,
-     "d": 2,
+     "d": 3,
      "l": 10,
-     "gf": 22,
-     "ga": 33,
-     "pts": 20,
+     "gf": 23,
+     "ga": 34,
+     "pts": 21,
      "tid": 1382,
-     "form": "LLDLW"
+     "form": "LDLWD"
     },
     {
      "pos": 8,
@@ -679,18 +679,18 @@
     {
      "pos": 10,
      "team": "Stirling Albion",
-     "p": 18,
+     "p": 19,
      "w": 5,
      "d": 3,
-     "l": 10,
+     "l": 11,
      "gf": 28,
-     "ga": 43,
+     "ga": 44,
      "pts": 18,
      "tid": 4669,
-     "form": "WLLLL"
+     "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-23T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   }
  ]
 }
