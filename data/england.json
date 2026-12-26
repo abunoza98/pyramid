@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-22T00:00:00.000Z",
+ "updated": "2026-12-25T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -296,7 +296,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-24T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -644,7 +644,7 @@
      "form": "DDLLD"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-25T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LDDDL"
     }
    ],
-   "updated": "2026-12-22T00:00:00.000Z"
+   "updated": "2026-12-25T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1332,7 +1332,7 @@
      "form": "DWLLL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-25T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1685,7 +1685,7 @@
      "form": "WLWDL"
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-22T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1715,7 +1715,8 @@
    "promotionNote": "Each division's champion and play-off winner go up",
    "relegationNote": "21st–24th in each division drop to step 3",
    "notes": [
-    "Play-offs: 2nd and 3rd go straight to the semi-finals; 4th to 7th play quarter-finals first."
+    "Play-offs: 2nd and 3rd go straight to the semi-finals; 4th to 7th play quarter-finals first.",
+    "Ebbsfleet United: 6 points deducted."
    ],
    "history": [
     {
@@ -1727,7 +1728,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-21T00:00:00.000Z",
+     "updated": "2026-12-25T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2045,23 +2046,10 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-21T00:00:00.000Z",
+     "updated": "2026-12-25T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
-       "team": "Ebbsfleet United",
-       "p": 22,
-       "w": 14,
-       "d": 7,
-       "l": 1,
-       "gf": 52,
-       "ga": 16,
-       "pts": 49,
-       "tid": 1840,
-       "form": "DWWWW"
-      },
-      {
-       "pos": 2,
        "team": "Truro City",
        "p": 21,
        "w": 13,
@@ -2072,6 +2060,20 @@
        "pts": 44,
        "tid": 4699,
        "form": "LDWWW"
+      },
+      {
+       "pos": 2,
+       "team": "Ebbsfleet United",
+       "p": 22,
+       "w": 14,
+       "d": 7,
+       "l": 1,
+       "gf": 52,
+       "ga": 16,
+       "pts": 43,
+       "ded": 6,
+       "tid": 1840,
+       "form": "DWWWW"
       },
       {
        "pos": 3,
@@ -2362,7 +2364,7 @@
      ]
     }
    ],
-   "updated": "2026-12-21T00:00:00.000Z"
+   "updated": "2026-12-25T00:00:00.000Z"
   }
  ]
 }
