@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-20T00:00:00.000Z",
+ "updated": "2026-12-26T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -72,15 +72,15 @@
     {
      "pos": 2,
      "team": "Club Brugge",
-     "p": 15,
+     "p": 16,
      "w": 11,
-     "d": 2,
+     "d": 3,
      "l": 2,
-     "gf": 37,
-     "ga": 16,
-     "pts": 35,
+     "gf": 39,
+     "ga": 18,
+     "pts": 36,
      "tid": 569,
-     "form": "DWLWD"
+     "form": "WLWDD"
     },
     {
      "pos": 3,
@@ -98,6 +98,19 @@
     },
     {
      "pos": 4,
+     "team": "Charleroi",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 32,
+     "ga": 23,
+     "pts": 30,
+     "tid": 736,
+     "form": "DDLLD"
+    },
+    {
+     "pos": 5,
      "team": "Gent",
      "p": 15,
      "w": 9,
@@ -108,19 +121,6 @@
      "pts": 29,
      "tid": 631,
      "form": "WLLDL"
-    },
-    {
-     "pos": 5,
-     "team": "Charleroi",
-     "p": 15,
-     "w": 9,
-     "d": 2,
-     "l": 4,
-     "gf": 30,
-     "ga": 21,
-     "pts": 29,
-     "tid": 736,
-     "form": "WDDLL"
     },
     {
      "pos": 6,
@@ -292,7 +292,7 @@
      "form": "LLDDL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",
@@ -528,7 +528,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-20T00:00:00.000Z"
+   "updated": "2026-12-23T00:00:00.000Z"
   }
  ]
 }

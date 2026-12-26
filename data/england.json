@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-25T00:00:00.000Z",
+ "updated": "2026-12-26T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -89,19 +89,32 @@
     },
     {
      "pos": 5,
-     "team": "Leeds United",
-     "p": 16,
+     "team": "Aston Villa",
+     "p": 17,
      "w": 7,
-     "d": 6,
+     "d": 7,
      "l": 3,
-     "gf": 22,
-     "ga": 12,
-     "pts": 27,
-     "tid": 63,
-     "form": "WLWDW"
+     "gf": 31,
+     "ga": 23,
+     "pts": 28,
+     "tid": 66,
+     "form": "WDWWW"
     },
     {
      "pos": 6,
+     "team": "Leeds United",
+     "p": 17,
+     "w": 7,
+     "d": 6,
+     "l": 4,
+     "gf": 22,
+     "ga": 14,
+     "pts": 27,
+     "tid": 63,
+     "form": "LWDWL"
+    },
+    {
+     "pos": 7,
      "team": "Brentford",
      "p": 16,
      "w": 6,
@@ -112,19 +125,6 @@
      "pts": 25,
      "tid": 55,
      "form": "WDDWL"
-    },
-    {
-     "pos": 7,
-     "team": "Aston Villa",
-     "p": 16,
-     "w": 6,
-     "d": 7,
-     "l": 3,
-     "gf": 29,
-     "ga": 23,
-     "pts": 25,
-     "tid": 66,
-     "form": "DWDWW"
     },
     {
      "pos": 8,
@@ -296,7 +296,7 @@
      "form": "LLWLL"
     }
    ],
-   "updated": "2026-12-24T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -333,15 +333,15 @@
     {
      "pos": 1,
      "team": "Middlesbrough",
-     "p": 22,
+     "p": 23,
      "w": 13,
      "d": 6,
-     "l": 3,
+     "l": 4,
      "gf": 41,
-     "ga": 24,
+     "ga": 25,
      "pts": 45,
      "tid": 70,
-     "form": "LDWWW"
+     "form": "DWWWL"
     },
     {
      "pos": 2,
@@ -411,6 +411,19 @@
     },
     {
      "pos": 7,
+     "team": "Sheffield United",
+     "p": 23,
+     "w": 9,
+     "d": 8,
+     "l": 6,
+     "gf": 34,
+     "ga": 26,
+     "pts": 35,
+     "tid": 62,
+     "form": "DDWLW"
+    },
+    {
+     "pos": 8,
      "team": "Swansea City",
      "p": 22,
      "w": 10,
@@ -423,7 +436,7 @@
      "form": "WWLDD"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "West Ham United",
      "p": 22,
      "w": 9,
@@ -436,7 +449,20 @@
      "form": "WDLWW"
     },
     {
-     "pos": 9,
+     "pos": 10,
+     "team": "Bolton Wanderers",
+     "p": 23,
+     "w": 10,
+     "d": 3,
+     "l": 10,
+     "gf": 36,
+     "ga": 41,
+     "pts": 33,
+     "tid": 68,
+     "form": "WWWLW"
+    },
+    {
+     "pos": 11,
      "team": "Norwich City",
      "p": 22,
      "w": 9,
@@ -449,20 +475,7 @@
      "form": "DDDDW"
     },
     {
-     "pos": 10,
-     "team": "Sheffield United",
-     "p": 22,
-     "w": 8,
-     "d": 8,
-     "l": 6,
-     "gf": 33,
-     "ga": 26,
-     "pts": 32,
-     "tid": 62,
-     "form": "DDDWL"
-    },
-    {
-     "pos": 11,
+     "pos": 12,
      "team": "Queens Park Rangers",
      "p": 22,
      "w": 8,
@@ -475,7 +488,7 @@
      "form": "DLLWL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Wrexham",
      "p": 22,
      "w": 8,
@@ -486,19 +499,6 @@
      "pts": 32,
      "tid": 1837,
      "form": "WDWLW"
-    },
-    {
-     "pos": 13,
-     "team": "Bolton Wanderers",
-     "p": 22,
-     "w": 9,
-     "d": 3,
-     "l": 10,
-     "gf": 34,
-     "ga": 40,
-     "pts": 30,
-     "tid": 68,
-     "form": "WWWWL"
     },
     {
      "pos": 14,
@@ -620,15 +620,15 @@
     {
      "pos": 23,
      "team": "Burnley",
-     "p": 22,
+     "p": 23,
      "w": 2,
      "d": 11,
-     "l": 9,
-     "gf": 30,
-     "ga": 43,
+     "l": 10,
+     "gf": 31,
+     "ga": 45,
      "pts": 17,
      "tid": 44,
-     "form": "WDDLD"
+     "form": "DDLDL"
     },
     {
      "pos": 24,
@@ -644,7 +644,7 @@
      "form": "DDLLD"
     }
    ],
-   "updated": "2026-12-25T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LDDDL"
     }
    ],
-   "updated": "2026-12-25T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1332,7 +1332,7 @@
      "form": "DWLLL"
     }
    ],
-   "updated": "2026-12-25T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1728,20 +1728,20 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-25T00:00:00.000Z",
+     "updated": "2026-12-26T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
        "team": "South Shields",
-       "p": 21,
-       "w": 14,
+       "p": 22,
+       "w": 15,
        "d": 3,
        "l": 4,
-       "gf": 43,
+       "gf": 45,
        "ga": 28,
-       "pts": 45,
+       "pts": 48,
        "tid": 7746,
-       "form": "WDWLW"
+       "form": "DWLWW"
       },
       {
        "pos": 2,
@@ -1771,6 +1771,19 @@
       },
       {
        "pos": 4,
+       "team": "Oxford City",
+       "p": 23,
+       "w": 12,
+       "d": 5,
+       "l": 6,
+       "gf": 35,
+       "ga": 20,
+       "pts": 41,
+       "tid": 4684,
+       "form": "LDWWW"
+      },
+      {
+       "pos": 5,
        "team": "Hednesford Town",
        "p": 22,
        "w": 12,
@@ -1781,19 +1794,6 @@
        "pts": 40,
        "tid": 7721,
        "form": "WDLWW"
-      },
-      {
-       "pos": 5,
-       "team": "Oxford City",
-       "p": 22,
-       "w": 11,
-       "d": 5,
-       "l": 6,
-       "gf": 34,
-       "ga": 20,
-       "pts": 38,
-       "tid": 4684,
-       "form": "LLDWW"
       },
       {
        "pos": 6,
@@ -1915,15 +1915,15 @@
       {
        "pos": 15,
        "team": "Brackley Town",
-       "p": 22,
+       "p": 23,
        "w": 8,
        "d": 6,
-       "l": 8,
+       "l": 9,
        "gf": 30,
-       "ga": 38,
+       "ga": 39,
        "pts": 30,
        "tid": 4701,
-       "form": "WWDLW"
+       "form": "WDLWL"
       },
       {
        "pos": 16,
@@ -1954,15 +1954,15 @@
       {
        "pos": 18,
        "team": "Hebburn Town",
-       "p": 21,
+       "p": 22,
        "w": 5,
        "d": 9,
-       "l": 7,
+       "l": 8,
        "gf": 25,
-       "ga": 36,
+       "ga": 38,
        "pts": 24,
        "tid": 8822,
-       "form": "DDDLL"
+       "form": "DDLLL"
       },
       {
        "pos": 19,
@@ -2046,7 +2046,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-25T00:00:00.000Z",
+     "updated": "2026-12-26T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2364,7 +2364,7 @@
      ]
     }
    ],
-   "updated": "2026-12-25T00:00:00.000Z"
+   "updated": "2026-12-26T00:00:00.000Z"
   }
  ]
 }
