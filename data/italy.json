@@ -448,19 +448,45 @@
     },
     {
      "pos": 9,
-     "team": "Pisa",
-     "p": 18,
+     "team": "Cesena",
+     "p": 19,
      "w": 6,
-     "d": 6,
+     "d": 7,
      "l": 6,
-     "gf": 26,
-     "ga": 26,
-     "pts": 24,
-     "tid": 801,
-     "form": "LWLDL"
+     "gf": 23,
+     "ga": 23,
+     "pts": 25,
+     "tid": 509,
+     "form": "LLLLW"
     },
     {
      "pos": 10,
+     "team": "Hellas Verona",
+     "p": 19,
+     "w": 6,
+     "d": 7,
+     "l": 6,
+     "gf": 30,
+     "ga": 26,
+     "pts": 25,
+     "tid": 504,
+     "form": "DWLDW"
+    },
+    {
+     "pos": 11,
+     "team": "Pisa",
+     "p": 19,
+     "w": 6,
+     "d": 6,
+     "l": 7,
+     "gf": 26,
+     "ga": 28,
+     "pts": 24,
+     "tid": 801,
+     "form": "WLDLL"
+    },
+    {
+     "pos": 12,
      "team": "Cremonese",
      "p": 19,
      "w": 5,
@@ -473,7 +499,7 @@
      "form": "DDDDD"
     },
     {
-     "pos": 11,
+     "pos": 13,
      "team": "Arezzo",
      "p": 19,
      "w": 6,
@@ -486,43 +512,17 @@
      "form": "LWWDD"
     },
     {
-     "pos": 12,
+     "pos": 14,
      "team": "Sampdoria",
-     "p": 18,
+     "p": 19,
      "w": 7,
      "d": 2,
-     "l": 9,
-     "gf": 20,
-     "ga": 27,
+     "l": 10,
+     "gf": 22,
+     "ga": 30,
      "pts": 23,
      "tid": 498,
-     "form": "LLWWL"
-    },
-    {
-     "pos": 13,
-     "team": "Cesena",
-     "p": 18,
-     "w": 5,
-     "d": 7,
-     "l": 6,
-     "gf": 21,
-     "ga": 23,
-     "pts": 22,
-     "tid": 509,
-     "form": "DLLLL"
-    },
-    {
-     "pos": 14,
-     "team": "Hellas Verona",
-     "p": 18,
-     "w": 5,
-     "d": 7,
-     "l": 6,
-     "gf": 27,
-     "ga": 24,
-     "pts": 22,
-     "tid": 504,
-     "form": "DDWLD"
+     "form": "LWWLL"
     },
     {
      "pos": 15,

@@ -84,6 +84,19 @@
     },
     {
      "pos": 3,
+     "team": "Gent",
+     "p": 16,
+     "w": 10,
+     "d": 2,
+     "l": 4,
+     "gf": 28,
+     "ga": 15,
+     "pts": 32,
+     "tid": 631,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 4,
      "team": "Anderlecht",
      "p": 16,
      "w": 10,
@@ -97,7 +110,7 @@
      "form": "WWWWD"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Charleroi",
      "p": 16,
      "w": 9,
@@ -108,19 +121,6 @@
      "pts": 30,
      "tid": 736,
      "form": "DDLLD"
-    },
-    {
-     "pos": 5,
-     "team": "Gent",
-     "p": 15,
-     "w": 9,
-     "d": 2,
-     "l": 4,
-     "gf": 25,
-     "ga": 15,
-     "pts": 29,
-     "tid": 631,
-     "form": "WLLDL"
     },
     {
      "pos": 6,
@@ -177,15 +177,15 @@
     {
      "pos": 10,
      "team": "Zulte Waregem",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 4,
-     "l": 6,
-     "gf": 23,
-     "ga": 27,
+     "l": 7,
+     "gf": 24,
+     "ga": 29,
      "pts": 19,
      "tid": 600,
-     "form": "LDWWD"
+     "form": "DWWDL"
     },
     {
      "pos": 11,
@@ -242,28 +242,28 @@
     {
      "pos": 15,
      "team": "Antwerp",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 4,
-     "l": 7,
+     "l": 8,
      "gf": 23,
-     "ga": 29,
+     "ga": 32,
      "pts": 16,
      "tid": 740,
-     "form": "DDLDW"
+     "form": "DLDWL"
     },
     {
      "pos": 16,
      "team": "KV Mechelen",
-     "p": 15,
-     "w": 3,
+     "p": 16,
+     "w": 4,
      "d": 4,
      "l": 8,
-     "gf": 16,
-     "ga": 33,
-     "pts": 13,
+     "gf": 18,
+     "ga": 34,
+     "pts": 16,
      "tid": 266,
-     "form": "LLLLD"
+     "form": "LLLDW"
     },
     {
      "pos": 17,

@@ -38,15 +38,15 @@
     {
      "pos": 1,
      "team": "Arsenal",
-     "p": 16,
+     "p": 17,
      "w": 11,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 28,
-     "ga": 14,
-     "pts": 37,
+     "gf": 29,
+     "ga": 15,
+     "pts": 38,
      "tid": 42,
-     "form": "DDDWW"
+     "form": "DDWWD"
     },
     {
      "pos": 2,
@@ -271,6 +271,19 @@
     },
     {
      "pos": 19,
+     "team": "Crystal Palace",
+     "p": 17,
+     "w": 3,
+     "d": 4,
+     "l": 10,
+     "gf": 23,
+     "ga": 39,
+     "pts": 13,
+     "tid": 52,
+     "form": "LDWDD"
+    },
+    {
+     "pos": 20,
      "team": "Ipswich Town",
      "p": 17,
      "w": 3,
@@ -281,19 +294,6 @@
      "pts": 13,
      "tid": 57,
      "form": "LLLLD"
-    },
-    {
-     "pos": 20,
-     "team": "Crystal Palace",
-     "p": 16,
-     "w": 3,
-     "d": 3,
-     "l": 10,
-     "gf": 22,
-     "ga": 38,
-     "pts": 12,
-     "tid": 52,
-     "form": "LLDWD"
     }
    ],
    "updated": "2026-12-27T00:00:00.000Z"
