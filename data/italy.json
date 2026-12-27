@@ -4,7 +4,7 @@
  "adjective": "Italian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-26T00:00:00.000Z",
+ "updated": "2026-12-27T00:00:00.000Z",
  "belowNote": "Serie D group winners come up",
  "leagues": [
   {
@@ -345,28 +345,28 @@
     {
      "pos": 1,
      "team": "Palermo",
-     "p": 18,
+     "p": 19,
      "w": 12,
-     "d": 5,
+     "d": 6,
      "l": 1,
-     "gf": 43,
-     "ga": 21,
-     "pts": 41,
+     "gf": 44,
+     "ga": 22,
+     "pts": 42,
      "tid": 522,
-     "form": "WDDWW"
+     "form": "DDWWD"
     },
     {
      "pos": 2,
      "team": "Modena",
-     "p": 18,
+     "p": 19,
      "w": 12,
-     "d": 3,
+     "d": 4,
      "l": 3,
-     "gf": 32,
-     "ga": 12,
-     "pts": 39,
+     "gf": 33,
+     "ga": 13,
+     "pts": 40,
      "tid": 899,
-     "form": "WWLWW"
+     "form": "WLWWD"
     },
     {
      "pos": 3,
@@ -604,7 +604,7 @@
      "form": "DDLLL"
     }
    ],
-   "updated": "2026-12-26T00:00:00.000Z"
+   "updated": "2026-12-27T00:00:00.000Z"
   },
   {
    "id": "serie-c",

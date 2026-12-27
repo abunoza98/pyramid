@@ -4,7 +4,7 @@
  "adjective": "Australian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-26T00:00:00.000Z",
+ "updated": "2026-12-27T00:00:00.000Z",
  "belowNote": "Below the NPL, each state has its own divisions",
  "systemNote": "There's no promotion or relegation between the A-League and the state leagues. Within each state, clubs move between its NPL and its second division.",
  "leagues": [
@@ -93,6 +93,19 @@
     },
     {
      "pos": 5,
+     "team": "Melbourne City",
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 8,
+     "pts": 14,
+     "tid": 945,
+     "form": "WLWDW"
+    },
+    {
+     "pos": 6,
      "team": "Brisbane Roar",
      "p": 7,
      "w": 4,
@@ -105,30 +118,17 @@
      "form": "WDWWL"
     },
     {
-     "pos": 6,
+     "pos": 7,
      "team": "Auckland FC",
-     "p": 8,
+     "p": 9,
      "w": 3,
      "d": 3,
-     "l": 2,
+     "l": 3,
      "gf": 13,
-     "ga": 12,
+     "ga": 15,
      "pts": 12,
      "tid": 24608,
-     "form": "DDWLW"
-    },
-    {
-     "pos": 7,
-     "team": "Melbourne City",
-     "p": 7,
-     "w": 3,
-     "d": 2,
-     "l": 2,
-     "gf": 7,
-     "ga": 8,
-     "pts": 11,
-     "tid": 945,
-     "form": "WWLWD"
+     "form": "DWLWL"
     },
     {
      "pos": 8,
@@ -159,18 +159,31 @@
     {
      "pos": 10,
      "team": "Central Coast Mariners",
-     "p": 8,
+     "p": 9,
      "w": 1,
      "d": 3,
-     "l": 4,
+     "l": 5,
      "gf": 9,
-     "ga": 15,
+     "ga": 18,
      "pts": 6,
      "tid": 941,
-     "form": "LDLLW"
+     "form": "DLLWL"
     },
     {
      "pos": 11,
+     "team": "Adelaide United",
+     "p": 9,
+     "w": 1,
+     "d": 2,
+     "l": 6,
+     "gf": 10,
+     "ga": 17,
+     "pts": 5,
+     "tid": 948,
+     "form": "LLLDW"
+    },
+    {
+     "pos": 12,
      "team": "Newcastle Jets",
      "p": 7,
      "w": 0,
@@ -181,22 +194,9 @@
      "pts": 3,
      "tid": 946,
      "form": "LLLDL"
-    },
-    {
-     "pos": 12,
-     "team": "Adelaide United",
-     "p": 8,
-     "w": 0,
-     "d": 2,
-     "l": 6,
-     "gf": 7,
-     "ga": 17,
-     "pts": 2,
-     "tid": 948,
-     "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-26T00:00:00.000Z"
+   "updated": "2026-12-27T00:00:00.000Z"
   },
   {
    "id": "npl",
