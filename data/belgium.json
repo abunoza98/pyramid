@@ -4,7 +4,7 @@
  "adjective": "Belgian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-26T00:00:00.000Z",
+ "updated": "2026-12-27T00:00:00.000Z",
  "belowNote": "The top amateur clubs come up",
  "leagues": [
   {
@@ -85,16 +85,16 @@
     {
      "pos": 3,
      "team": "Anderlecht",
-     "p": 15,
+     "p": 16,
      "w": 10,
-     "d": 2,
+     "d": 3,
      "l": 3,
-     "gf": 21,
-     "ga": 12,
-     "pts": 31,
+     "gf": 23,
+     "ga": 14,
+     "pts": 32,
      "ded": 1,
      "tid": 554,
-     "form": "DWWWW"
+     "form": "WWWWD"
     },
     {
      "pos": 4,
@@ -125,15 +125,15 @@
     {
      "pos": 6,
      "team": "Genk",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 4,
-     "l": 5,
+     "l": 6,
      "gf": 27,
-     "ga": 22,
+     "ga": 23,
      "pts": 22,
      "tid": 742,
-     "form": "LWDLW"
+     "form": "WDLWL"
     },
     {
      "pos": 7,
@@ -163,6 +163,19 @@
     },
     {
      "pos": 9,
+     "team": "Lommel United",
+     "p": 16,
+     "w": 5,
+     "d": 6,
+     "l": 5,
+     "gf": 21,
+     "ga": 20,
+     "pts": 21,
+     "tid": 259,
+     "form": "LLDDW"
+    },
+    {
+     "pos": 10,
      "team": "Zulte Waregem",
      "p": 15,
      "w": 5,
@@ -175,7 +188,7 @@
      "form": "LDWWD"
     },
     {
-     "pos": 10,
+     "pos": 11,
      "team": "Cercle Brugge",
      "p": 16,
      "w": 5,
@@ -188,7 +201,7 @@
      "form": "WWLDW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Westerlo",
      "p": 16,
      "w": 5,
@@ -201,30 +214,17 @@
      "form": "LLLWD"
     },
     {
-     "pos": 12,
-     "team": "Lommel United",
-     "p": 15,
-     "w": 4,
-     "d": 6,
-     "l": 5,
-     "gf": 20,
-     "ga": 20,
-     "pts": 18,
-     "tid": 259,
-     "form": "DLLDD"
-    },
-    {
      "pos": 13,
      "team": "Sint-Truiden",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 34,
-     "ga": 30,
-     "pts": 17,
+     "gf": 36,
+     "ga": 32,
+     "pts": 18,
      "tid": 735,
-     "form": "WDDDW"
+     "form": "DDDWD"
     },
     {
      "pos": 14,
@@ -292,7 +292,7 @@
      "form": "LDDLL"
     }
    ],
-   "updated": "2026-12-26T00:00:00.000Z"
+   "updated": "2026-12-27T00:00:00.000Z"
   },
   {
    "id": "challenger-pro-league",

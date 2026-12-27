@@ -74,6 +74,19 @@
     },
     {
      "pos": 4,
+     "team": "Persib Bandung",
+     "p": 16,
+     "w": 9,
+     "d": 3,
+     "l": 4,
+     "gf": 32,
+     "ga": 19,
+     "pts": 30,
+     "tid": 2445,
+     "form": "WWWDD"
+    },
+    {
+     "pos": 5,
      "team": "Bali United",
      "p": 17,
      "w": 9,
@@ -84,19 +97,6 @@
      "pts": 30,
      "tid": 2448,
      "form": "LLWDW"
-    },
-    {
-     "pos": 5,
-     "team": "Persib Bandung",
-     "p": 15,
-     "w": 9,
-     "d": 2,
-     "l": 4,
-     "gf": 32,
-     "ga": 19,
-     "pts": 29,
-     "tid": 2445,
-     "form": "LWWWD"
     },
     {
      "pos": 6,
@@ -194,15 +194,15 @@
     {
      "pos": 13,
      "team": "PSIM Yogyakarta",
-     "p": 16,
+     "p": 17,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 8,
      "gf": 19,
      "ga": 23,
-     "pts": 18,
+     "pts": 19,
      "tid": 4235,
-     "form": "LWWLW"
+     "form": "WWLWD"
     },
     {
      "pos": 14,

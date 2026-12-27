@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-23T00:00:00.000Z",
+ "updated": "2026-12-27T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -95,15 +95,15 @@
     {
      "pos": 4,
      "team": "Santa Clara",
-     "p": 15,
-     "w": 7,
+     "p": 16,
+     "w": 8,
      "d": 5,
      "l": 3,
-     "gf": 21,
+     "gf": 25,
      "ga": 13,
-     "pts": 26,
+     "pts": 29,
      "tid": 227,
-     "form": "LWDLD"
+     "form": "WDLDW"
     },
     {
      "pos": 5,
@@ -225,15 +225,15 @@
     {
      "pos": 14,
      "team": "Estrela da Amadora",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 6,
-     "l": 6,
+     "l": 7,
      "gf": 22,
-     "ga": 27,
+     "ga": 31,
      "pts": 15,
      "tid": 15130,
-     "form": "LDWLD"
+     "form": "DWLDL"
     },
     {
      "pos": 15,
@@ -288,7 +288,7 @@
      "form": "LLDWL"
     }
    ],
-   "updated": "2026-12-23T00:00:00.000Z"
+   "updated": "2026-12-27T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -460,15 +460,15 @@
     {
      "pos": 11,
      "team": "AVS",
-     "p": 15,
+     "p": 16,
      "w": 4,
      "d": 7,
-     "l": 4,
-     "gf": 18,
-     "ga": 18,
+     "l": 5,
+     "gf": 20,
+     "ga": 21,
      "pts": 19,
      "tid": 21595,
-     "form": "DLDWD"
+     "form": "LDWDL"
     },
     {
      "pos": 12,
@@ -486,31 +486,44 @@
     {
      "pos": 13,
      "team": "Torreense",
-     "p": 14,
-     "w": 3,
+     "p": 15,
+     "w": 4,
      "d": 7,
      "l": 4,
-     "gf": 15,
+     "gf": 17,
      "ga": 17,
-     "pts": 16,
+     "pts": 19,
      "tid": 4799,
-     "form": "LDWDD"
+     "form": "DWDDW"
     },
     {
      "pos": 14,
-     "team": "Chaves",
+     "team": "FC Porto B",
      "p": 15,
      "w": 4,
      "d": 3,
      "l": 8,
      "gf": 18,
-     "ga": 27,
+     "ga": 28,
      "pts": 15,
-     "tid": 223,
-     "form": "LDWLW"
+     "tid": 243,
+     "form": "DLWLW"
     },
     {
      "pos": 15,
+     "team": "Chaves",
+     "p": 16,
+     "w": 4,
+     "d": 3,
+     "l": 9,
+     "gf": 18,
+     "ga": 29,
+     "pts": 15,
+     "tid": 223,
+     "form": "DWLWL"
+    },
+    {
+     "pos": 16,
      "team": "Amarante",
      "p": 15,
      "w": 3,
@@ -523,7 +536,7 @@
      "form": "DLDWL"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Felgueiras 1932",
      "p": 14,
      "w": 1,
@@ -534,19 +547,6 @@
      "pts": 12,
      "tid": 4744,
      "form": "DDDDD"
-    },
-    {
-     "pos": 17,
-     "team": "FC Porto B",
-     "p": 14,
-     "w": 3,
-     "d": 3,
-     "l": 8,
-     "gf": 15,
-     "ga": 26,
-     "pts": 12,
-     "tid": 243,
-     "form": "LDLWL"
     },
     {
      "pos": 18,
@@ -562,7 +562,7 @@
      "form": "DLWDD"
     }
    ],
-   "updated": "2026-12-23T00:00:00.000Z"
+   "updated": "2026-12-27T00:00:00.000Z"
   }
  ]
 }
