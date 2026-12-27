@@ -50,6 +50,19 @@
     },
     {
      "pos": 2,
+     "team": "Manchester City",
+     "p": 17,
+     "w": 10,
+     "d": 4,
+     "l": 3,
+     "gf": 34,
+     "ga": 22,
+     "pts": 34,
+     "tid": 50,
+     "form": "WDDWW"
+    },
+    {
+     "pos": 3,
      "team": "Brighton & Hove Albion",
      "p": 17,
      "w": 10,
@@ -60,19 +73,6 @@
      "pts": 33,
      "tid": 51,
      "form": "DDWWW"
-    },
-    {
-     "pos": 3,
-     "team": "Manchester City",
-     "p": 16,
-     "w": 9,
-     "d": 4,
-     "l": 3,
-     "gf": 32,
-     "ga": 21,
-     "pts": 31,
-     "tid": 50,
-     "form": "DWDDW"
     },
     {
      "pos": 4,
@@ -142,15 +142,15 @@
     {
      "pos": 9,
      "team": "Newcastle United",
-     "p": 16,
+     "p": 17,
      "w": 7,
      "d": 4,
-     "l": 5,
-     "gf": 25,
-     "ga": 21,
+     "l": 6,
+     "gf": 26,
+     "ga": 23,
      "pts": 25,
      "tid": 34,
-     "form": "WWLWW"
+     "form": "WLWWL"
     },
     {
      "pos": 10,

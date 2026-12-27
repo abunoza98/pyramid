@@ -59,15 +59,15 @@
     {
      "pos": 1,
      "team": "Union Saint-Gilloise",
-     "p": 15,
-     "w": 12,
+     "p": 16,
+     "w": 13,
      "d": 3,
      "l": 0,
-     "gf": 40,
+     "gf": 43,
      "ga": 10,
-     "pts": 39,
+     "pts": 42,
      "tid": 1393,
-     "form": "WWWWD"
+     "form": "WWWDW"
     },
     {
      "pos": 2,
@@ -138,18 +138,31 @@
     {
      "pos": 7,
      "team": "Standard Liège",
-     "p": 15,
+     "p": 16,
      "w": 6,
      "d": 3,
-     "l": 6,
+     "l": 7,
      "gf": 25,
-     "ga": 24,
+     "ga": 27,
      "pts": 21,
      "tid": 733,
-     "form": "WWWLL"
+     "form": "WWLLL"
     },
     {
      "pos": 8,
+     "team": "SK Beveren",
+     "p": 16,
+     "w": 6,
+     "d": 3,
+     "l": 7,
+     "gf": 19,
+     "ga": 24,
+     "pts": 21,
+     "tid": 738,
+     "form": "WDWDW"
+    },
+    {
+     "pos": 9,
      "team": "Zulte Waregem",
      "p": 15,
      "w": 5,
@@ -162,7 +175,7 @@
      "form": "LDWWD"
     },
     {
-     "pos": 9,
+     "pos": 10,
      "team": "Cercle Brugge",
      "p": 16,
      "w": 5,
@@ -173,19 +186,6 @@
      "pts": 19,
      "tid": 741,
      "form": "WWLDW"
-    },
-    {
-     "pos": 10,
-     "team": "SK Beveren",
-     "p": 15,
-     "w": 5,
-     "d": 3,
-     "l": 7,
-     "gf": 18,
-     "ga": 24,
-     "pts": 18,
-     "tid": 738,
-     "form": "LWDWD"
     },
     {
      "pos": 11,
@@ -268,15 +268,15 @@
     {
      "pos": 17,
      "team": "La Louvière",
-     "p": 15,
+     "p": 16,
      "w": 3,
      "d": 3,
-     "l": 9,
+     "l": 10,
      "gf": 20,
-     "ga": 32,
+     "ga": 33,
      "pts": 12,
      "tid": 5902,
-     "form": "LLWDD"
+     "form": "LWDDL"
     },
     {
      "pos": 18,
