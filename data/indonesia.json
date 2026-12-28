@@ -4,7 +4,7 @@
  "adjective": "Indonesian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-27T00:00:00.000Z",
+ "updated": "2026-12-28T00:00:00.000Z",
  "belowNote": "Championship (second tier) clubs come up; API-Football doesn't have its tables yet",
  "leagues": [
   {
@@ -62,15 +62,15 @@
     {
      "pos": 3,
      "team": "Persita",
-     "p": 16,
+     "p": 17,
      "w": 9,
      "d": 5,
-     "l": 2,
+     "l": 3,
      "gf": 31,
-     "ga": 19,
+     "ga": 20,
      "pts": 32,
      "tid": 4244,
-     "form": "LWDWD"
+     "form": "WDWDL"
     },
     {
      "pos": 4,
@@ -113,29 +113,29 @@
     },
     {
      "pos": 7,
-     "team": "Madura United",
+     "team": "Borneo FC",
      "p": 16,
-     "w": 7,
-     "d": 4,
-     "l": 5,
+     "w": 8,
+     "d": 2,
+     "l": 6,
      "gf": 22,
-     "ga": 17,
-     "pts": 25,
-     "tid": 2444,
-     "form": "DWLLD"
+     "ga": 16,
+     "pts": 26,
+     "tid": 2442,
+     "form": "WWLWW"
     },
     {
      "pos": 8,
-     "team": "Borneo FC",
-     "p": 15,
+     "team": "Madura United",
+     "p": 17,
      "w": 7,
-     "d": 2,
+     "d": 4,
      "l": 6,
-     "gf": 20,
-     "ga": 16,
-     "pts": 23,
-     "tid": 2442,
-     "form": "WWWLW"
+     "gf": 22,
+     "ga": 19,
+     "pts": 25,
+     "tid": 2444,
+     "form": "WLLDL"
     },
     {
      "pos": 9,
@@ -179,6 +179,19 @@
     },
     {
      "pos": 12,
+     "team": "Arema FC",
+     "p": 17,
+     "w": 6,
+     "d": 3,
+     "l": 8,
+     "gf": 29,
+     "ga": 37,
+     "pts": 21,
+     "tid": 2438,
+     "form": "LLLLW"
+    },
+    {
+     "pos": 13,
      "team": "Isenmulang Kalteng",
      "p": 17,
      "w": 6,
@@ -192,7 +205,7 @@
      "form": "WWLDW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "PSIM Yogyakarta",
      "p": 17,
      "w": 5,
@@ -203,19 +216,6 @@
      "pts": 19,
      "tid": 4235,
      "form": "WWLWD"
-    },
-    {
-     "pos": 14,
-     "team": "Arema FC",
-     "p": 16,
-     "w": 5,
-     "d": 3,
-     "l": 8,
-     "gf": 28,
-     "ga": 37,
-     "pts": 18,
-     "tid": 2438,
-     "form": "WLLLL"
     },
     {
      "pos": 15,
@@ -270,7 +270,7 @@
      "form": "LLLLL"
     }
    ],
-   "updated": "2026-12-27T00:00:00.000Z"
+   "updated": "2026-12-28T00:00:00.000Z"
   }
  ]
 }
