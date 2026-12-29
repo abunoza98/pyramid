@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-28T00:00:00.000Z",
+ "updated": "2026-12-29T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -173,15 +173,15 @@
     {
      "pos": 10,
      "team": "Famalicão",
-     "p": 15,
+     "p": 16,
      "w": 4,
-     "d": 5,
+     "d": 6,
      "l": 6,
-     "gf": 23,
-     "ga": 25,
-     "pts": 17,
+     "gf": 25,
+     "ga": 27,
+     "pts": 18,
      "tid": 242,
-     "form": "WLWDL"
+     "form": "LWDLD"
     },
     {
      "pos": 11,
@@ -237,6 +237,19 @@
     },
     {
      "pos": 15,
+     "team": "Casa Pia",
+     "p": 16,
+     "w": 2,
+     "d": 6,
+     "l": 8,
+     "gf": 12,
+     "ga": 27,
+     "pts": 12,
+     "tid": 4716,
+     "form": "DDLDD"
+    },
+    {
+     "pos": 16,
      "team": "Rio Ave",
      "p": 15,
      "w": 3,
@@ -247,19 +260,6 @@
      "pts": 12,
      "tid": 226,
      "form": "LDDWL"
-    },
-    {
-     "pos": 16,
-     "team": "Casa Pia",
-     "p": 15,
-     "w": 2,
-     "d": 5,
-     "l": 8,
-     "gf": 10,
-     "ga": 25,
-     "pts": 11,
-     "tid": 4716,
-     "form": "DDDLD"
     },
     {
      "pos": 17,
@@ -288,7 +288,7 @@
      "form": "LLDWL"
     }
    ],
-   "updated": "2026-12-28T00:00:00.000Z"
+   "updated": "2026-12-29T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -369,15 +369,15 @@
     {
      "pos": 4,
      "team": "Penafiel",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 4,
+     "d": 5,
      "l": 4,
-     "gf": 27,
-     "ga": 17,
-     "pts": 25,
+     "gf": 28,
+     "ga": 18,
+     "pts": 26,
      "tid": 235,
-     "form": "LDDDL"
+     "form": "DDDLD"
     },
     {
      "pos": 5,
@@ -524,6 +524,19 @@
     },
     {
      "pos": 16,
+     "team": "Amarante",
+     "p": 16,
+     "w": 3,
+     "d": 6,
+     "l": 7,
+     "gf": 15,
+     "ga": 20,
+     "pts": 15,
+     "tid": 4725,
+     "form": "LDWLD"
+    },
+    {
+     "pos": 17,
      "team": "Chaves",
      "p": 16,
      "w": 4,
@@ -534,19 +547,6 @@
      "pts": 15,
      "tid": 223,
      "form": "DWLWL"
-    },
-    {
-     "pos": 17,
-     "team": "Amarante",
-     "p": 15,
-     "w": 3,
-     "d": 5,
-     "l": 7,
-     "gf": 14,
-     "ga": 19,
-     "pts": 14,
-     "tid": 4725,
-     "form": "DLDWL"
     },
     {
      "pos": 18,
@@ -562,7 +562,7 @@
      "form": "DLWDD"
     }
    ],
-   "updated": "2026-12-28T00:00:00.000Z"
+   "updated": "2026-12-29T00:00:00.000Z"
   }
  ]
 }
