@@ -394,6 +394,19 @@
     },
     {
      "pos": 6,
+     "team": "Portimonense",
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 11,
+     "ga": 13,
+     "pts": 23,
+     "tid": 216,
+     "form": "WDLWD"
+    },
+    {
+     "pos": 7,
      "team": "Tondela",
      "p": 15,
      "w": 6,
@@ -406,30 +419,17 @@
      "form": "WDDLD"
     },
     {
-     "pos": 7,
-     "team": "Portimonense",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 10,
-     "ga": 12,
-     "pts": 22,
-     "tid": 216,
-     "form": "DWDLW"
-    },
-    {
      "pos": 8,
      "team": "Farense",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 3,
+     "d": 4,
      "l": 6,
-     "gf": 19,
-     "ga": 19,
-     "pts": 21,
+     "gf": 20,
+     "ga": 20,
+     "pts": 22,
      "tid": 231,
-     "form": "LWWLL"
+     "form": "WWLLD"
     },
     {
      "pos": 9,
@@ -562,7 +562,7 @@
      "form": "DLWDD"
     }
    ],
-   "updated": "2026-12-27T00:00:00.000Z"
+   "updated": "2026-12-28T00:00:00.000Z"
   }
  ]
 }
