@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-27T00:00:00.000Z",
+ "updated": "2026-12-28T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -56,15 +56,15 @@
     {
      "pos": 1,
      "team": "FC Porto",
-     "p": 15,
-     "w": 14,
+     "p": 16,
+     "w": 15,
      "d": 1,
      "l": 0,
-     "gf": 38,
-     "ga": 12,
-     "pts": 43,
+     "gf": 41,
+     "ga": 13,
+     "pts": 46,
      "tid": 212,
-     "form": "WWDWW"
+     "form": "WDWWW"
     },
     {
      "pos": 2,
@@ -108,41 +108,41 @@
     {
      "pos": 5,
      "team": "Braga",
-     "p": 15,
-     "w": 7,
+     "p": 16,
+     "w": 8,
      "d": 3,
      "l": 5,
-     "gf": 22,
+     "gf": 24,
      "ga": 19,
-     "pts": 24,
+     "pts": 27,
      "tid": 217,
-     "form": "WDWLW"
+     "form": "DWLWW"
     },
     {
      "pos": 6,
      "team": "Gil Vicente",
-     "p": 15,
+     "p": 16,
      "w": 7,
-     "d": 3,
+     "d": 4,
      "l": 5,
-     "gf": 15,
-     "ga": 14,
-     "pts": 24,
+     "gf": 16,
+     "ga": 15,
+     "pts": 25,
      "tid": 762,
-     "form": "WWLLW"
+     "form": "WLLWD"
     },
     {
      "pos": 7,
      "team": "Arouca",
-     "p": 15,
+     "p": 16,
      "w": 6,
-     "d": 5,
+     "d": 6,
      "l": 4,
-     "gf": 17,
-     "ga": 13,
-     "pts": 23,
+     "gf": 18,
+     "ga": 14,
+     "pts": 24,
      "tid": 240,
-     "form": "LDLDD"
+     "form": "DLDDD"
     },
     {
      "pos": 8,
@@ -186,15 +186,15 @@
     {
      "pos": 11,
      "team": "Nacional",
-     "p": 15,
+     "p": 16,
      "w": 5,
      "d": 2,
-     "l": 8,
-     "gf": 15,
-     "ga": 25,
+     "l": 9,
+     "gf": 16,
+     "ga": 28,
      "pts": 17,
      "tid": 225,
-     "form": "WWLWD"
+     "form": "WLWDL"
     },
     {
      "pos": 12,
@@ -264,15 +264,15 @@
     {
      "pos": 17,
      "team": "Marítimo",
-     "p": 14,
+     "p": 15,
      "w": 2,
      "d": 3,
-     "l": 9,
+     "l": 10,
      "gf": 14,
-     "ga": 29,
+     "ga": 31,
      "pts": 9,
      "tid": 214,
-     "form": "LLLLD"
+     "form": "LLLDL"
     },
     {
      "pos": 18,
@@ -288,7 +288,7 @@
      "form": "LLDWL"
     }
    ],
-   "updated": "2026-12-27T00:00:00.000Z"
+   "updated": "2026-12-28T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
