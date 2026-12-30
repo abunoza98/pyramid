@@ -385,18 +385,31 @@
     {
      "pos": 5,
      "team": "Birmingham City",
-     "p": 23,
+     "p": 24,
      "w": 11,
      "d": 6,
-     "l": 6,
-     "gf": 39,
-     "ga": 26,
+     "l": 7,
+     "gf": 42,
+     "ga": 30,
      "pts": 39,
      "tid": 54,
-     "form": "LDWLW"
+     "form": "DWLWL"
     },
     {
      "pos": 6,
+     "team": "West Ham United",
+     "p": 24,
+     "w": 10,
+     "d": 8,
+     "l": 6,
+     "gf": 48,
+     "ga": 29,
+     "pts": 38,
+     "tid": 48,
+     "form": "LWWDW"
+    },
+    {
+     "pos": 7,
      "team": "Swansea City",
      "p": 24,
      "w": 10,
@@ -409,7 +422,7 @@
      "form": "LDDDD"
     },
     {
-     "pos": 7,
+     "pos": 8,
      "team": "Norwich City",
      "p": 24,
      "w": 10,
@@ -422,7 +435,7 @@
      "form": "DDWDW"
     },
     {
-     "pos": 8,
+     "pos": 9,
      "team": "Sheffield United",
      "p": 24,
      "w": 9,
@@ -435,31 +448,18 @@
      "form": "DWLWD"
     },
     {
-     "pos": 9,
-     "team": "West Ham United",
-     "p": 23,
-     "w": 9,
-     "d": 8,
-     "l": 6,
-     "gf": 45,
-     "ga": 29,
-     "pts": 35,
-     "tid": 48,
-     "form": "DLWWD"
-    },
-    {
      "pos": 10,
      "team": "Southampton",
-     "p": 23,
+     "p": 24,
      "w": 11,
      "d": 6,
-     "l": 6,
+     "l": 7,
      "gf": 41,
-     "ga": 29,
+     "ga": 32,
      "pts": 35,
      "ded": 4,
      "tid": 41,
-     "form": "LDLWL"
+     "form": "DLWLL"
     },
     {
      "pos": 11,
@@ -515,6 +515,19 @@
     },
     {
      "pos": 15,
+     "team": "Cardiff City",
+     "p": 24,
+     "w": 8,
+     "d": 7,
+     "l": 9,
+     "gf": 44,
+     "ga": 45,
+     "pts": 31,
+     "tid": 43,
+     "form": "DWWLW"
+    },
+    {
+     "pos": 16,
      "team": "Millwall",
      "p": 24,
      "w": 8,
@@ -527,7 +540,7 @@
      "form": "DDDWW"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Portsmouth",
      "p": 24,
      "w": 8,
@@ -538,19 +551,6 @@
      "pts": 30,
      "tid": 1355,
      "form": "WLLDL"
-    },
-    {
-     "pos": 17,
-     "team": "Cardiff City",
-     "p": 23,
-     "w": 7,
-     "d": 7,
-     "l": 9,
-     "gf": 40,
-     "ga": 42,
-     "pts": 28,
-     "tid": 43,
-     "form": "WDWWL"
     },
     {
      "pos": 18,
@@ -2046,7 +2046,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-28T00:00:00.000Z",
+     "updated": "2026-12-29T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,

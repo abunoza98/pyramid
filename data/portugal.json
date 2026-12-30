@@ -69,28 +69,28 @@
     {
      "pos": 2,
      "team": "Benfica",
-     "p": 15,
-     "w": 13,
+     "p": 16,
+     "w": 14,
      "d": 1,
      "l": 1,
-     "gf": 46,
-     "ga": 14,
-     "pts": 40,
+     "gf": 49,
+     "ga": 15,
+     "pts": 43,
      "tid": 211,
      "form": "WWWWW"
     },
     {
      "pos": 3,
      "team": "Sporting CP",
-     "p": 15,
+     "p": 16,
      "w": 10,
      "d": 3,
-     "l": 2,
-     "gf": 34,
-     "ga": 16,
+     "l": 3,
+     "gf": 35,
+     "ga": 19,
      "pts": 33,
      "tid": 228,
-     "form": "WLWWW"
+     "form": "LWWWL"
     },
     {
      "pos": 4,
