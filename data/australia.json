@@ -4,7 +4,7 @@
  "adjective": "Australian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-30T00:00:00.000Z",
+ "updated": "2026-12-31T00:00:00.000Z",
  "belowNote": "Below the NPL, each state has its own divisions",
  "systemNote": "There's no promotion or relegation between the A-League and the state leagues. Within each state, clubs move between its NPL and its second division.",
  "leagues": [
@@ -67,6 +67,19 @@
     },
     {
      "pos": 3,
+     "team": "Melbourne City",
+     "p": 9,
+     "w": 5,
+     "d": 2,
+     "l": 2,
+     "gf": 15,
+     "ga": 10,
+     "pts": 17,
+     "tid": 945,
+     "form": "LWDWW"
+    },
+    {
+     "pos": 4,
      "team": "Sydney FC",
      "p": 9,
      "w": 4,
@@ -79,7 +92,7 @@
      "form": "DDWWD"
     },
     {
-     "pos": 4,
+     "pos": 5,
      "team": "Macarthur FC",
      "p": 9,
      "w": 4,
@@ -90,19 +103,6 @@
      "pts": 15,
      "tid": 15550,
      "form": "WWWLD"
-    },
-    {
-     "pos": 5,
-     "team": "Melbourne City",
-     "p": 8,
-     "w": 4,
-     "d": 2,
-     "l": 2,
-     "gf": 10,
-     "ga": 8,
-     "pts": 14,
-     "tid": 945,
-     "form": "WLWDW"
     },
     {
      "pos": 6,
@@ -159,15 +159,15 @@
     {
      "pos": 10,
      "team": "Central Coast Mariners",
-     "p": 9,
+     "p": 10,
      "w": 1,
      "d": 3,
-     "l": 5,
-     "gf": 9,
-     "ga": 18,
+     "l": 6,
+     "gf": 11,
+     "ga": 23,
      "pts": 6,
      "tid": 941,
-     "form": "DLLWL"
+     "form": "LLWLL"
     },
     {
      "pos": 11,
@@ -196,7 +196,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-30T00:00:00.000Z"
+   "updated": "2026-12-31T00:00:00.000Z"
   },
   {
    "id": "npl",
