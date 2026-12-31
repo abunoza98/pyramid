@@ -4,7 +4,7 @@
  "adjective": "Portuguese",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-29T00:00:00.000Z",
+ "updated": "2026-12-30T00:00:00.000Z",
  "belowNote": "Liga 3's top clubs come up, one through a play-off",
  "leagues": [
   {
@@ -160,15 +160,15 @@
     {
      "pos": 9,
      "team": "Alverca",
-     "p": 15,
+     "p": 16,
      "w": 5,
-     "d": 3,
+     "d": 4,
      "l": 7,
-     "gf": 21,
-     "ga": 21,
-     "pts": 18,
+     "gf": 22,
+     "ga": 22,
+     "pts": 19,
      "tid": 4724,
-     "form": "DWWLL"
+     "form": "WWLLD"
     },
     {
      "pos": 10,
@@ -277,18 +277,18 @@
     {
      "pos": 18,
      "team": "Estoril",
-     "p": 14,
+     "p": 15,
      "w": 1,
-     "d": 3,
+     "d": 4,
      "l": 10,
-     "gf": 9,
-     "ga": 26,
-     "pts": 6,
+     "gf": 10,
+     "ga": 27,
+     "pts": 7,
      "tid": 230,
-     "form": "LLDWL"
+     "form": "LDWLD"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2026-12-30T00:00:00.000Z"
   },
   {
    "id": "liga-portugal-2",
@@ -329,42 +329,42 @@
    "rows": [
     {
      "pos": 1,
-     "team": "Lusitânia Lourosa",
-     "p": 15,
-     "w": 8,
-     "d": 5,
-     "l": 2,
-     "gf": 25,
-     "ga": 14,
-     "pts": 29,
-     "tid": 6358,
-     "form": "WWDWL"
+     "team": "Sporting CP B",
+     "p": 16,
+     "w": 10,
+     "d": 2,
+     "l": 4,
+     "gf": 27,
+     "ga": 17,
+     "pts": 32,
+     "tid": 761,
+     "form": "DLLWW"
     },
     {
      "pos": 2,
-     "team": "Benfica B",
-     "p": 15,
+     "team": "Lusitânia Lourosa",
+     "p": 16,
      "w": 8,
-     "d": 5,
+     "d": 6,
      "l": 2,
-     "gf": 23,
-     "ga": 14,
-     "pts": 29,
-     "tid": 229,
-     "form": "DWDWD"
+     "gf": 28,
+     "ga": 17,
+     "pts": 30,
+     "tid": 6358,
+     "form": "WDWLD"
     },
     {
      "pos": 3,
-     "team": "Sporting CP B",
-     "p": 15,
-     "w": 9,
-     "d": 2,
-     "l": 4,
-     "gf": 25,
-     "ga": 17,
+     "team": "Benfica B",
+     "p": 16,
+     "w": 8,
+     "d": 5,
+     "l": 3,
+     "gf": 23,
+     "ga": 16,
      "pts": 29,
-     "tid": 761,
-     "form": "WDLLW"
+     "tid": 229,
+     "form": "WDWDL"
     },
     {
      "pos": 4,
@@ -394,6 +394,19 @@
     },
     {
      "pos": 6,
+     "team": "Tondela",
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 22,
+     "ga": 21,
+     "pts": 25,
+     "tid": 218,
+     "form": "DDLDW"
+    },
+    {
+     "pos": 7,
      "team": "Portimonense",
      "p": 16,
      "w": 6,
@@ -404,19 +417,6 @@
      "pts": 23,
      "tid": 216,
      "form": "WDLWD"
-    },
-    {
-     "pos": 7,
-     "team": "Tondela",
-     "p": 15,
-     "w": 6,
-     "d": 4,
-     "l": 5,
-     "gf": 19,
-     "ga": 19,
-     "pts": 22,
-     "tid": 218,
-     "form": "WDDLD"
     },
     {
      "pos": 8,
@@ -434,15 +434,15 @@
     {
      "pos": 9,
      "team": "União de Leiria",
-     "p": 14,
+     "p": 15,
      "w": 5,
-     "d": 4,
+     "d": 5,
      "l": 5,
-     "gf": 19,
-     "ga": 19,
-     "pts": 19,
+     "gf": 22,
+     "ga": 22,
+     "pts": 20,
      "tid": 4662,
-     "form": "WLDLD"
+     "form": "LDLDD"
     },
     {
      "pos": 10,
@@ -551,18 +551,18 @@
     {
      "pos": 18,
      "team": "Feirense",
-     "p": 15,
+     "p": 16,
      "w": 2,
      "d": 5,
-     "l": 8,
-     "gf": 8,
-     "ga": 16,
+     "l": 9,
+     "gf": 10,
+     "ga": 19,
      "pts": 11,
      "tid": 213,
-     "form": "DLWDD"
+     "form": "LWDDL"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2026-12-30T00:00:00.000Z"
   }
  ]
 }
