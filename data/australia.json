@@ -120,15 +120,15 @@
     {
      "pos": 7,
      "team": "Auckland FC",
-     "p": 9,
+     "p": 10,
      "w": 3,
      "d": 3,
-     "l": 3,
-     "gf": 13,
-     "ga": 15,
+     "l": 4,
+     "gf": 14,
+     "ga": 17,
      "pts": 12,
      "tid": 24608,
-     "form": "DWLWL"
+     "form": "WLWLL"
     },
     {
      "pos": 8,
@@ -158,6 +158,19 @@
     },
     {
      "pos": 10,
+     "team": "Adelaide United",
+     "p": 10,
+     "w": 2,
+     "d": 2,
+     "l": 6,
+     "gf": 12,
+     "ga": 18,
+     "pts": 8,
+     "tid": 948,
+     "form": "LLDWW"
+    },
+    {
+     "pos": 11,
      "team": "Central Coast Mariners",
      "p": 10,
      "w": 1,
@@ -168,19 +181,6 @@
      "pts": 6,
      "tid": 941,
      "form": "LLWLL"
-    },
-    {
-     "pos": 11,
-     "team": "Adelaide United",
-     "p": 9,
-     "w": 1,
-     "d": 2,
-     "l": 6,
-     "gf": 10,
-     "ga": 17,
-     "pts": 5,
-     "tid": 948,
-     "form": "LLLDW"
     },
     {
      "pos": 12,
