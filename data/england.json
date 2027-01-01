@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-30T00:00:00.000Z",
+ "updated": "2027-01-01T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -296,7 +296,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-30T00:00:00.000Z"
+   "updated": "2026-12-31T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -359,15 +359,15 @@
     {
      "pos": 3,
      "team": "Wolverhampton Wanderers",
-     "p": 24,
+     "p": 25,
      "w": 12,
      "d": 8,
-     "l": 4,
+     "l": 5,
      "gf": 40,
-     "ga": 26,
+     "ga": 28,
      "pts": 44,
      "tid": 39,
-     "form": "WDLDD"
+     "form": "DLDDL"
     },
     {
      "pos": 4,
@@ -489,6 +489,19 @@
     },
     {
      "pos": 13,
+     "team": "Millwall",
+     "p": 25,
+     "w": 9,
+     "d": 6,
+     "l": 10,
+     "gf": 37,
+     "ga": 38,
+     "pts": 33,
+     "tid": 58,
+     "form": "DDWWW"
+    },
+    {
+     "pos": 14,
      "team": "Bolton Wanderers",
      "p": 24,
      "w": 10,
@@ -501,7 +514,7 @@
      "form": "WWLWL"
     },
     {
-     "pos": 14,
+     "pos": 15,
      "team": "Blackburn Rovers",
      "p": 24,
      "w": 9,
@@ -514,7 +527,7 @@
      "form": "DLLLW"
     },
     {
-     "pos": 15,
+     "pos": 16,
      "team": "Cardiff City",
      "p": 24,
      "w": 8,
@@ -525,19 +538,6 @@
      "pts": 31,
      "tid": 43,
      "form": "DWWLW"
-    },
-    {
-     "pos": 16,
-     "team": "Millwall",
-     "p": 24,
-     "w": 8,
-     "d": 6,
-     "l": 10,
-     "gf": 35,
-     "ga": 38,
-     "pts": 30,
-     "tid": 58,
-     "form": "DDDWW"
     },
     {
      "pos": 17,
@@ -644,7 +644,7 @@
      "form": "LLDDW"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2027-01-01T00:00:00.000Z"
   },
   {
    "id": "league-one",
@@ -988,7 +988,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2027-01-01T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1332,7 +1332,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2027-01-01T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1685,7 +1685,7 @@
      "form": "WDLLL"
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2026-12-30T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1728,7 +1728,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-29T00:00:00.000Z",
+     "updated": "2026-12-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2046,7 +2046,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-29T00:00:00.000Z",
+     "updated": "2026-12-30T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2364,7 +2364,7 @@
      ]
     }
    ],
-   "updated": "2026-12-29T00:00:00.000Z"
+   "updated": "2026-12-30T00:00:00.000Z"
   }
  ]
 }
