@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://footballpyramids.com/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2027-01-01</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/spain/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/spain/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/france/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/</loc><lastmod>2026-12-27</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/belgium/</loc><lastmod>2026-12-27</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/croatia/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/netherlands/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/</loc><lastmod>2027-01-02</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/</loc><lastmod>2026-12-21</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/switzerland/</loc><lastmod>2026-12-20</lastmod><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/austria/</loc><lastmod>2026-12-13</lastmod><changefreq>hourly</changefreq></url>
@@ -29,10 +29,10 @@
   <url><loc>https://footballpyramids.com/contact/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/privacy/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/arsenal/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/manchester-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/brighton-hove-albion/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/leeds-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/liverpool/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/manchester-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/leeds-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/brentford/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/chelsea/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/aston-villa/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -42,8 +42,8 @@
   <url><loc>https://footballpyramids.com/england/club/tottenham-hotspur/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/nottingham-forest/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/everton/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/manchester-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/sunderland/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/manchester-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/coventry-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/fulham/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/crystal-palace/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -104,12 +104,12 @@
   <url><loc>https://footballpyramids.com/england/club/tranmere-rovers/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/fleetwood-town/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/port-vale/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/exeter-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/gillingham/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/newport-county/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/crewe-alexandra/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/accrington-stanley/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/york-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/exeter-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/cheltenham-town/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/rochdale/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/oldham-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -134,9 +134,9 @@
   <url><loc>https://footballpyramids.com/england/club/forest-green-rovers/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/hartlepool-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/kidderminster-harriers/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/club/wealdstone/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/eastleigh/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/aldershot-town/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/club/wealdstone/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/sutton-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/afc-hornchurch/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/england/club/solihull-moors/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -214,8 +214,8 @@
   <url><loc>https://footballpyramids.com/spain/club/malaga/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/castellon/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/almeria/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/spain/club/burgos/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/eibar/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/spain/club/burgos/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/mallorca/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/granada/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/girona/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -238,12 +238,12 @@
   <url><loc>https://footballpyramids.com/spain/club/ud-logrones/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/bilbao-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/aviles/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/spain/club/mirandes/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/pontevedra/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/extremadura/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/racing-ferrol/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/merida/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/real-union/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/spain/club/mirandes/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/ponferradina/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/coria/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/barakaldo/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -262,7 +262,6 @@
   <url><loc>https://footballpyramids.com/spain/club/ibiza/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/antequera/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/real-madrid-castilla/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/spain/club/hercules/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/sant-andreu/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/jaen/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/spain/club/atletico-madrileno/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -393,14 +392,14 @@
   <url><loc>https://footballpyramids.com/italy/club/frosinone/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/bologna/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/atalanta/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/napoli/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/torino/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/monza/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/napoli/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/cagliari/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/monza/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/genoa/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/fiorentina/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/sassuolo/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/lecce/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/fiorentina/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/udinese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/venezia/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/parma/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -432,9 +431,9 @@
   <url><loc>https://footballpyramids.com/italy/club/lecco/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/arzignano-valchiampo/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/alcione-milano/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/juventus-next-gen/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/renate/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/pergolettese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/juventus-next-gen/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/pro-vercelli/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/albinoleffe/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/novara/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -447,21 +446,21 @@
   <url><loc>https://footballpyramids.com/italy/club/spezia/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/ravenna/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/pescara/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/torres/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/guidonia-montecelio/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/latina/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/torres/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/forli/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/atalanta-u23/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/reggiana/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/pineto/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/forli/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/perugia/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/grosseto/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/livorno/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/grosseto/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/campobasso/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/pianese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/vado/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/gubbio/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/sambenedettese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/gubbio/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/ostia-mare/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/vis-pesaro/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/potenza/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -472,10 +471,10 @@
   <url><loc>https://footballpyramids.com/italy/club/casertana/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/inter-milan-u23/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/picerno/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/club/salernitana/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/sorrento/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/scafatese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/barletta/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/club/salernitana/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/cavese/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/savoia/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/italy/club/altamura/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -656,18 +655,18 @@
   <url><loc>https://footballpyramids.com/scotland/club/heart-of-midlothian/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/dundee-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/falkirk/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/dundee/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/motherwell/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/st-johnstone/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/aberdeen/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/hibernian/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/kilmarnock/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/dundee/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/aberdeen/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/st-johnstone/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/st-mirren/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/partick-thistle/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/dunfermline/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/livingston/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/stenhousemuir/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/inverness-caledonian-thistle/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/stenhousemuir/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/raith-rovers/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/ayr-united/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/arbroath/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -677,21 +676,21 @@
   <url><loc>https://footballpyramids.com/scotland/club/hamilton-academical/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/east-kilbride/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/airdrieonians/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/peterhead/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/east-fife/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/montrose/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/cove-rangers/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/east-fife/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/peterhead/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/queen-of-the-south/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/alloa-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/clyde/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/stranraer/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/spartans/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/kelty-hearts/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/elgin-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/kelty-hearts/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/edinburgh-city/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/dumbarton/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/club/annan-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/forfar-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/club/annan-athletic/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/scotland/club/stirling-albion/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/club/galatasaray/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/club/besiktas/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
@@ -1706,16 +1705,16 @@
   <url><loc>https://footballpyramids.com/australia/australian-championship/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/us-open-cup/</loc><lastmod>2026-11-17</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/usa/mls-cup-playoffs/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/spain/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/england/races/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/spain/races/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/germany/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/france/races/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/italy/races/</loc><lastmod>2026-12-27</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/italy/races/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/belgium/races/</loc><lastmod>2026-12-27</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/croatia/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/netherlands/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/portugal/races/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://footballpyramids.com/scotland/races/</loc><lastmod>2026-12-30</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://footballpyramids.com/scotland/races/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/turkey/races/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/switzerland/races/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://footballpyramids.com/austria/races/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq></url>

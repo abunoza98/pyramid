@@ -4,7 +4,7 @@
  "adjective": "English",
  "season": "2026–27",
  "mode": "live",
- "updated": "2027-01-01T00:00:00.000Z",
+ "updated": "2027-01-02T00:00:00.000Z",
  "belowNote": "Champions and play-off winners from step 3 (the Northern Premier, Southern and Isthmian leagues) come up",
  "leagues": [
   {
@@ -50,6 +50,32 @@
     },
     {
      "pos": 2,
+     "team": "Brighton & Hove Albion",
+     "p": 19,
+     "w": 11,
+     "d": 4,
+     "l": 4,
+     "gf": 41,
+     "ga": 14,
+     "pts": 37,
+     "tid": 51,
+     "form": "WWWDW"
+    },
+    {
+     "pos": 3,
+     "team": "Liverpool",
+     "p": 19,
+     "w": 10,
+     "d": 6,
+     "l": 3,
+     "gf": 31,
+     "ga": 20,
+     "pts": 36,
+     "tid": 40,
+     "form": "DWDWW"
+    },
+    {
+     "pos": 4,
      "team": "Manchester City",
      "p": 18,
      "w": 10,
@@ -62,20 +88,7 @@
      "form": "DDWWD"
     },
     {
-     "pos": 3,
-     "team": "Brighton & Hove Albion",
-     "p": 18,
-     "w": 10,
-     "d": 4,
-     "l": 4,
-     "gf": 37,
-     "ga": 12,
-     "pts": 34,
-     "tid": 51,
-     "form": "DWWWD"
-    },
-    {
-     "pos": 4,
+     "pos": 5,
      "team": "Leeds United",
      "p": 19,
      "w": 9,
@@ -86,19 +99,6 @@
      "pts": 33,
      "tid": 63,
      "form": "DWLWW"
-    },
-    {
-     "pos": 5,
-     "team": "Liverpool",
-     "p": 18,
-     "w": 9,
-     "d": 6,
-     "l": 3,
-     "gf": 29,
-     "ga": 19,
-     "pts": 33,
-     "tid": 40,
-     "form": "LDWDW"
     },
     {
      "pos": 6,
@@ -219,19 +219,6 @@
     },
     {
      "pos": 15,
-     "team": "Manchester United",
-     "p": 18,
-     "w": 4,
-     "d": 5,
-     "l": 9,
-     "gf": 25,
-     "ga": 35,
-     "pts": 17,
-     "tid": 33,
-     "form": "WLLWW"
-    },
-    {
-     "pos": 16,
      "team": "Sunderland",
      "p": 18,
      "w": 4,
@@ -244,17 +231,30 @@
      "form": "WDDWL"
     },
     {
+     "pos": 16,
+     "team": "Manchester United",
+     "p": 19,
+     "w": 4,
+     "d": 5,
+     "l": 10,
+     "gf": 27,
+     "ga": 39,
+     "pts": 17,
+     "tid": 33,
+     "form": "LLWWL"
+    },
+    {
      "pos": 17,
      "team": "Coventry City",
-     "p": 18,
+     "p": 19,
      "w": 5,
      "d": 1,
-     "l": 12,
-     "gf": 19,
-     "ga": 40,
+     "l": 13,
+     "gf": 20,
+     "ga": 42,
      "pts": 16,
      "tid": 1346,
-     "form": "LLDLL"
+     "form": "LDLLL"
     },
     {
      "pos": 18,
@@ -296,7 +296,7 @@
      "form": "LLLDL"
     }
    ],
-   "updated": "2027-01-01T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "championship",
@@ -988,7 +988,7 @@
      "form": "LLDLD"
     }
    ],
-   "updated": "2027-01-01T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "league-two",
@@ -1125,19 +1125,32 @@
     },
     {
      "pos": 9,
-     "team": "Gillingham",
-     "p": 22,
+     "team": "Exeter City",
+     "p": 23,
      "w": 9,
      "d": 7,
-     "l": 6,
-     "gf": 33,
-     "ga": 31,
+     "l": 7,
+     "gf": 20,
+     "ga": 17,
      "pts": 34,
-     "tid": 1347,
-     "form": "WLWDW"
+     "tid": 1364,
+     "form": "WDLWW"
     },
     {
      "pos": 10,
+     "team": "Gillingham",
+     "p": 23,
+     "w": 9,
+     "d": 7,
+     "l": 7,
+     "gf": 33,
+     "ga": 32,
+     "pts": 34,
+     "tid": 1347,
+     "form": "LWDWL"
+    },
+    {
+     "pos": 11,
      "team": "Newport County",
      "p": 23,
      "w": 7,
@@ -1150,7 +1163,7 @@
      "form": "DDWDW"
     },
     {
-     "pos": 11,
+     "pos": 12,
      "team": "Crewe Alexandra",
      "p": 23,
      "w": 7,
@@ -1163,7 +1176,7 @@
      "form": "LDDWL"
     },
     {
-     "pos": 12,
+     "pos": 13,
      "team": "Accrington Stanley",
      "p": 23,
      "w": 7,
@@ -1176,7 +1189,7 @@
      "form": "WWLDW"
     },
     {
-     "pos": 13,
+     "pos": 14,
      "team": "York City",
      "p": 23,
      "w": 8,
@@ -1187,19 +1200,6 @@
      "pts": 31,
      "tid": 1828,
      "form": "LWLDL"
-    },
-    {
-     "pos": 14,
-     "team": "Exeter City",
-     "p": 22,
-     "w": 8,
-     "d": 7,
-     "l": 7,
-     "gf": 19,
-     "ga": 17,
-     "pts": 31,
-     "tid": 1364,
-     "form": "LWDLW"
     },
     {
      "pos": 15,
@@ -1332,7 +1332,7 @@
      "form": "LLLLD"
     }
    ],
-   "updated": "2027-01-01T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "national-league",
@@ -1556,6 +1556,19 @@
     },
     {
      "pos": 15,
+     "team": "Wealdstone",
+     "p": 26,
+     "w": 8,
+     "d": 8,
+     "l": 10,
+     "gf": 40,
+     "ga": 43,
+     "pts": 32,
+     "tid": 8663,
+     "form": "DDDDW"
+    },
+    {
+     "pos": 16,
      "team": "Eastleigh",
      "p": 25,
      "w": 9,
@@ -1568,30 +1581,17 @@
      "form": "LWLWD"
     },
     {
-     "pos": 16,
+     "pos": 17,
      "team": "Aldershot Town",
-     "p": 25,
+     "p": 26,
      "w": 9,
      "d": 3,
-     "l": 13,
+     "l": 14,
      "gf": 31,
-     "ga": 38,
+     "ga": 42,
      "pts": 30,
      "tid": 1818,
-     "form": "LWLLL"
-    },
-    {
-     "pos": 17,
-     "team": "Wealdstone",
-     "p": 25,
-     "w": 7,
-     "d": 8,
-     "l": 10,
-     "gf": 36,
-     "ga": 43,
-     "pts": 29,
-     "tid": 8663,
-     "form": "WDDDD"
+     "form": "WLLLL"
     },
     {
      "pos": 18,
@@ -1685,7 +1685,7 @@
      "form": "WDLLL"
     }
    ],
-   "updated": "2026-12-30T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "national-league-north-south",
@@ -1728,7 +1728,7 @@
    "groups": [
     {
      "name": "North",
-     "updated": "2026-12-30T00:00:00.000Z",
+     "updated": "2027-01-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2046,7 +2046,7 @@
     },
     {
      "name": "South",
-     "updated": "2026-12-30T00:00:00.000Z",
+     "updated": "2027-01-02T00:00:00.000Z",
      "rows": [
       {
        "pos": 1,
@@ -2364,7 +2364,7 @@
      ]
     }
    ],
-   "updated": "2026-12-30T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   }
  ]
 }

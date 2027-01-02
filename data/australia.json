@@ -81,15 +81,15 @@
     {
      "pos": 4,
      "team": "Sydney FC",
-     "p": 9,
+     "p": 10,
      "w": 4,
-     "d": 4,
+     "d": 5,
      "l": 1,
-     "gf": 13,
-     "ga": 8,
-     "pts": 16,
+     "gf": 14,
+     "ga": 9,
+     "pts": 17,
      "tid": 943,
-     "form": "DDWWD"
+     "form": "DWWDD"
     },
     {
      "pos": 5,
@@ -107,15 +107,15 @@
     {
      "pos": 6,
      "team": "Brisbane Roar",
-     "p": 8,
+     "p": 9,
      "w": 4,
-     "d": 2,
+     "d": 3,
      "l": 2,
-     "gf": 8,
-     "ga": 9,
-     "pts": 14,
+     "gf": 9,
+     "ga": 10,
+     "pts": 15,
      "tid": 947,
-     "form": "DWWLL"
+     "form": "WWLLD"
     },
     {
      "pos": 7,
