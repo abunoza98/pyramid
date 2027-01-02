@@ -4,7 +4,7 @@
  "adjective": "Australian",
  "season": "2026–27",
  "mode": "live",
- "updated": "2027-01-01T00:00:00.000Z",
+ "updated": "2027-01-02T00:00:00.000Z",
  "belowNote": "Below the NPL, each state has its own divisions",
  "systemNote": "There's no promotion or relegation between the A-League and the state leagues. Within each state, clubs move between its NPL and its second division.",
  "leagues": [
@@ -55,15 +55,15 @@
     {
      "pos": 2,
      "team": "Wellington Phoenix",
-     "p": 9,
+     "p": 10,
      "w": 6,
      "d": 1,
-     "l": 2,
-     "gf": 19,
-     "ga": 9,
+     "l": 3,
+     "gf": 21,
+     "ga": 12,
      "pts": 19,
      "tid": 942,
-     "form": "LWWLW"
+     "form": "WWLWL"
     },
     {
      "pos": 3,
@@ -171,6 +171,19 @@
     },
     {
      "pos": 11,
+     "team": "Newcastle Jets",
+     "p": 8,
+     "w": 1,
+     "d": 3,
+     "l": 4,
+     "gf": 11,
+     "ga": 17,
+     "pts": 6,
+     "tid": 946,
+     "form": "LLDLW"
+    },
+    {
+     "pos": 12,
      "team": "Central Coast Mariners",
      "p": 10,
      "w": 1,
@@ -181,22 +194,9 @@
      "pts": 6,
      "tid": 941,
      "form": "LLWLL"
-    },
-    {
-     "pos": 12,
-     "team": "Newcastle Jets",
-     "p": 7,
-     "w": 0,
-     "d": 3,
-     "l": 4,
-     "gf": 8,
-     "ga": 15,
-     "pts": 3,
-     "tid": 946,
-     "form": "LLLDL"
     }
    ],
-   "updated": "2027-01-01T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "npl",
