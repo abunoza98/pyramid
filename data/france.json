@@ -4,7 +4,7 @@
  "adjective": "French",
  "season": "2026–27",
  "mode": "live",
- "updated": "2026-12-15T00:00:00.000Z",
+ "updated": "2027-01-02T00:00:00.000Z",
  "belowNote": "Promoted clubs from National 1 come up",
  "leagues": [
   {
@@ -51,7 +51,9 @@
     }
    ],
    "relegationNote": "17th–18th drop to Ligue 2; 16th plays a relegation play-off",
-   "notes": [],
+   "notes": [
+    "Marseille: 1 point deducted."
+   ],
    "rows": [
     {
      "pos": 1,
@@ -75,7 +77,8 @@
      "l": 5,
      "gf": 29,
      "ga": 18,
-     "pts": 27,
+     "pts": 26,
+     "ded": 1,
      "tid": 81,
      "form": "WLWWW"
     },
@@ -288,7 +291,7 @@
      "form": "LLLWW"
     }
    ],
-   "updated": "2026-12-15T00:00:00.000Z"
+   "updated": "2027-01-02T00:00:00.000Z"
   },
   {
    "id": "ligue-2",
@@ -560,7 +563,7 @@
      "form": "LWLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-17T00:00:00.000Z"
   },
   {
    "id": "ligue-3",
@@ -835,7 +838,7 @@
      "form": "LDLLL"
     }
    ],
-   "updated": "2026-12-14T00:00:00.000Z"
+   "updated": "2026-12-15T00:00:00.000Z"
   }
  ]
 }
